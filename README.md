@@ -33,8 +33,10 @@ Generate secrets and password hashes without storing plaintext passwords in any 
 node -e "console.log(require('crypto').randomBytes(48).toString('hex'))"
 
 # 2. Generate bcrypt password hashes interactively or via CLI argument
-node scripts/hash-password.mjs
+node scripts/hash-password.mjs "<your-password>"
 ```
+
+> **Important for `.env.local`:** Next.js runs `dotenv-expand` on `.env*` files, which treats `$2`, `$12`, etc. as variable references unless escaped. Inside `.env.local`, escape every `$` as `\$` (for example `\$2b\$12\$...`). In the **Vercel Dashboard**, paste the raw unescaped `$2b$12$...` string directly.
 
 Fill `.env.local` (already ignored by `.gitignore`) and run:
 

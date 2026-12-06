@@ -10,3 +10,6 @@ if (!password) {
 const salt = await bcrypt.genSalt(12);
 const hash = await bcrypt.hash(password, salt);
 console.log(hash);
+console.error(
+  `\n# Note: For .env.local (Next.js dotenv-expand), escape $ as \\$:\n# ${hash.replace(/\$/g, "\\$")}`
+);

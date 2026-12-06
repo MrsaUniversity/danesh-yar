@@ -36,6 +36,12 @@ export async function verifyCredentials(
     targetHash = env.BOY_PASSWORD_HASH;
   }
 
+  if (!targetHash.startsWith("$2") || targetHash.length < 59) {
+    console.warn(
+      `Invalid bcrypt hash length/prefix for ${matchedPanel ?? "fallback"} account (length=${targetHash.length}). If using .env.local, escape $ as \\$.`
+    );
+  }
+
   // Always run bcrypt.compare to prevent username-enumeration timing side-channels
   const passwordValid = await bcrypt.compare(passwordInput, targetHash);
 
