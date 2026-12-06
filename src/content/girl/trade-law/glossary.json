@@ -1,0 +1,842 @@
+[
+  {
+    "sec": "sec1",
+    "p": 1,
+    "en": "International trade law",
+    "pos": "عبارت اسمی",
+    "fa": "حقوق تجارت بین‌الملل"
+  },
+  {
+    "sec": "sec1",
+    "p": 1,
+    "en": "constitutes",
+    "pos": "فعل",
+    "fa": "تشکیل می‌دهد / عبارت است از"
+  },
+  {
+    "sec": "sec1",
+    "p": 1,
+    "en": "body of legal rules",
+    "pos": "عبارت حقوقی",
+    "fa": "مجموعه قواعد حقوقی"
+  },
+  {
+    "sec": "sec1",
+    "p": 1,
+    "en": "governing",
+    "pos": "صفت فاعلی",
+    "fa": "حاکم بر / ناظر بر"
+  },
+  {
+    "sec": "sec1",
+    "p": 1,
+    "en": "cross-border",
+    "pos": "صفت",
+    "fa": "فرامرزی"
+  },
+  {
+    "sec": "sec1",
+    "p": 1,
+    "en": "commercial activity",
+    "pos": "عبارت اسمی",
+    "fa": "فعالیت بازرگانی / تجاری"
+  },
+  {
+    "sec": "sec1",
+    "p": 1,
+    "en": "foundations",
+    "pos": "اسم جمع",
+    "fa": "مبانی / بنیان‌ها"
+  },
+  {
+    "sec": "sec1",
+    "p": 1,
+    "en": "pluralistic",
+    "pos": "صفت",
+    "fa": "متکثر / چندمنبعی"
+  },
+  {
+    "sec": "sec1",
+    "p": 1,
+    "en": "arise from",
+    "pos": "فعل عبارتی",
+    "fa": "ناشی شدن از / سرچشمه گرفتن از"
+  },
+  {
+    "sec": "sec1",
+    "p": 1,
+    "en": "domestic legislation",
+    "pos": "عبارت حقوقی",
+    "fa": "قانون‌گذاری داخلی / قوانین موضوعه داخلی"
+  },
+  {
+    "sec": "sec1",
+    "p": 1,
+    "en": "international treaties",
+    "pos": "عبارت حقوقی",
+    "fa": "معاهدات بین‌المللی"
+  },
+  {
+    "sec": "sec1",
+    "p": 1,
+    "en": "general principles",
+    "pos": "عبارت حقوقی",
+    "fa": "اصول کلی"
+  },
+  {
+    "sec": "sec1",
+    "p": 1,
+    "en": "contract and commercial law",
+    "pos": "عبارت حقوقی",
+    "fa": "حقوق قراردادها و حقوق تجارت"
+  },
+  {
+    "sec": "sec1",
+    "p": 1,
+    "en": "transnational instruments",
+    "pos": "عبارت حقوقی",
+    "fa": "اسناد فراملی"
+  },
+  {
+    "sec": "sec1",
+    "p": 1,
+    "en": "trade practice",
+    "pos": "عبارت حقوقی",
+    "fa": "رویه تجاری / عرف بازرگانی"
+  },
+  {
+    "sec": "sec1",
+    "p": 1,
+    "en": "classic formulation",
+    "pos": "عبارت اسمی",
+    "fa": "صورت‌بندی کلاسیک / تبیین متعارف"
+  },
+  {
+    "sec": "sec1",
+    "p": 1,
+    "en": "Schmitthoff",
+    "pos": "نام خاص",
+    "fa": "کلایو اشمیتوف (بنیان‌گذار نوین حقوق تجارت بین‌الملل)"
+  },
+  {
+    "sec": "sec1",
+    "p": 1,
+    "en": "discipline",
+    "pos": "اسم",
+    "fa": "رشته / شاخه علمی"
+  },
+  {
+    "sec": "sec1",
+    "p": 1,
+    "en": "private dimension",
+    "pos": "عبارت اسمی",
+    "fa": "بُعد خصوصی"
+  },
+  {
+    "sec": "sec1",
+    "p": 1,
+    "en": "arbitration",
+    "pos": "اسم حقوقی",
+    "fa": "داوری"
+  },
+  {
+    "sec": "sec1",
+    "p": 1,
+    "en": "payment mechanisms",
+    "pos": "عبارت بازرگانی",
+    "fa": "سازوکارهای پرداخت (مانند اعتبار اسنادی)"
+  },
+  {
+    "sec": "sec1",
+    "p": 1,
+    "en": "public dimension",
+    "pos": "عبارت اسمی",
+    "fa": "بُعد عمومی"
+  },
+  {
+    "sec": "sec1",
+    "p": 1,
+    "en": "regulation of trade",
+    "pos": "عبارت حقوقی",
+    "fa": "تنظیم‌گری و مقررات‌گذاری تجارت"
+  },
+  {
+    "sec": "sec1",
+    "p": 1,
+    "en": "settlement of disputes",
+    "pos": "عبارت حقوقی",
+    "fa": "حل‌وفصل اختلافات"
+  },
+  {
+    "sec": "sec1",
+    "p": 1,
+    "en": "safeguards",
+    "pos": "اسم حقوقی",
+    "fa": "تدابیر حمایتی / ضمانت‌اجراها"
+  },
+  {
+    "sec": "sec1",
+    "p": 1,
+    "en": "unfair practices",
+    "pos": "عبارت حقوقی",
+    "fa": "رویه‌های تجاری ناعادلانه"
+  },
+  {
+    "sec": "sec1",
+    "p": 2,
+    "en": "uniformity",
+    "pos": "اسم",
+    "fa": "یکنواختی / همسان‌سازی حقوقی"
+  },
+  {
+    "sec": "sec1",
+    "p": 2,
+    "en": "predictability",
+    "pos": "اسم",
+    "fa": "پیش‌بینی‌پذیری"
+  },
+  {
+    "sec": "sec1",
+    "p": 2,
+    "en": "Uniform instruments",
+    "pos": "عبارت حقوقی",
+    "fa": "اسناد یکنواخت‌ساز"
+  },
+  {
+    "sec": "sec1",
+    "p": 2,
+    "en": "CISG",
+    "pos": "مخفف حقوقی",
+    "fa": "کنوانسیون بیع بین‌المللی کالا (وین ۱۹۸۰)"
+  },
+  {
+    "sec": "sec1",
+    "p": 2,
+    "en": "UNCITRAL Model Law",
+    "pos": "عبارت حقوقی",
+    "fa": "قانون نمونه آنسیترال (کمیسیون حقوق تجارت بین‌الملل ملل متحد)"
+  },
+  {
+    "sec": "sec1",
+    "p": 2,
+    "en": "transaction costs",
+    "pos": "عبارت اقتصادی-حقوقی",
+    "fa": "هزینه‌های مبادله (معاملاتی)"
+  },
+  {
+    "sec": "sec1",
+    "p": 2,
+    "en": "uncertainty",
+    "pos": "اسم",
+    "fa": "عدم قطعیت / ابهام حقوقی"
+  },
+  {
+    "sec": "sec1",
+    "p": 2,
+    "en": "harmonising",
+    "pos": "فعل/صفت",
+    "fa": "هماهنگ‌سازی کردن"
+  },
+  {
+    "sec": "sec1",
+    "p": 2,
+    "en": "legal concepts",
+    "pos": "عبارت حقوقی",
+    "fa": "مفاهیم حقوقی"
+  },
+  {
+    "sec": "sec1",
+    "p": 2,
+    "en": "operative rules",
+    "pos": "عبارت حقوقی",
+    "fa": "قواعد اجرایی (عملیاتی)"
+  },
+  {
+    "sec": "sec1",
+    "p": 2,
+    "en": "party autonomy",
+    "pos": "اصطلاح حقوقی",
+    "fa": "اصل حاکمیت اراده طرفین"
+  },
+  {
+    "sec": "sec1",
+    "p": 2,
+    "en": "scholarship of Goode",
+    "pos": "عبارت علمی",
+    "fa": "آثار علمی / دکترین پروفسور روی گود"
+  },
+  {
+    "sec": "sec1",
+    "p": 2,
+    "en": "governing law",
+    "pos": "اصطلاح حقوقی",
+    "fa": "قانون حاکم (بر قرارداد)"
+  },
+  {
+    "sec": "sec1",
+    "p": 2,
+    "en": "arbitral procedure",
+    "pos": "اصطلاح حقوقی",
+    "fa": "آیین داوری"
+  },
+  {
+    "sec": "sec1",
+    "p": 2,
+    "en": "incorporate",
+    "pos": "فعل حقوقی",
+    "fa": "درج کردن / گنجاندن (در قرارداد)"
+  },
+  {
+    "sec": "sec1",
+    "p": 2,
+    "en": "Incoterms",
+    "pos": "اصطلاح بازرگانی",
+    "fa": "اینکوترمز (شرایط بین‌المللی تحویل کالا)"
+  },
+  {
+    "sec": "sec1",
+    "p": 2,
+    "en": "functional equivalence",
+    "pos": "اصطلاح حقوق تطبیقی",
+    "fa": "هم‌ارزی کارکردی"
+  },
+  {
+    "sec": "sec1",
+    "p": 2,
+    "en": "jurisdictions",
+    "pos": "اسم جمع حقوقی",
+    "fa": "حوزه‌های قضایی / نظام‌های حقوقی"
+  },
+  {
+    "sec": "sec1",
+    "p": 3,
+    "en": "interplay",
+    "pos": "اسم",
+    "fa": "تعامل / کنش متقابل"
+  },
+  {
+    "sec": "sec1",
+    "p": 3,
+    "en": "mandatory rules",
+    "pos": "اصطلاح حقوقی",
+    "fa": "قواعد آمره"
+  },
+  {
+    "sec": "sec1",
+    "p": 3,
+    "en": "overriding statutes",
+    "pos": "اصطلاح حقوقی",
+    "fa": "قوانین برتری‌جو / قواعد آمره فراگیر"
+  },
+  {
+    "sec": "sec1",
+    "p": 3,
+    "en": "competition",
+    "pos": "اسم حقوقی",
+    "fa": "حقوق رقابت (ضد انحصار)"
+  },
+  {
+    "sec": "sec1",
+    "p": 3,
+    "en": "sanctions",
+    "pos": "اسم جمع حقوقی",
+    "fa": "تحریم‌ها"
+  },
+  {
+    "sec": "sec1",
+    "p": 3,
+    "en": "export controls",
+    "pos": "عبارت حقوقی",
+    "fa": "کنترل‌های صادراتی"
+  },
+  {
+    "sec": "sec1",
+    "p": 3,
+    "en": "consumer protection",
+    "pos": "عبارت حقوقی",
+    "fa": "حمایت از مصرف‌کننده"
+  },
+  {
+    "sec": "sec1",
+    "p": 3,
+    "en": "anti-corruption",
+    "pos": "صفت/اسم",
+    "fa": "مبارزه با فساد"
+  },
+  {
+    "sec": "sec1",
+    "p": 3,
+    "en": "public policy",
+    "pos": "اصطلاح حقوقی",
+    "fa": "نظم عمومی"
+  },
+  {
+    "sec": "sec1",
+    "p": 3,
+    "en": "contractual freedom",
+    "pos": "اصطلاح حقوقی",
+    "fa": "آزادی قراردادی"
+  },
+  {
+    "sec": "sec1",
+    "p": 3,
+    "en": "enforcement",
+    "pos": "اسم حقوقی",
+    "fa": "اجرا (ی حکم یا رأی)"
+  },
+  {
+    "sec": "sec1",
+    "p": 3,
+    "en": "foreign award",
+    "pos": "اصطلاح حقوقی",
+    "fa": "رأی داوری خارجی"
+  },
+  {
+    "sec": "sec1",
+    "p": 3,
+    "en": "New York Convention (1958)",
+    "pos": "عبارت حقوقی",
+    "fa": "کنوانسیون نیویورک ۱۹۵۸ (شناسایی و اجرای احکام داوری خارجی)"
+  },
+  {
+    "sec": "sec1",
+    "p": 3,
+    "en": "underpins",
+    "pos": "فعل",
+    "fa": "تقویت می‌کند / پشتوانه قرار می‌گیرد"
+  },
+  {
+    "sec": "sec1",
+    "p": 3,
+    "en": "enforcement regime",
+    "pos": "عبارت حقوقی",
+    "fa": "نظام (رژیم) اجرایی"
+  },
+  {
+    "sec": "sec1",
+    "p": 4,
+    "en": "Consequently",
+    "pos": "قید",
+    "fa": "در نتیجه / بالنتیجه"
+  },
+  {
+    "sec": "sec1",
+    "p": 4,
+    "en": "approach",
+    "pos": "فعل/اسم",
+    "fa": "نگریستن / رویکرد داشتن"
+  },
+  {
+    "sec": "sec1",
+    "p": 4,
+    "en": "isolated doctrines",
+    "pos": "عبارت حقوقی",
+    "fa": "دکترین‌های مجزا (جداافتاده)"
+  },
+  {
+    "sec": "sec1",
+    "p": 4,
+    "en": "sources",
+    "pos": "اسم جمع حقوقی",
+    "fa": "منابع (حقوقی)"
+  },
+  {
+    "sec": "sec1",
+    "p": 4,
+    "en": "case law",
+    "pos": "اصطلاح حقوقی",
+    "fa": "رویه قضایی"
+  },
+  {
+    "sec": "sec1",
+    "p": 4,
+    "en": "doctrine",
+    "pos": "اسم حقوقی",
+    "fa": "دکترین (اندیشه‌های حقوق‌دانان)"
+  },
+  {
+    "sec": "sec1",
+    "p": 4,
+    "en": "methods of interpretation",
+    "pos": "عبارت حقوقی",
+    "fa": "روش‌های تفسیر"
+  },
+  {
+    "sec": "sec1",
+    "p": 4,
+    "en": "practical architecture",
+    "pos": "عبارت اسمی",
+    "fa": "ساختار (معماری) عملی"
+  },
+  {
+    "sec": "sec1",
+    "p": 4,
+    "en": "international contracting",
+    "pos": "عبارت حقوقی",
+    "fa": "انعقاد قراردادهای بین‌المللی"
+  },
+  {
+    "sec": "sec2",
+    "p": 1,
+    "en": "International commercial contracts",
+    "pos": "عبارت حقوقی",
+    "fa": "قراردادهای بازرگانی بین‌المللی"
+  },
+  {
+    "sec": "sec2",
+    "p": 1,
+    "en": "primary vehicle",
+    "pos": "عبارت اسمی",
+    "fa": "ابزار اصلی / وسیله محوری"
+  },
+  {
+    "sec": "sec2",
+    "p": 1,
+    "en": "allocating risk",
+    "pos": "عبارت حقوقی",
+    "fa": "تخصیص ریسک (توزیع خطر)"
+  },
+  {
+    "sec": "sec2",
+    "p": 1,
+    "en": "performance obligations",
+    "pos": "اصطلاح حقوقی",
+    "fa": "تعهدات اجرایی (ایفای تعهد)"
+  },
+  {
+    "sec": "sec2",
+    "p": 1,
+    "en": "dispute settlement mechanisms",
+    "pos": "عبارت حقوقی",
+    "fa": "سازوکارهای حل‌وفصل اختلافات"
+  },
+  {
+    "sec": "sec2",
+    "p": 1,
+    "en": "private ordering",
+    "pos": "اصطلاح حقوقی",
+    "fa": "نظم‌بخشی خصوصی (تنظیم روابط توسط اشخاص خصوصی)"
+  },
+  {
+    "sec": "sec2",
+    "p": 1,
+    "en": "standardized meanings",
+    "pos": "عبارت اسمی",
+    "fa": "معانی استانداردشده"
+  },
+  {
+    "sec": "sec2",
+    "p": 1,
+    "en": "terminology and documentation",
+    "pos": "عبارت اسمی",
+    "fa": "اصطلاحات و اسناد (مستندات تجاری)"
+  },
+  {
+    "sec": "sec2",
+    "p": 1,
+    "en": "trade terms",
+    "pos": "اصطلاح بازرگانی",
+    "fa": "اصطلاحات بازرگانی / شروط تجاری"
+  },
+  {
+    "sec": "sec2",
+    "p": 1,
+    "en": "letters of credit",
+    "pos": "اصطلاح بانکی-تجاری",
+    "fa": "اعتبارات اسنادی (L/C)"
+  },
+  {
+    "sec": "sec2",
+    "p": 1,
+    "en": "Incoterms-like delivery concepts",
+    "pos": "عبارت بازرگانی",
+    "fa": "مفاهیم تحویل کالا مشابه اینکوترمز"
+  },
+  {
+    "sec": "sec2",
+    "p": 1,
+    "en": "contract formation",
+    "pos": "اصطلاح حقوقی",
+    "fa": "انعقاد (تشکیل) قرارداد"
+  },
+  {
+    "sec": "sec2",
+    "p": 2,
+    "en": "distinctive feature",
+    "pos": "عبارت اسمی",
+    "fa": "ویژگی متمایز / خصیصه بارز"
+  },
+  {
+    "sec": "sec2",
+    "p": 2,
+    "en": "harmonising contractual expectations",
+    "pos": "عبارت حقوقی",
+    "fa": "هماهنگ‌سازی انتظارات قراردادی"
+  },
+  {
+    "sec": "sec2",
+    "p": 2,
+    "en": "legal systems",
+    "pos": "عبارت حقوقی",
+    "fa": "نظام‌های حقوقی"
+  },
+  {
+    "sec": "sec2",
+    "p": 2,
+    "en": "national governing law",
+    "pos": "اصطلاح حقوقی",
+    "fa": "قانون حاکم ملی"
+  },
+  {
+    "sec": "sec2",
+    "p": 2,
+    "en": "arbitration-based dispute resolution",
+    "pos": "عبارت حقوقی",
+    "fa": "حل‌وفصل اختلافات مبتنی بر داوری"
+  },
+  {
+    "sec": "sec2",
+    "p": 2,
+    "en": "soft law",
+    "pos": "اصطلاح حقوقی",
+    "fa": "حقوق نرم (قواعد غیرالزام‌آور و توصیه‌ای)"
+  },
+  {
+    "sec": "sec2",
+    "p": 2,
+    "en": "trade usage",
+    "pos": "اصطلاح حقوقی",
+    "fa": "عرف تجاری"
+  },
+  {
+    "sec": "sec2",
+    "p": 2,
+    "en": "standard contract terms",
+    "pos": "عبارت حقوقی",
+    "fa": "شروط قراردادی استاندارد (نمونه)"
+  },
+  {
+    "sec": "sec2",
+    "p": 2,
+    "en": "reconciled with",
+    "pos": "فعل عبارتی",
+    "fa": "سازگار شدن با / جمع شدن با"
+  },
+  {
+    "sec": "sec2",
+    "p": 2,
+    "en": "legality",
+    "pos": "اسم حقوقی",
+    "fa": "مشروعیت / قانونی بودن"
+  },
+  {
+    "sec": "sec2",
+    "p": 2,
+    "en": "good faith",
+    "pos": "اصطلاح حقوقی",
+    "fa": "حسن نیت"
+  },
+  {
+    "sec": "sec2",
+    "p": 2,
+    "en": "reasonableness",
+    "pos": "اسم حقوقی",
+    "fa": "معقولیت"
+  },
+  {
+    "sec": "sec2",
+    "p": 2,
+    "en": "commercial reasonableness",
+    "pos": "اصطلاح حقوقی",
+    "fa": "معقولیت تجاری"
+  },
+  {
+    "sec": "sec2",
+    "p": 2,
+    "en": "scholarly commentary",
+    "pos": "عبارت علمی-حقوقی",
+    "fa": "دکترین حقوقی / تفسیرهای علمی"
+  },
+  {
+    "sec": "sec2",
+    "p": 3,
+    "en": "methodological questions",
+    "pos": "عبارت علمی",
+    "fa": "پرسش‌های روش‌شناختی"
+  },
+  {
+    "sec": "sec2",
+    "p": 3,
+    "en": "courts and tribunals",
+    "pos": "عبارت حقوقی",
+    "fa": "دادگاه‌ها و دیوان‌های داوری"
+  },
+  {
+    "sec": "sec2",
+    "p": 3,
+    "en": "textual meaning",
+    "pos": "اصطلاح تفسیری",
+    "fa": "معنای متنی (لفظی)"
+  },
+  {
+    "sec": "sec2",
+    "p": 3,
+    "en": "context",
+    "pos": "اسم",
+    "fa": "بافتار / زمینه قرارداد"
+  },
+  {
+    "sec": "sec2",
+    "p": 3,
+    "en": "subsequent conduct",
+    "pos": "اصطلاح حقوقی",
+    "fa": "رفتار بعدی (طرفین پس از انعقاد قرارداد)"
+  },
+  {
+    "sec": "sec2",
+    "p": 3,
+    "en": "negotiation history",
+    "pos": "عبارت حقوقی",
+    "fa": "پیشینه مذاکرات"
+  },
+  {
+    "sec": "sec2",
+    "p": 3,
+    "en": "express terms",
+    "pos": "اصطلاح حقوقی",
+    "fa": "شروط صریح"
+  },
+  {
+    "sec": "sec2",
+    "p": 3,
+    "en": "implied terms",
+    "pos": "اصطلاح حقوقی",
+    "fa": "شروط ضمنی"
+  },
+  {
+    "sec": "sec2",
+    "p": 3,
+    "en": "timely delivery",
+    "pos": "عبارت بازرگانی",
+    "fa": "تحویل به‌موقع"
+  },
+  {
+    "sec": "sec2",
+    "p": 3,
+    "en": "conformity with specifications",
+    "pos": "اصطلاح حقوقی",
+    "fa": "انطباق کالا با مشخصات قراردادی"
+  },
+  {
+    "sec": "sec2",
+    "p": 3,
+    "en": "allocation of costs",
+    "pos": "عبارت بازرگانی",
+    "fa": "تخصیص هزینه‌ها"
+  },
+  {
+    "sec": "sec2",
+    "p": 3,
+    "en": "contract as a whole",
+    "pos": "اصطلاح تفسیری",
+    "fa": "قرارداد به‌مثابه یک کلِ واحد"
+  },
+  {
+    "sec": "sec2",
+    "p": 4,
+    "en": "formation and validity",
+    "pos": "عبارت حقوقی",
+    "fa": "انعقاد و اعتبار (قرارداد)"
+  },
+  {
+    "sec": "sec2",
+    "p": 4,
+    "en": "capacity",
+    "pos": "اسم حقوقی",
+    "fa": "اهلیت (قانونی)"
+  },
+  {
+    "sec": "sec2",
+    "p": 4,
+    "en": "formal requirements",
+    "pos": "اصطلاح حقوقی",
+    "fa": "الزامات شکلی (تشریفات)"
+  },
+  {
+    "sec": "sec2",
+    "p": 4,
+    "en": "defects of consent",
+    "pos": "اصطلاح حقوقی",
+    "fa": "عیوب رضا (مانند اشتباه، اکراه و تدلیس)"
+  },
+  {
+    "sec": "sec2",
+    "p": 4,
+    "en": "conflict-of-laws rules",
+    "pos": "اصطلاح حقوقی",
+    "fa": "قواعد حل تعارض قوانین"
+  },
+  {
+    "sec": "sec2",
+    "p": 4,
+    "en": "arbitration clauses",
+    "pos": "اصطلاح حقوقی",
+    "fa": "شروط داوری"
+  },
+  {
+    "sec": "sec2",
+    "p": 4,
+    "en": "separable",
+    "pos": "صفت حقوقی",
+    "fa": "مستقل و تفکیک‌پذیر (اصل استقلال شرط داوری)"
+  },
+  {
+    "sec": "sec2",
+    "p": 4,
+    "en": "underlying contract",
+    "pos": "اصطلاح حقوقی",
+    "fa": "قرارداد اصلی (پایه)"
+  },
+  {
+    "sec": "sec2",
+    "p": 5,
+    "en": "blend of autonomy and control",
+    "pos": "عبارت تحلیلی",
+    "fa": "ترکیبی از حاکمیت اراده و کنترل"
+  },
+  {
+    "sec": "sec2",
+    "p": 5,
+    "en": "flexible commercial arrangements",
+    "pos": "عبارت بازرگانی",
+    "fa": "توافقات (ترتیبات) تجاری انعطاف‌پذیر"
+  },
+  {
+    "sec": "sec2",
+    "p": 5,
+    "en": "legitimacy",
+    "pos": "اسم حقوقی",
+    "fa": "مشروعیت"
+  },
+  {
+    "sec": "sec2",
+    "p": 5,
+    "en": "fairness",
+    "pos": "اسم حقوقی",
+    "fa": "انصاف"
+  },
+  {
+    "sec": "sec2",
+    "p": 5,
+    "en": "enforceability",
+    "pos": "اسم حقوقی",
+    "fa": "قابلیت اجرا (لازم‌الاجرا بودن)"
+  },
+  {
+    "sec": "sec2",
+    "p": 5,
+    "en": "transnational setting",
+    "pos": "عبارت حقوقی",
+    "fa": "بستر فراملی"
+  }
+]

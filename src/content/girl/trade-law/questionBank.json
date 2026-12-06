@@ -1,0 +1,774 @@
+{
+  "sec1": {
+    "A": [
+      {
+        "id": "s1a1",
+        "diff": "easy",
+        "prompt": "معادل تخصصی اصطلاح «arbitration» در حقوق تجارت بین‌الملل چیست؟",
+        "enTerm": "arbitration",
+        "options": [
+          "داوری",
+          "قانون‌گذاری داخلی",
+          "تحریم‌ها",
+          "مصرف‌کننده"
+        ],
+        "correct": 0,
+        "exp": "«arbitration» در حقوق تجارت بین‌الملل به معنای «داوری» است."
+      },
+      {
+        "id": "s1a2",
+        "diff": "easy",
+        "prompt": "معادل انگلیسی اصطلاح «فرامرزی» در حقوق تجارت بین‌الملل کدام است؟",
+        "enTerm": "cross-border",
+        "options": [
+          "domestic",
+          "cross-border",
+          "unfair",
+          "classic"
+        ],
+        "correct": 1,
+        "exp": "«cross-border» معادل انگلیسی «فرامرزی» است (مانند فعالیت‌های بازرگانی فرامرزی)."
+      },
+      {
+        "id": "s1a3",
+        "diff": "easy",
+        "prompt": "معادل دقیق «international treaties» کدام گزینه است؟",
+        "enTerm": "international treaties",
+        "options": [
+          "معاهدات بین‌المللی",
+          "رویه قضایی",
+          "آیین داوری",
+          "هزینه‌های مبادله"
+        ],
+        "correct": 0,
+        "exp": "«international treaties» به معنای «معاهدات بین‌المللی» است."
+      },
+      {
+        "id": "s1a4",
+        "diff": "medium",
+        "prompt": "معادل انگلیسی «اصل حاکمیت اراده طرفین» کدام گزینه است؟",
+        "enTerm": "party autonomy",
+        "options": [
+          "public policy",
+          "party autonomy",
+          "mandatory rules",
+          "functional equivalence"
+        ],
+        "correct": 1,
+        "exp": "«party autonomy» معادل «اصل حاکمیت اراده طرفین» است."
+      },
+      {
+        "id": "s1a5",
+        "diff": "medium",
+        "prompt": "«mandatory rules» در متون حقوق تجارت بین‌الملل به چه معناست؟",
+        "enTerm": "mandatory rules",
+        "options": [
+          "قواعد آمره",
+          "اسناد فراملی",
+          "اصول کلی",
+          "شروط اختیاری"
+        ],
+        "correct": 0,
+        "exp": "«mandatory rules» به معنای «قواعد آمره» است که اراده طرفین نمی‌تواند برخلاف آن‌ها توافق کند."
+      },
+      {
+        "id": "s1a6",
+        "diff": "medium",
+        "prompt": "معادل انگلیسی «نظم عمومی» در متون حقوق تجارت بین‌الملل چیست؟",
+        "enTerm": "public policy",
+        "options": [
+          "public dimension",
+          "public policy",
+          "consumer protection",
+          "export controls"
+        ],
+        "correct": 1,
+        "exp": "«public policy» در حقوق بین‌الملل به معنای «نظم عمومی» است."
+      },
+      {
+        "id": "s1a7",
+        "diff": "hard",
+        "prompt": "اصطلاح «overriding statutes» کدام مفهوم حقوقی را می‌رساند؟",
+        "enTerm": "overriding statutes",
+        "options": [
+          "دکترین‌های مجزا",
+          "قوانین برتری‌جو (قواعد آمره فراگیر)",
+          "اسناد یکنواخت‌ساز",
+          "مفاهیم حقوقی"
+        ],
+        "correct": 1,
+        "exp": "«overriding statutes» به معنای «قوانین برتری‌جو / قواعد آمره فراگیر» است."
+      },
+      {
+        "id": "s1a8",
+        "diff": "hard",
+        "prompt": "معادل انگلیسی اصطلاح حقوقی «هم‌ارزی کارکردی» کدام است؟",
+        "enTerm": "functional equivalence",
+        "options": [
+          "predictability",
+          "functional equivalence",
+          "enforcement regime",
+          "regulation of trade"
+        ],
+        "correct": 1,
+        "exp": "«functional equivalence» به معنای «هم‌ارزی کارکردی» در میان نظام‌های حقوقی مختلف است."
+      },
+      {
+        "id": "s1a9",
+        "diff": "hard",
+        "prompt": "«foreign award» در کنوانسیون نیویورک ۱۹۵۸ به چه معناست؟",
+        "enTerm": "foreign award",
+        "options": [
+          "رأی داوری خارجی",
+          "معاهده بین‌المللی",
+          "قانون نمونه",
+          "تدابیر حمایتی"
+        ],
+        "correct": 0,
+        "exp": "«foreign award» به معنای «رأی داوری خارجی» است."
+      }
+    ],
+    "B": [
+      {
+        "id": "s1b1",
+        "diff": "easy",
+        "prompt": "بر اساس متن بخش ۱، مبانی حقوق تجارت بین‌الملل چه ویژگی‌ای دارند؟",
+        "enTerm": "pluralistic",
+        "options": [
+          "تک‌منبعی و صرفاً داخلی",
+          "متکثر (چندمنبعی)",
+          "منحصر به رویه قضایی",
+          "فاقد معاهدات بین‌المللی"
+        ],
+        "correct": 1,
+        "exp": "مبانی حقوق تجارت بین‌الملل متکثر (pluralistic) است و از قانون‌گذاری داخلی، معاهدات، اصول کلی و اسناد فراملی سرچشمه می‌گیرد."
+      },
+      {
+        "id": "s1b2",
+        "diff": "easy",
+        "prompt": "مخفف «CISG» به کدام سند بین‌المللی اشاره دارد؟",
+        "enTerm": "CISG",
+        "options": [
+          "کنوانسیون نیویورک ۱۹۵۸",
+          "قانون نمونه آنسیترال",
+          "کنوانسیون بیع بین‌المللی کالا",
+          "قواعد اینکوترمز"
+        ],
+        "correct": 2,
+        "exp": "CISG مخفف کنوانسیون سازمان ملل متحد راجع به قراردادهای بیع بین‌المللی کالا است."
+      },
+      {
+        "id": "s1b3",
+        "diff": "easy",
+        "prompt": "کدام کنوانسیون (۱۹۵۸) اعتماد به نهاد داوری را با ایجاد نظام اجرایی تقویت می‌کند؟",
+        "enTerm": "New York Convention",
+        "options": [
+          "کنوانسیون نیویورک",
+          "کنوانسیون وین",
+          "قواعد اینکوترمز",
+          "مقررات رقابت"
+        ],
+        "correct": 0,
+        "exp": "کنوانسیون نیویورک ۱۹۵۸ راجع به شناسایی و اجرای احکام داوری خارجی این نقش را ایفا می‌کند."
+      },
+      {
+        "id": "s1b4",
+        "diff": "medium",
+        "prompt": "در صورت‌بندی کلاسیک «اشمیتوف» (Schmitthoff)، حقوق تجارت بین‌الملل بازتاب‌دهنده چیست؟",
+        "enTerm": "Schmitthoff",
+        "options": [
+          "فقط بُعد خصوصی بازرگانی",
+          "فقط تنظیم‌گری دولتی",
+          "هم بُعد خصوصی و هم بُعد عمومی بازرگانی",
+          "فقط قراردادهای مصرف‌کننده"
+        ],
+        "correct": 2,
+        "exp": "به باور اشمیتوف، این رشته هم بُعد خصوصی (قرارداد، داوری، پرداخت) و هم بُعد عمومی (تنظیم‌گری، حل اختلاف، تدابیر حمایتی) را در بر می‌گیرد."
+      },
+      {
+        "id": "s1b5",
+        "diff": "medium",
+        "prompt": "هدف اصلی اسناد یکنواخت‌ساز مانند CISG و قانون نمونه آنسیترال چیست؟",
+        "enTerm": "Uniform instruments",
+        "options": [
+          "افزایش هزینه‌های مبادله",
+          "کاهش هزینه‌های مبادله و عدم قطعیت حقوقی",
+          "حذف اصل حاکمیت اراده",
+          "محدود کردن داوری"
+        ],
+        "correct": 1,
+        "exp": "اسناد یکنواخت‌ساز با هماهنگ‌سازی مفاهیم حقوقی، هزینه‌های مبادله (transaction costs) و عدم قطعیت را کاهش می‌دهند."
+      },
+      {
+        "id": "s1b6",
+        "diff": "medium",
+        "prompt": "در آثار علمی «پروفسور روی گود» (Goode)، طرفین قراردادهای بازرگانی بین‌المللی غالباً چه امکانی دارند؟",
+        "enTerm": "scholarship of Goode",
+        "options": [
+          "انتخاب قانون حاکم، تعیین آیین داوری و درج اصطلاحات تجاری",
+          "لغو قواعد آمره ملی",
+          "حذف کامل نظم عمومی",
+          "نادیده گرفتن تحریم‌ها"
+        ],
+        "correct": 0,
+        "exp": "در آثار گود اشاره شده که طرفین می‌توانند قانون حاکم را برگزینند، آیین داوری را تعیین کنند و اصطلاحاتی مانند اینکوترمز را درج نمایند."
+      },
+      {
+        "id": "s1b7",
+        "diff": "hard",
+        "prompt": "کدام مورد از مصادیق قوانین برتری‌جو (overriding statutes) در متن بخش ۱ ذکر شده است؟",
+        "enTerm": "overriding statutes",
+        "options": [
+          "حقوق رقابت، تحریم‌ها، کنترل صادرات و مبارزه با فساد",
+          "اینکوترمز و اعتبار اسنادی",
+          "دکترین‌های مجزا و روش تفسیر",
+          "صورت‌بندی کلاسیک اشمیتوف"
+        ],
+        "correct": 0,
+        "exp": "در پاراگراف ۳، حقوق رقابت، تحریم‌ها، کنترل‌های صادراتی، حمایت از مصرف‌کننده و مبارزه با فساد ذکر شده‌اند."
+      },
+      {
+        "id": "s1b8",
+        "diff": "hard",
+        "prompt": "ملاحظات نظم عمومی (public policy) به‌طور مشخص چه زمانی می‌تواند آزادی قراردادی را محدود کند؟",
+        "enTerm": "public policy",
+        "options": [
+          "هنگام انتخاب زبان قرارداد",
+          "هنگامی که اجرای یک رأی داوری خارجی درخواست می‌شود",
+          "هنگام مطالعه دکترین‌های مجزا",
+          "فقط در قراردادهای داخلی"
+        ],
+        "correct": 1,
+        "exp": "متن بخش ۱ تصریح می‌کند که نظم عمومی می‌تواند آزادی قراردادی را محدود سازد؛ برای نمونه هنگام درخواست اجرای رأی داوری خارجی."
+      },
+      {
+        "id": "s1b9",
+        "diff": "hard",
+        "prompt": "بر اساس پاراگراف ۴، دانشجویان چگونه باید به حقوق تجارت بین‌الملل بنگرند؟",
+        "enTerm": "isolated doctrines",
+        "options": [
+          "به‌عنوان مجموعه‌ای از دکترین‌های مجزا",
+          "به‌عنوان یک نظام (سیستم) منسجم",
+          "صرفاً به‌عنوان قواعد آمره",
+          "فقط از طریق رویه قضایی"
+        ],
+        "correct": 1,
+        "exp": "دانشجویان باید حقوق تجارت بین‌الملل را نه مجموعه‌ای از دکترین‌های مجزا، بلکه یک نظام منسجم ببینند."
+      }
+    ],
+    "C": [
+      {
+        "id": "s1c1",
+        "diff": "easy",
+        "prompt": "معادل انگلیسی عبارت «سازوکارهای پرداخت» کدام است؟",
+        "enTerm": "payment mechanisms",
+        "options": [
+          "payment mechanisms",
+          "enforcement regime",
+          "trade practice",
+          "case law"
+        ],
+        "correct": 0,
+        "exp": "«payment mechanisms» به معنای «سازوکارهای پرداخت» است."
+      },
+      {
+        "id": "s1c2",
+        "diff": "easy",
+        "prompt": "معادل انگلیسی «رویه قضایی» در متن بخش ۱ چیست؟",
+        "enTerm": "case law",
+        "options": [
+          "doctrine",
+          "case law",
+          "statutes",
+          "treaties"
+        ],
+        "correct": 1,
+        "exp": "«case law» معادل دقیق «رویه قضایی» است."
+      },
+      {
+        "id": "s1c3",
+        "diff": "easy",
+        "prompt": "فعل «incorporate» در قراردادهای بین‌المللی به چه معناست؟",
+        "enTerm": "incorporate",
+        "options": [
+          "محدود کردن",
+          "درج کردن / گنجاندن در قرارداد",
+          "تقویت کردن",
+          "نگریستن"
+        ],
+        "correct": 1,
+        "exp": "«incorporate» به معنای «درج کردن / گنجاندن» (مثلاً درج اینکوترمز در قرارداد) است."
+      },
+      {
+        "id": "s1c4",
+        "diff": "medium",
+        "prompt": "جای خالی را پر کنید: International transactions may be subject to ____ relating to competition and sanctions.",
+        "enTerm": "overriding statutes",
+        "options": [
+          "isolated doctrines",
+          "overriding statutes",
+          "payment mechanisms",
+          "classic formulation"
+        ],
+        "correct": 1,
+        "exp": "معاملات بین‌المللی ممکن است تابع «overriding statutes» (قوانین برتری‌جو) باشند."
+      },
+      {
+        "id": "s1c5",
+        "diff": "medium",
+        "prompt": "فعل «underpins» در جمله مربوط به کنوانسیون نیویورک چه معنایی دارد؟",
+        "enTerm": "underpins",
+        "options": [
+          "تضعیف می‌کند",
+          "تقویت می‌کند / پشتوانه قرار می‌گیرد",
+          "حذف می‌کند",
+          "تفسیر می‌کند"
+        ],
+        "correct": 1,
+        "exp": "«underpins» به معنای «تقویت می‌کند / پشتوانه قرار می‌گیرد» است."
+      },
+      {
+        "id": "s1c6",
+        "diff": "medium",
+        "prompt": "کدام واژه انگلیسی معادل «تعامل / کنش متقابل» میان قواعد آمره و قرارداد است؟",
+        "enTerm": "interplay",
+        "options": [
+          "interplay",
+          "uncertainty",
+          "uniformity",
+          "safeguards"
+        ],
+        "correct": 0,
+        "exp": "«interplay» به معنای «تعامل / کنش متقابل» است."
+      },
+      {
+        "id": "s1c7",
+        "diff": "hard",
+        "prompt": "در جمله «...by ____ legal concepts and operative rules»، کدام واژه برای «هماهنگ‌سازی» به کار رفته است؟",
+        "enTerm": "harmonising",
+        "options": [
+          "governing",
+          "harmonising",
+          "arising",
+          "approaching"
+        ],
+        "correct": 1,
+        "exp": "در متن بخش ۱ از واژه «harmonising» به معنای «هماهنگ‌سازی» استفاده شده است."
+      },
+      {
+        "id": "s1c8",
+        "diff": "hard",
+        "prompt": "عبارت «practical architecture» در پاراگراف پایانی بخش ۱ چه معنایی دارد؟",
+        "enTerm": "practical architecture",
+        "options": [
+          "ساختار (معماری) عملی",
+          "نظام اجرایی خارجی",
+          "قانون‌گذاری داخلی",
+          "صورت‌بندی کلاسیک"
+        ],
+        "correct": 0,
+        "exp": "«practical architecture» به معنای «ساختار (معماری) عملی» انعقاد قرارداد و حل‌وفصل اختلافات است."
+      },
+      {
+        "id": "s1c9",
+        "diff": "hard",
+        "prompt": "کدام ترکیب به‌درستی به «بُعد عمومی» تجارت در دیدگاه اشمیتوف تعلق دارد؟",
+        "enTerm": "regulation of trade",
+        "options": [
+          "قرارداد و سازوکارهای پرداخت",
+          "تنظیم‌گری تجارت و تدابیر حمایتی برابر رویه‌های ناعادلانه",
+          "درج اینکوترمز در قرارداد خصوصی",
+          "انتخاب داور توسط طرفین"
+        ],
+        "correct": 1,
+        "exp": "بُعد عمومی شامل تنظیم‌گری تجارت (regulation of trade)، حل‌وفصل اختلافات و تدابیر حمایتی برابر رویه‌های ناعادلانه است."
+      }
+    ]
+  },
+  "sec2": {
+    "A": [
+      {
+        "id": "s2a1",
+        "diff": "easy",
+        "prompt": "معادل تخصصی «good faith» در حقوق قراردادها چیست؟",
+        "enTerm": "good faith",
+        "options": [
+          "حسن نیت",
+          "عرف تجاری",
+          "اهلیت قانونی",
+          "شروط صریح"
+        ],
+        "correct": 0,
+        "exp": "«good faith» به معنای «حسن نیت» است."
+      },
+      {
+        "id": "s2a2",
+        "diff": "easy",
+        "prompt": "معادل انگلیسی «اعتبارات اسنادی (L/C)» کدام گزینه است؟",
+        "enTerm": "letters of credit",
+        "options": [
+          "letters of credit",
+          "arbitration clauses",
+          "formal requirements",
+          "allocation of costs"
+        ],
+        "correct": 0,
+        "exp": "«letters of credit» به معنای «اعتبارات اسنادی» است."
+      },
+      {
+        "id": "s2a3",
+        "diff": "easy",
+        "prompt": "معادل دقیق «trade usage» کدام است؟",
+        "enTerm": "trade usage",
+        "options": [
+          "حقوق نرم",
+          "عرف تجاری",
+          "قانون حاکم ملی",
+          "تحویل به‌موقع"
+        ],
+        "correct": 1,
+        "exp": "«trade usage» به معنای «عرف تجاری» است."
+      },
+      {
+        "id": "s2a4",
+        "diff": "medium",
+        "prompt": "معادل انگلیسی «شروط صریح» در قراردادهای بین‌المللی چیست؟",
+        "enTerm": "express terms",
+        "options": [
+          "express terms",
+          "implied terms",
+          "soft law",
+          "trade usage"
+        ],
+        "correct": 0,
+        "exp": "«express terms» به معنای «شروط صریح» و «implied terms» به معنای «شروط ضمنی» است."
+      },
+      {
+        "id": "s2a5",
+        "diff": "medium",
+        "prompt": "اصطلاح حقوقی «soft law» به چه معناست؟",
+        "enTerm": "soft law",
+        "options": [
+          "قانون حاکم ملی",
+          "حقوق نرم (قواعد غیرالزام‌آور و توصیه‌ای)",
+          "قواعد حل تعارض قوانین",
+          "قانون اساسی"
+        ],
+        "correct": 1,
+        "exp": "«soft law» به معنای «حقوق نرم» (مانند عرف تجاری و شروط قراردادی استاندارد) است."
+      },
+      {
+        "id": "s2a6",
+        "diff": "medium",
+        "prompt": "معادل انگلیسی «عیوب رضا» در اعتبار قراردادها کدام است؟",
+        "enTerm": "defects of consent",
+        "options": [
+          "defects of consent",
+          "capacity",
+          "formal requirements",
+          "conformity with specifications"
+        ],
+        "correct": 0,
+        "exp": "«defects of consent» به معنای «عیوب رضا» است."
+      },
+      {
+        "id": "s2a7",
+        "diff": "hard",
+        "prompt": "صفت حقوقی «separable» درباره شرط داوری چه مفهومی دارد؟",
+        "enTerm": "separable",
+        "options": [
+          "وابسته به قرارداد اصلی",
+          "مستقل و تفکیک‌پذیر (اصل استقلال شرط داوری)",
+          "غیرقابل اجرا",
+          "فاقد الزام شکلی"
+        ],
+        "correct": 1,
+        "exp": "«separable» بیانگر اصل استقلال و تفکیک‌پذیری شرط داوری از قرارداد اصلی است."
+      },
+      {
+        "id": "s2a8",
+        "diff": "hard",
+        "prompt": "معادل انگلیسی «قواعد حل تعارض قوانین» کدام گزینه است؟",
+        "enTerm": "conflict-of-laws rules",
+        "options": [
+          "conflict-of-laws rules",
+          "arbitral procedure",
+          "private ordering",
+          "commercial reasonableness"
+        ],
+        "correct": 0,
+        "exp": "«conflict-of-laws rules» به معنای «قواعد حل تعارض قوانین» است."
+      },
+      {
+        "id": "s2a9",
+        "diff": "hard",
+        "prompt": "عبارت «private ordering» در پاراگراف ۱ بخش ۲ چه معنایی دارد؟",
+        "enTerm": "private ordering",
+        "options": [
+          "سفارش خصوصی کالا",
+          "نظم‌بخشی خصوصی (تنظیم روابط توسط اشخاص خصوصی)",
+          "دادگاه‌ها و دیوان‌های داوری",
+          "بستر فراملی"
+        ],
+        "correct": 1,
+        "exp": "«private ordering» به معنای «نظم‌بخشی خصوصی» است."
+      }
+    ],
+    "B": [
+      {
+        "id": "s2b1",
+        "diff": "easy",
+        "prompt": "بر اساس پاراگراف ۱ بخش ۲، قراردادهای بازرگانی بین‌المللی ابزار اصلی برای کدام امور هستند؟",
+        "enTerm": "allocating risk",
+        "options": [
+          "تخصیص ریسک، تعریف تعهدات اجرایی و انتخاب سازوکار حل اختلاف",
+          "تصویب معاهدات دولتی",
+          "وضع تحریم‌های اقتصادی",
+          "لغو اعتبارات اسنادی"
+        ],
+        "correct": 0,
+        "exp": "قراردادهای بازرگانی بین‌المللی ابزار اصلی تخصیص ریسک، تعریف تعهدات اجرایی و انتخاب سازوکار حل اختلاف هستند."
+      },
+      {
+        "id": "s2b2",
+        "diff": "easy",
+        "prompt": "کدام مورد از مصادیق «حقوق نرم» (soft law) در پاراگراف ۲ بخش ۲ ذکر شده است؟",
+        "enTerm": "soft law",
+        "options": [
+          "عرف تجاری و شروط قراردادی استاندارد",
+          "قواعد آمره و تحریم‌ها",
+          "قانون کیفری داخلی",
+          "رأی دادگاه ملی"
+        ],
+        "correct": 0,
+        "exp": "در متن، عرف تجاری (trade usage) و شروط قراردادی استاندارد به‌عنوان ارجاعات حقوق نرم مثال زده شده‌اند."
+      },
+      {
+        "id": "s2b3",
+        "diff": "easy",
+        "prompt": "در جمع‌بندی بخش ۲، حقوق قراردادهای بین‌المللی ترکیبی از چه دو عنصری دانسته شده است؟",
+        "enTerm": "blend of autonomy and control",
+        "options": [
+          "حاکمیت اراده و کنترل",
+          "داوری و تحریم",
+          "شروط صریح و عیوب رضا",
+          "هزینه و زمان"
+        ],
+        "correct": 0,
+        "exp": "پاراگراف ۵ تصریح می‌کند: حقوق قراردادهای بین‌المللی ترکیبی از «حاکمیت اراده و کنترل» (autonomy and control) است."
+      },
+      {
+        "id": "s2b4",
+        "diff": "medium",
+        "prompt": "دادگاه‌ها و دیوان‌های داوری هنگام تفسیر قراردادهای بین‌المللی کدام عوامل را ممکن است مد نظر قرار دهند؟",
+        "enTerm": "subsequent conduct",
+        "options": [
+          "فقط عنوان قرارداد",
+          "معنای متنی، بافتار، رفتار بعدی طرفین، عرف تجاری و پیشینه مذاکرات",
+          "فقط قانون کیفری",
+          "فقط ارزش مالی قرارداد"
+        ],
+        "correct": 1,
+        "exp": "پاراگراف ۳ دقیقاً همین پنج عامل تفسیری را برمی‌شمارد."
+      },
+      {
+        "id": "s2b5",
+        "diff": "medium",
+        "prompt": "در بخش ۲، اصل حاکمیت اراده طرفین باید با کدام دسته از قواعد سازگار (reconciled) شود؟",
+        "enTerm": "reconciled with",
+        "options": [
+          "قواعد آمره (مشروعیت، تحریم‌ها، رقابت و مبارزه با فساد)",
+          "شروط ضمنی تحویل کالا",
+          "فقط پیشینه مذاکرات",
+          "فقط معنای لفظی"
+        ],
+        "correct": 0,
+        "exp": "حاکمیت اراده باید با قواعد آمره از جمله مشروعیت، تحریم‌ها، حقوق رقابت و مبارزه با فساد سازگار شود."
+      },
+      {
+        "id": "s2b6",
+        "diff": "medium",
+        "prompt": "مسائلی مانند اهلیت (capacity)، الزامات شکلی و عیوب رضا غالباً تابع چه قواعدی هستند؟",
+        "enTerm": "capacity",
+        "options": [
+          "اینکوترمز",
+          "قواعد حل تعارض قوانین قابل اعمال",
+          "اعتبارات اسنادی",
+          "دکترین حقوقی صرف"
+        ],
+        "correct": 1,
+        "exp": "در پاراگراف ۴ آمده است که اهلیت، الزامات شکلی و عیوب رضا غالباً تابع قواعد حل تعارض قوانین قابل اعمال هستند."
+      },
+      {
+        "id": "s2b7",
+        "diff": "hard",
+        "prompt": "مفهوم «استقلال شرط داوری» (separable) در پاراگراف ۴ بخش ۲ به چه معناست؟",
+        "enTerm": "underlying contract",
+        "options": [
+          "اعتبار شرط داوری به‌صورت مستقل از قرارداد اصلی ارزیابی می‌شود",
+          "شرط داوری همیشه باطل است",
+          "شرط داوری فقط در قراردادهای داخلی کاربرد دارد",
+          "شرط داوری جایگزین تعهدات اجرایی می‌شود"
+        ],
+        "correct": 0,
+        "exp": "استقلال شرط داوری به معنای ارزیابی مستقل اعتبار آن از قرارداد اصلی (underlying contract) است."
+      },
+      {
+        "id": "s2b8",
+        "diff": "hard",
+        "prompt": "در پاراگراف ۵ بخش ۲، نقش «کنترل» در کنار «حاکمیت اراده» چیست؟",
+        "enTerm": "enforceability",
+        "options": [
+          "تضمین مشروعیت، انصاف و قابلیت اجرا در بستر فراملی",
+          "حذف توافقات انعطاف‌پذیر",
+          "جلوگیری از انعقاد قرارداد بین‌المللی",
+          "جایگزینی عرف تجاری"
+        ],
+        "correct": 0,
+        "exp": "حاکمیت اراده انعطاف‌پذیری می‌آورد، در حالی که کنترل، مشروعیت (legitimacy)، انصاف (fairness) و قابلیت اجرا (enforceability) را تضمین می‌کند."
+      },
+      {
+        "id": "s2b9",
+        "diff": "hard",
+        "prompt": "تعهدات مربوط به تحویل به‌موقع، انطباق کالا با مشخصات و تخصیص هزینه‌ها غالباً مستلزم چیست؟",
+        "enTerm": "contract as a whole",
+        "options": [
+          "خوانشی دقیق از قرارداد به‌مثابه یک کلِ واحد",
+          "نادیده گرفتن شروط ضمنی",
+          "استناد صرف به حقوق نرم",
+          "ابطال شرط داوری"
+        ],
+        "correct": 0,
+        "exp": "پاراگراف ۳ بیان می‌کند که این تعهدات مستلزم خوانش دقیق «قرارداد به‌مثابه یک کلِ واحد» (contract as a whole) است."
+      }
+    ],
+    "C": [
+      {
+        "id": "s2c1",
+        "diff": "easy",
+        "prompt": "معادل انگلیسی «تحویل به‌موقع» در متن بخش ۲ چیست؟",
+        "enTerm": "timely delivery",
+        "options": [
+          "timely delivery",
+          "private ordering",
+          "formal requirements",
+          "textual meaning"
+        ],
+        "correct": 0,
+        "exp": "«timely delivery» به معنای «تحویل به‌موقع» است."
+      },
+      {
+        "id": "s2c2",
+        "diff": "easy",
+        "prompt": "معادل انگلیسی «دادگاه‌ها و دیوان‌های داوری» کدام است؟",
+        "enTerm": "courts and tribunals",
+        "options": [
+          "courts and tribunals",
+          "letters of credit",
+          "trade terms",
+          "legal systems"
+        ],
+        "correct": 0,
+        "exp": "«courts and tribunals» معادل «دادگاه‌ها و دیوان‌های داوری» است."
+      },
+      {
+        "id": "s2c3",
+        "diff": "easy",
+        "prompt": "عبارت «negotiation history» به چه معناست؟",
+        "enTerm": "negotiation history",
+        "options": [
+          "رفتار بعدی طرفین",
+          "پیشینه مذاکرات",
+          "معنای متنی",
+          "بافتار قرارداد"
+        ],
+        "correct": 1,
+        "exp": "«negotiation history» به معنای «پیشینه مذاکرات» است."
+      },
+      {
+        "id": "s2c4",
+        "diff": "medium",
+        "prompt": "جای خالی را پر کنید: Obligations concerning timely delivery and ____ with specifications require careful reading.",
+        "enTerm": "conformity",
+        "options": [
+          "legality",
+          "conformity",
+          "capacity",
+          "fairness"
+        ],
+        "correct": 1,
+        "exp": "«conformity with specifications» به معنای «انطباق کالا با مشخصات قراردادی» است."
+      },
+      {
+        "id": "s2c5",
+        "diff": "medium",
+        "prompt": "اصطلاح «subsequent conduct» در تفسیر قرارداد چه معنایی دارد؟",
+        "enTerm": "subsequent conduct",
+        "options": [
+          "رفتار بعدی طرفین (پس از انعقاد قرارداد)",
+          "پیشینه مذاکرات پیش از قرارداد",
+          "الزامات شکلی انعقاد",
+          "تخصیص ریسک"
+        ],
+        "correct": 0,
+        "exp": "«subsequent conduct» به معنای «رفتار بعدی طرفین» است."
+      },
+      {
+        "id": "s2c6",
+        "diff": "medium",
+        "prompt": "«commercial reasonableness» به چه اصلی اشاره دارد؟",
+        "enTerm": "commercial reasonableness",
+        "options": [
+          "معقولیت تجاری",
+          "مشروعیت قانونی",
+          "نظم‌بخشی خصوصی",
+          "انعقاد قرارداد"
+        ],
+        "correct": 0,
+        "exp": "«commercial reasonableness» به معنای «معقولیت تجاری» است."
+      },
+      {
+        "id": "s2c7",
+        "diff": "hard",
+        "prompt": "در جمله «...meaning that its validity is assessed independently of the ____ contract»، کدام واژه درست است؟",
+        "enTerm": "underlying",
+        "options": [
+          "standardized",
+          "underlying",
+          "distinctive",
+          "methodological"
+        ],
+        "correct": 1,
+        "exp": "«underlying contract» به معنای «قرارداد اصلی (پایه)» است."
+      },
+      {
+        "id": "s2c8",
+        "diff": "hard",
+        "prompt": "معادل انگلیسی «پرسش‌های روش‌شناختی» در پاراگراف ۳ بخش ۲ چیست؟",
+        "enTerm": "methodological questions",
+        "options": [
+          "methodological questions",
+          "performance obligations",
+          "formal requirements",
+          "scholarly commentary"
+        ],
+        "correct": 0,
+        "exp": "«methodological questions» به معنای «پرسش‌های روش‌شناختی» است."
+      },
+      {
+        "id": "s2c9",
+        "diff": "hard",
+        "prompt": "واژه «enforceability» در پاراگراف پایانی بخش ۲ چه معنایی دارد؟",
+        "enTerm": "enforceability",
+        "options": [
+          "مشروعیت",
+          "انصاف",
+          "قابلیت اجرا (لازم‌الاجرا بودن)",
+          "انعطاف‌پذیری"
+        ],
+        "correct": 2,
+        "exp": "«enforceability» به معنای «قابلیت اجرا / لازم‌الاجرا بودن» است."
+      }
+    ]
+  }
+}

@@ -1,0 +1,1547 @@
+{
+  "1958": {
+    "en": "1958",
+    "pos": "سال",
+    "fa": "سال ۱۹۵۸ (سال تصویب کنوانسیون نیویورک)"
+  },
+  "a": {
+    "en": "a",
+    "pos": "حرف تعریف نکره",
+    "fa": "یک"
+  },
+  "accepted": {
+    "en": "accepted",
+    "pos": "صفت مفعولی",
+    "fa": "پذیرفته‌شده / مورد قبول"
+  },
+  "achieve": {
+    "en": "achieve",
+    "pos": "فعل",
+    "fa": "دست یافتن به / محقق ساختن"
+  },
+  "across": {
+    "en": "across",
+    "pos": "حرف اضافه",
+    "fa": "در سراسر / در میان"
+  },
+  "activity": {
+    "en": "activity",
+    "pos": "اسم",
+    "fa": "فعالیت"
+  },
+  "against": {
+    "en": "against",
+    "pos": "حرف اضافه",
+    "fa": "در برابر / علیه"
+  },
+  "aim": {
+    "en": "aim",
+    "pos": "فعل",
+    "fa": "هدف داشتن / در پیِ ... بودن"
+  },
+  "allocating": {
+    "en": "allocating",
+    "pos": "اسم مصدر",
+    "fa": "تخصیص دادن / توزیع کردن"
+  },
+  "allocation": {
+    "en": "allocation",
+    "pos": "اسم",
+    "fa": "تخصیص / توزیع"
+  },
+  "allow": {
+    "en": "allow",
+    "pos": "فعل",
+    "fa": "اجازه دادن / امکان‌پذیر ساختن"
+  },
+  "also": {
+    "en": "also",
+    "pos": "قید",
+    "fa": "همچنین / نیز"
+  },
+  "an": {
+    "en": "an",
+    "pos": "حرف تعریف نکره",
+    "fa": "یک"
+  },
+  "and": {
+    "en": "and",
+    "pos": "حرف ربط",
+    "fa": "و"
+  },
+  "another": {
+    "en": "another",
+    "pos": "صفت/ضمیر",
+    "fa": "دیگر / یکی دیگر"
+  },
+  "anti-corruption": {
+    "en": "anti-corruption",
+    "pos": "صفت/اسم",
+    "fa": "مبارزه با فساد"
+  },
+  "applicable": {
+    "en": "applicable",
+    "pos": "صفت حقوقی",
+    "fa": "قابل اعمال / مجری"
+  },
+  "approach": {
+    "en": "approach",
+    "pos": "فعل",
+    "fa": "نگریستن / رویکرد داشتن"
+  },
+  "arbitral": {
+    "en": "arbitral",
+    "pos": "صفت حقوقی",
+    "fa": "داوری (مربوط به داوری)"
+  },
+  "arbitration": {
+    "en": "arbitration",
+    "pos": "اسم حقوقی",
+    "fa": "داوری"
+  },
+  "arbitration-based": {
+    "en": "arbitration-based",
+    "pos": "صفت مرکب",
+    "fa": "مبتنی بر داوری"
+  },
+  "architecture": {
+    "en": "architecture",
+    "pos": "اسم",
+    "fa": "ساختار / معماری"
+  },
+  "are": {
+    "en": "are",
+    "pos": "فعل ربطی",
+    "fa": "هستند"
+  },
+  "arise": {
+    "en": "arise",
+    "pos": "فعل",
+    "fa": "ناشی شدن / سرچشمه گرفتن"
+  },
+  "arrangements": {
+    "en": "arrangements",
+    "pos": "اسم جمع",
+    "fa": "توافقات / ترتیبات"
+  },
+  "as": {
+    "en": "as",
+    "pos": "حرف ربط/اضافه",
+    "fa": "به‌عنوان / همان‌گونه که"
+  },
+  "aspect": {
+    "en": "aspect",
+    "pos": "اسم",
+    "fa": "جنبه / بُعد"
+  },
+  "assessed": {
+    "en": "assessed",
+    "pos": "صفت مفعولی",
+    "fa": "ارزیابی‌شده / سنجیده‌شده"
+  },
+  "associated": {
+    "en": "associated",
+    "pos": "صفت مفعولی",
+    "fa": "منتسب به / مرتبط با"
+  },
+  "at": {
+    "en": "at",
+    "pos": "حرف اضافه",
+    "fa": "در"
+  },
+  "attention": {
+    "en": "attention",
+    "pos": "اسم",
+    "fa": "توجه"
+  },
+  "autonomy": {
+    "en": "autonomy",
+    "pos": "اسم حقوقی",
+    "fa": "حاکمیت اراده / استقلال"
+  },
+  "award": {
+    "en": "award",
+    "pos": "اسم حقوقی",
+    "fa": "رأی داوری"
+  },
+  "awards": {
+    "en": "awards",
+    "pos": "اسم جمع حقوقی",
+    "fa": "آرای داوری / احکام داوری"
+  },
+  "be": {
+    "en": "be",
+    "pos": "فعل",
+    "fa": "بودن"
+  },
+  "best": {
+    "en": "best",
+    "pos": "قید/صفت عالی",
+    "fa": "بهترین / بهتر است"
+  },
+  "between": {
+    "en": "between",
+    "pos": "حرف اضافه",
+    "fa": "میان / بین"
+  },
+  "blend": {
+    "en": "blend",
+    "pos": "اسم",
+    "fa": "ترکیب / آمیزه"
+  },
+  "body": {
+    "en": "body",
+    "pos": "اسم",
+    "fa": "مجموعه / بدنه"
+  },
+  "both": {
+    "en": "both",
+    "pos": "حرف ربط",
+    "fa": "هر دو (هم ... و هم)"
+  },
+  "by": {
+    "en": "by",
+    "pos": "حرف اضافه",
+    "fa": "توسط / از طریق / با"
+  },
+  "can": {
+    "en": "can",
+    "pos": "فعل کمکی",
+    "fa": "توانستن (می‌تواند)"
+  },
+  "capacity": {
+    "en": "capacity",
+    "pos": "اسم حقوقی",
+    "fa": "اهلیت (قانونی)"
+  },
+  "careful": {
+    "en": "careful",
+    "pos": "صفت",
+    "fa": "دقیق / موشکافانه"
+  },
+  "case": {
+    "en": "case",
+    "pos": "اسم حقوقی",
+    "fa": "پرونده / رویه قضایی (case law)"
+  },
+  "central": {
+    "en": "central",
+    "pos": "صفت",
+    "fa": "محوری / اساسی"
+  },
+  "choose": {
+    "en": "choose",
+    "pos": "فعل",
+    "fa": "برگزیدن / انتخاب کردن"
+  },
+  "cisg": {
+    "en": "CISG",
+    "pos": "مخفف حقوقی",
+    "fa": "کنوانسیون بیع بین‌المللی کالا (وین ۱۹۸۰)"
+  },
+  "classic": {
+    "en": "classic",
+    "pos": "صفت",
+    "fa": "کلاسیک / متعارف"
+  },
+  "clause": {
+    "en": "clause",
+    "pos": "اسم حقوقی",
+    "fa": "شرط / بند (قرارداد)"
+  },
+  "clauses": {
+    "en": "clauses",
+    "pos": "اسم جمع حقوقی",
+    "fa": "شروط / بندها (در قرارداد)"
+  },
+  "commentary": {
+    "en": "commentary",
+    "pos": "اسم حقوقی",
+    "fa": "تفسیر علمی / دکترین حقوقی"
+  },
+  "commerce": {
+    "en": "commerce",
+    "pos": "اسم",
+    "fa": "بازرگانی / تجارت"
+  },
+  "commercial": {
+    "en": "commercial",
+    "pos": "صفت",
+    "fa": "بازرگانی / تجاری"
+  },
+  "commonly": {
+    "en": "commonly",
+    "pos": "قید",
+    "fa": "معمولاً / به‌طور متداول"
+  },
+  "competition": {
+    "en": "competition",
+    "pos": "اسم حقوقی",
+    "fa": "حقوق رقابت (ضد انحصار)"
+  },
+  "concept": {
+    "en": "concept",
+    "pos": "اسم",
+    "fa": "مفهوم"
+  },
+  "concepts": {
+    "en": "concepts",
+    "pos": "اسم جمع",
+    "fa": "مفاهیم"
+  },
+  "concerning": {
+    "en": "concerning",
+    "pos": "حرف اضافه",
+    "fa": "مربوط به / ناظر بر"
+  },
+  "conduct": {
+    "en": "conduct",
+    "pos": "اسم حقوقی",
+    "fa": "رفتار / عملکرد"
+  },
+  "confidence": {
+    "en": "confidence",
+    "pos": "اسم",
+    "fa": "اعتماد / اطمینان"
+  },
+  "conflict-of-laws": {
+    "en": "conflict-of-laws",
+    "pos": "اصطلاح حقوقی",
+    "fa": "حل تعارض قوانین (حقوق بین‌الملل خصوصی)"
+  },
+  "conformity": {
+    "en": "conformity",
+    "pos": "اسم حقوقی",
+    "fa": "انطباق / مطابقت (کالا با قرارداد)"
+  },
+  "consent": {
+    "en": "consent",
+    "pos": "اسم حقوقی",
+    "fa": "رضا / تراضی"
+  },
+  "consequently": {
+    "en": "consequently",
+    "pos": "قید",
+    "fa": "در نتیجه / بالنتیجه"
+  },
+  "consider": {
+    "en": "consider",
+    "pos": "فعل",
+    "fa": "مد نظر قرار دادن / لحاظ کردن"
+  },
+  "considerations": {
+    "en": "considerations",
+    "pos": "اسم جمع",
+    "fa": "ملاحظات"
+  },
+  "constitutes": {
+    "en": "constitutes",
+    "pos": "فعل",
+    "fa": "تشکیل می‌دهد / عبارت است از"
+  },
+  "consumer": {
+    "en": "consumer",
+    "pos": "اسم",
+    "fa": "مصرف‌کننده"
+  },
+  "context": {
+    "en": "context",
+    "pos": "اسم",
+    "fa": "بافتار / زمینه"
+  },
+  "contract": {
+    "en": "contract",
+    "pos": "اسم حقوقی",
+    "fa": "قرارداد"
+  },
+  "contracting": {
+    "en": "contracting",
+    "pos": "اسم مصدر حقوقی",
+    "fa": "انعقاد قرارداد"
+  },
+  "contracts": {
+    "en": "contracts",
+    "pos": "اسم جمع حقوقی",
+    "fa": "قراردادها"
+  },
+  "contractual": {
+    "en": "contractual",
+    "pos": "صفت حقوقی",
+    "fa": "قراردادی"
+  },
+  "control": {
+    "en": "control",
+    "pos": "اسم",
+    "fa": "کنترل / نظارت حقوقی"
+  },
+  "controls": {
+    "en": "controls",
+    "pos": "اسم جمع",
+    "fa": "کنترل‌ها / نظارت‌ها"
+  },
+  "convention": {
+    "en": "convention",
+    "pos": "اسم حقوقی",
+    "fa": "کنوانسیون / معاهده"
+  },
+  "costs": {
+    "en": "costs",
+    "pos": "اسم جمع",
+    "fa": "هزینه‌ها"
+  },
+  "courts": {
+    "en": "courts",
+    "pos": "اسم جمع حقوقی",
+    "fa": "دادگاه‌ها"
+  },
+  "creating": {
+    "en": "creating",
+    "pos": "اسم مصدر",
+    "fa": "ایجاد کردن"
+  },
+  "credit": {
+    "en": "credit",
+    "pos": "اسم بانکی-تجاری",
+    "fa": "اعتبار (letters of credit: اعتبارات اسنادی)"
+  },
+  "cross-border": {
+    "en": "cross-border",
+    "pos": "صفت",
+    "fa": "فرامرزی"
+  },
+  "defects": {
+    "en": "defects",
+    "pos": "اسم جمع حقوقی",
+    "fa": "عیوب (defects of consent: عیوب رضا)"
+  },
+  "defining": {
+    "en": "defining",
+    "pos": "اسم مصدر",
+    "fa": "تعریف کردن / مشخص نمودن"
+  },
+  "delivery": {
+    "en": "delivery",
+    "pos": "اسم بازرگانی",
+    "fa": "تحویل (کالا)"
+  },
+  "developed": {
+    "en": "developed",
+    "pos": "صفت مفعولی",
+    "fa": "توسعه‌یافته / شکل‌گرفته"
+  },
+  "dimension": {
+    "en": "dimension",
+    "pos": "اسم",
+    "fa": "بُعد / وجه"
+  },
+  "discipline": {
+    "en": "discipline",
+    "pos": "اسم",
+    "fa": "رشته / شاخه علمی"
+  },
+  "discussed": {
+    "en": "discussed",
+    "pos": "صفت مفعولی",
+    "fa": "مورد بحث قرارگرفته"
+  },
+  "dispute": {
+    "en": "dispute",
+    "pos": "اسم حقوقی",
+    "fa": "اختلاف"
+  },
+  "disputes": {
+    "en": "disputes",
+    "pos": "اسم جمع حقوقی",
+    "fa": "اختلافات"
+  },
+  "distinctive": {
+    "en": "distinctive",
+    "pos": "صفت",
+    "fa": "متمایز / بارز"
+  },
+  "doctrine": {
+    "en": "doctrine",
+    "pos": "اسم حقوقی",
+    "fa": "دکترین (اندیشه‌های حقوق‌دانان)"
+  },
+  "doctrines": {
+    "en": "doctrines",
+    "pos": "اسم جمع حقوقی",
+    "fa": "دکترین‌ها / نظریه‌ها"
+  },
+  "documentation": {
+    "en": "documentation",
+    "pos": "اسم",
+    "fa": "اسناد / مستندات (تجاری)"
+  },
+  "domestic": {
+    "en": "domestic",
+    "pos": "صفت حقوقی",
+    "fa": "داخلی (ملی)"
+  },
+  "e": {
+    "en": "e.g.",
+    "pos": "عبارت اختصاری",
+    "fa": "برای مثال / از جمله"
+  },
+  "e.g": {
+    "en": "e.g.",
+    "pos": "عبارت اختصاری",
+    "fa": "برای مثال / از جمله"
+  },
+  "either": {
+    "en": "either",
+    "pos": "حرف ربط",
+    "fa": "یا (either ... or: یا ... و یا)"
+  },
+  "element": {
+    "en": "element",
+    "pos": "اسم",
+    "fa": "عنصر / رکن"
+  },
+  "emphasis": {
+    "en": "emphasis",
+    "pos": "اسم",
+    "fa": "تأکید"
+  },
+  "enforceability": {
+    "en": "enforceability",
+    "pos": "اسم حقوقی",
+    "fa": "قابلیت اجرا / لازم‌الاجرا بودن"
+  },
+  "enforcement": {
+    "en": "enforcement",
+    "pos": "اسم حقوقی",
+    "fa": "اجرا (ی حکم یا رأی)"
+  },
+  "engage": {
+    "en": "engage",
+    "pos": "فعل",
+    "fa": "در بر گرفتن / پای ... را به میان کشیدن"
+  },
+  "ensures": {
+    "en": "ensures",
+    "pos": "فعل",
+    "fa": "تضمین می‌کند"
+  },
+  "equivalence": {
+    "en": "equivalence",
+    "pos": "اسم",
+    "fa": "هم‌ارزی / برابری"
+  },
+  "example": {
+    "en": "example",
+    "pos": "اسم",
+    "fa": "نمونه / مثال"
+  },
+  "expectations": {
+    "en": "expectations",
+    "pos": "اسم جمع",
+    "fa": "انتظارات"
+  },
+  "export": {
+    "en": "export",
+    "pos": "اسم/صفت",
+    "fa": "صادرات / صادراتی"
+  },
+  "express": {
+    "en": "express",
+    "pos": "صفت حقوقی",
+    "fa": "صریح (express terms: شروط صریح)"
+  },
+  "fairness": {
+    "en": "fairness",
+    "pos": "اسم حقوقی",
+    "fa": "انصاف / عدالت"
+  },
+  "faith": {
+    "en": "faith",
+    "pos": "اسم حقوقی",
+    "fa": "نیت (good faith: حسن نیت)"
+  },
+  "feature": {
+    "en": "feature",
+    "pos": "اسم",
+    "fa": "ویژگی / خصیصه"
+  },
+  "flexible": {
+    "en": "flexible",
+    "pos": "صفت",
+    "fa": "انعطاف‌پذیر"
+  },
+  "for": {
+    "en": "for",
+    "pos": "حرف اضافه",
+    "fa": "برای"
+  },
+  "foreign": {
+    "en": "foreign",
+    "pos": "صفت حقوقی",
+    "fa": "خارجی / بیگانه"
+  },
+  "formal": {
+    "en": "formal",
+    "pos": "صفت حقوقی",
+    "fa": "شکلی / تشریفاتی"
+  },
+  "formation": {
+    "en": "formation",
+    "pos": "اسم حقوقی",
+    "fa": "انعقاد / تشکیل (قرارداد)"
+  },
+  "formulation": {
+    "en": "formulation",
+    "pos": "اسم",
+    "fa": "صورت‌بندی / تبیین"
+  },
+  "foundational": {
+    "en": "foundational",
+    "pos": "صفت",
+    "fa": "بنیادین / پایه‌ای"
+  },
+  "foundations": {
+    "en": "foundations",
+    "pos": "اسم جمع",
+    "fa": "مبانی / بنیان‌ها"
+  },
+  "freedom": {
+    "en": "freedom",
+    "pos": "اسم",
+    "fa": "آزادی"
+  },
+  "frequently": {
+    "en": "frequently",
+    "pos": "قید",
+    "fa": "به‌طور مکرر / غالباً"
+  },
+  "from": {
+    "en": "from",
+    "pos": "حرف اضافه",
+    "fa": "از"
+  },
+  "functional": {
+    "en": "functional",
+    "pos": "صفت",
+    "fa": "کارکردی"
+  },
+  "further": {
+    "en": "further",
+    "pos": "قید",
+    "fa": "بیش از پیش / علاوه بر این"
+  },
+  "g": {
+    "en": "e.g.",
+    "pos": "عبارت اختصاری",
+    "fa": "برای مثال / از جمله"
+  },
+  "general": {
+    "en": "general",
+    "pos": "صفت",
+    "fa": "کلی / عمومی"
+  },
+  "good": {
+    "en": "good",
+    "pos": "صفت",
+    "fa": "حسن (good faith: حسن نیت)"
+  },
+  "goode": {
+    "en": "Goode",
+    "pos": "نام خاص",
+    "fa": "پروفسور روی گود (استاد برجسته حقوق تجارت)"
+  },
+  "goods": {
+    "en": "goods",
+    "pos": "اسم جمع",
+    "fa": "کالاها"
+  },
+  "governed": {
+    "en": "governed",
+    "pos": "صفت مفعولی",
+    "fa": "تابع / تحت حاکمیت"
+  },
+  "governing": {
+    "en": "governing",
+    "pos": "صفت فاعلی",
+    "fa": "حاکم بر / ناظر بر"
+  },
+  "harmonising": {
+    "en": "harmonising",
+    "pos": "اسم مصدر",
+    "fa": "هماهنگ‌سازی کردن"
+  },
+  "history": {
+    "en": "history",
+    "pos": "اسم",
+    "fa": "پیشینه / سابقه"
+  },
+  "implied": {
+    "en": "implied",
+    "pos": "صفت حقوقی",
+    "fa": "ضمنی (implied terms: شروط ضمنی)"
+  },
+  "important": {
+    "en": "important",
+    "pos": "صفت",
+    "fa": "مهم / حائز اهمیت"
+  },
+  "in": {
+    "en": "in",
+    "pos": "حرف اضافه",
+    "fa": "در"
+  },
+  "include": {
+    "en": "include",
+    "pos": "فعل",
+    "fa": "شامل شدن / در بر داشتن"
+  },
+  "incorporate": {
+    "en": "incorporate",
+    "pos": "فعل حقوقی",
+    "fa": "درج کردن / گنجاندن در قرارداد"
+  },
+  "incoterms": {
+    "en": "Incoterms",
+    "pos": "اصطلاح بازرگانی",
+    "fa": "اینکوترمز (شرایط بین‌المللی تحویل کالا)"
+  },
+  "incoterms-like": {
+    "en": "Incoterms-like",
+    "pos": "صفت مرکب",
+    "fa": "مشابه اینکوترمز"
+  },
+  "independently": {
+    "en": "independently",
+    "pos": "قید",
+    "fa": "به‌صورت مستقل"
+  },
+  "instance": {
+    "en": "instance",
+    "pos": "اسم",
+    "fa": "نمونه (for instance: برای نمونه)"
+  },
+  "instruments": {
+    "en": "instruments",
+    "pos": "اسم جمع حقوقی",
+    "fa": "اسناد حقوقی / ابزارها"
+  },
+  "international": {
+    "en": "international",
+    "pos": "صفت",
+    "fa": "بین‌المللی"
+  },
+  "interplay": {
+    "en": "interplay",
+    "pos": "اسم",
+    "fa": "تعامل / کنش متقابل"
+  },
+  "interpretation": {
+    "en": "interpretation",
+    "pos": "اسم حقوقی",
+    "fa": "تفسیر (قانون یا قرارداد)"
+  },
+  "is": {
+    "en": "is",
+    "pos": "فعل ربطی",
+    "fa": "است"
+  },
+  "isolated": {
+    "en": "isolated",
+    "pos": "صفت",
+    "fa": "مجزا / جداافتاده"
+  },
+  "issues": {
+    "en": "issues",
+    "pos": "اسم جمع",
+    "fa": "مسائل / موضوعات"
+  },
+  "its": {
+    "en": "its",
+    "pos": "صفت ملکی",
+    "fa": "آن / مربوط به آن"
+  },
+  "jurisdictions": {
+    "en": "jurisdictions",
+    "pos": "اسم جمع حقوقی",
+    "fa": "حوزه‌های قضایی / نظام‌های حقوقی"
+  },
+  "key": {
+    "en": "key",
+    "pos": "صفت",
+    "fa": "کلیدی / اصلی"
+  },
+  "law": {
+    "en": "law",
+    "pos": "اسم حقوقی",
+    "fa": "حقوق / قانون"
+  },
+  "legal": {
+    "en": "legal",
+    "pos": "صفت حقوقی",
+    "fa": "حقوقی / قانونی"
+  },
+  "legality": {
+    "en": "legality",
+    "pos": "اسم حقوقی",
+    "fa": "مشروعیت / قانونی بودن"
+  },
+  "legislation": {
+    "en": "legislation",
+    "pos": "اسم حقوقی",
+    "fa": "قانون‌گذاری / قوانین موضوعه"
+  },
+  "legitimacy": {
+    "en": "legitimacy",
+    "pos": "اسم حقوقی",
+    "fa": "مشروعیت"
+  },
+  "letters": {
+    "en": "letters",
+    "pos": "اسم جمع",
+    "fa": "اعتبارنامه‌ها (letters of credit: اعتبارات اسنادی)"
+  },
+  "limit": {
+    "en": "limit",
+    "pos": "فعل",
+    "fa": "محدود کردن"
+  },
+  "mandatory": {
+    "en": "mandatory",
+    "pos": "صفت حقوقی",
+    "fa": "آمره / الزامی"
+  },
+  "many": {
+    "en": "many",
+    "pos": "صفت",
+    "fa": "بسیاری از"
+  },
+  "may": {
+    "en": "may",
+    "pos": "فعل کمکی",
+    "fa": "ممکن است"
+  },
+  "meaning": {
+    "en": "meaning",
+    "pos": "اسم/صفت فاعلی",
+    "fa": "معنا / بدین معنا که"
+  },
+  "meanings": {
+    "en": "meanings",
+    "pos": "اسم جمع",
+    "fa": "معانی / مفاهیم"
+  },
+  "mechanisms": {
+    "en": "mechanisms",
+    "pos": "اسم جمع",
+    "fa": "سازوکارها"
+  },
+  "merely": {
+    "en": "merely",
+    "pos": "قید",
+    "fa": "صرفاً / فقط"
+  },
+  "methodological": {
+    "en": "methodological",
+    "pos": "صفت",
+    "fa": "روش‌شناختی"
+  },
+  "methods": {
+    "en": "methods",
+    "pos": "اسم جمع",
+    "fa": "روش‌ها"
+  },
+  "model": {
+    "en": "Model",
+    "pos": "صفت/اسم",
+    "fa": "نمونه (قانون نمونه)"
+  },
+  "moreover": {
+    "en": "moreover",
+    "pos": "قید",
+    "fa": "افزون بر این / علاوه بر این"
+  },
+  "must": {
+    "en": "must",
+    "pos": "فعل کمکی",
+    "fa": "باید"
+  },
+  "national": {
+    "en": "national",
+    "pos": "صفت حقوقی",
+    "fa": "ملی / داخلی"
+  },
+  "nations": {
+    "en": "Nations",
+    "pos": "اسم جمع",
+    "fa": "ملل (سازمان ملل متحد)"
+  },
+  "negotiation": {
+    "en": "negotiation",
+    "pos": "اسم",
+    "fa": "مذاکره"
+  },
+  "new": {
+    "en": "New",
+    "pos": "صفت/نام خاص",
+    "fa": "نیو (کنوانسیون نیویورک)"
+  },
+  "not": {
+    "en": "not",
+    "pos": "قید نفی",
+    "fa": "نه / نیست"
+  },
+  "noted": {
+    "en": "noted",
+    "pos": "صفت مفعولی",
+    "fa": "اشاره‌شده / ذکرشده"
+  },
+  "obligations": {
+    "en": "obligations",
+    "pos": "اسم جمع حقوقی",
+    "fa": "تعهدات / الزامات"
+  },
+  "of": {
+    "en": "of",
+    "pos": "حرف اضافه",
+    "fa": "از /ِ (اضافه)"
+  },
+  "often": {
+    "en": "often",
+    "pos": "قید",
+    "fa": "غالباً / اغلب"
+  },
+  "on": {
+    "en": "on",
+    "pos": "حرف اضافه",
+    "fa": "بر / راجع به / در مورد"
+  },
+  "operative": {
+    "en": "operative",
+    "pos": "صفت حقوقی",
+    "fa": "اجرایی / عملیاتی"
+  },
+  "or": {
+    "en": "or",
+    "pos": "حرف ربط",
+    "fa": "یا"
+  },
+  "ordering": {
+    "en": "ordering",
+    "pos": "اسم حقوقی",
+    "fa": "نظم‌بخشی (private ordering: نظم‌بخشی خصوصی)"
+  },
+  "overriding": {
+    "en": "overriding",
+    "pos": "صفت حقوقی",
+    "fa": "برتری‌جو / فراگیر (قواعد آمره فراگیر)"
+  },
+  "particularly": {
+    "en": "particularly",
+    "pos": "قید",
+    "fa": "به‌ویژه / به‌خصوص"
+  },
+  "parties": {
+    "en": "parties",
+    "pos": "اسم جمع حقوقی",
+    "fa": "طرفین (قرارداد)"
+  },
+  "party": {
+    "en": "party",
+    "pos": "اسم حقوقی",
+    "fa": "طرف (قرارداد)"
+  },
+  "path": {
+    "en": "path",
+    "pos": "اسم",
+    "fa": "مسیر / راهکار"
+  },
+  "payment": {
+    "en": "payment",
+    "pos": "اسم",
+    "fa": "پرداخت"
+  },
+  "performance": {
+    "en": "performance",
+    "pos": "اسم حقوقی",
+    "fa": "اجرا / ایفای تعهد"
+  },
+  "permits": {
+    "en": "permits",
+    "pos": "فعل",
+    "fa": "اجازه می‌دهد / فراهم می‌آورد"
+  },
+  "perspective": {
+    "en": "perspective",
+    "pos": "اسم",
+    "fa": "دیدگاه / منظر"
+  },
+  "platforms": {
+    "en": "platforms",
+    "pos": "اسم جمع",
+    "fa": "بسترها / سکوها"
+  },
+  "pluralistic": {
+    "en": "pluralistic",
+    "pos": "صفت",
+    "fa": "متکثر / چندمنبعی"
+  },
+  "policy": {
+    "en": "policy",
+    "pos": "اسم حقوقی",
+    "fa": "نظم عمومی / سیاست"
+  },
+  "practical": {
+    "en": "practical",
+    "pos": "صفت",
+    "fa": "عملی / کاربردی"
+  },
+  "practice": {
+    "en": "practice",
+    "pos": "اسم حقوقی",
+    "fa": "رویه / عرف"
+  },
+  "practices": {
+    "en": "practices",
+    "pos": "اسم جمع",
+    "fa": "رویه‌ها / اقدامات"
+  },
+  "predictability": {
+    "en": "predictability",
+    "pos": "اسم",
+    "fa": "پیش‌بینی‌پذیری"
+  },
+  "primary": {
+    "en": "primary",
+    "pos": "صفت",
+    "fa": "اصلی / اولیه"
+  },
+  "principles": {
+    "en": "principles",
+    "pos": "اسم جمع حقوقی",
+    "fa": "اصول"
+  },
+  "private": {
+    "en": "private",
+    "pos": "صفت حقوقی",
+    "fa": "خصوصی"
+  },
+  "procedure": {
+    "en": "procedure",
+    "pos": "اسم حقوقی",
+    "fa": "آیین / تشریفات دادرسی یا داوری"
+  },
+  "produced": {
+    "en": "produced",
+    "pos": "صفت مفعولی",
+    "fa": "تولیدشده / ایجادشده"
+  },
+  "protection": {
+    "en": "protection",
+    "pos": "اسم",
+    "fa": "حمایت"
+  },
+  "public": {
+    "en": "public",
+    "pos": "صفت حقوقی",
+    "fa": "عمومی"
+  },
+  "questions": {
+    "en": "questions",
+    "pos": "اسم جمع",
+    "fa": "پرسش‌ها / مسائل"
+  },
+  "raises": {
+    "en": "raises",
+    "pos": "فعل",
+    "fa": "مطرح می‌سازد / برمی‌انگیزد"
+  },
+  "rather": {
+    "en": "rather",
+    "pos": "قید",
+    "fa": "بلکه / تا اینکه (rather than)"
+  },
+  "reading": {
+    "en": "reading",
+    "pos": "اسم مصدر",
+    "fa": "خوانش / بررسی متنی"
+  },
+  "reasonableness": {
+    "en": "reasonableness",
+    "pos": "اسم حقوقی",
+    "fa": "معقولیت"
+  },
+  "recognition": {
+    "en": "recognition",
+    "pos": "اسم حقوقی",
+    "fa": "شناسایی (احکام خارجی)"
+  },
+  "reconciled": {
+    "en": "reconciled",
+    "pos": "صفت مفعولی",
+    "fa": "سازگارشده / جمع‌شده"
+  },
+  "reduce": {
+    "en": "reduce",
+    "pos": "فعل",
+    "fa": "کاهش دادن"
+  },
+  "reduced": {
+    "en": "reduced",
+    "pos": "صفت مفعولی",
+    "fa": "کاهش‌یافته"
+  },
+  "references": {
+    "en": "references",
+    "pos": "اسم جمع",
+    "fa": "ارجاعات"
+  },
+  "reflects": {
+    "en": "reflects",
+    "pos": "فعل",
+    "fa": "بازتاب می‌دهد"
+  },
+  "regime": {
+    "en": "regime",
+    "pos": "اسم حقوقی",
+    "fa": "نظام / رژیم حقوقی"
+  },
+  "regulation": {
+    "en": "regulation",
+    "pos": "اسم حقوقی",
+    "fa": "تنظیم‌گری / مقررات‌گذاری"
+  },
+  "reinforced": {
+    "en": "reinforced",
+    "pos": "صفت مفعولی",
+    "fa": "تقویت‌شده"
+  },
+  "relating": {
+    "en": "relating",
+    "pos": "صفت فاعلی",
+    "fa": "مربوط به"
+  },
+  "relevant": {
+    "en": "relevant",
+    "pos": "صفت",
+    "fa": "مرتبط / ذی‌ربط"
+  },
+  "reliance": {
+    "en": "reliance",
+    "pos": "اسم",
+    "fa": "اتکا / تکیه"
+  },
+  "remains": {
+    "en": "remains",
+    "pos": "فعل",
+    "fa": "باقی می‌ماند"
+  },
+  "require": {
+    "en": "require",
+    "pos": "فعل",
+    "fa": "مستلزم بودن / ایجاب کردن"
+  },
+  "requirements": {
+    "en": "requirements",
+    "pos": "اسم جمع حقوقی",
+    "fa": "الزامات / شرایط"
+  },
+  "requires": {
+    "en": "requires",
+    "pos": "فعل",
+    "fa": "نیازمند است / ایجاب می‌کند"
+  },
+  "resolution": {
+    "en": "resolution",
+    "pos": "اسم حقوقی",
+    "fa": "حل‌وفصل (اختلافات)"
+  },
+  "respected": {
+    "en": "respected",
+    "pos": "صفت مفعولی",
+    "fa": "مورد احترام"
+  },
+  "risk": {
+    "en": "risk",
+    "pos": "اسم حقوقی-تجاری",
+    "fa": "ریسک / خطر"
+  },
+  "role": {
+    "en": "role",
+    "pos": "اسم",
+    "fa": "نقش"
+  },
+  "rules": {
+    "en": "rules",
+    "pos": "اسم جمع حقوقی",
+    "fa": "قواعد / مقررات"
+  },
+  "safeguards": {
+    "en": "safeguards",
+    "pos": "اسم جمع حقوقی",
+    "fa": "تدابیر حمایتی / ضمانت‌اجراها"
+  },
+  "sale": {
+    "en": "sale",
+    "pos": "اسم حقوقی",
+    "fa": "بیع / فروش"
+  },
+  "same": {
+    "en": "same",
+    "pos": "صفت",
+    "fa": "همان (at the same time: در عین حال)"
+  },
+  "sanctions": {
+    "en": "sanctions",
+    "pos": "اسم جمع حقوقی",
+    "fa": "تحریم‌ها"
+  },
+  "schmitthoff": {
+    "en": "Schmitthoff",
+    "pos": "نام خاص",
+    "fa": "کلایو اشمیتوف (نظریه‌پرداز حقوق تجارت بین‌الملل)"
+  },
+  "scholarly": {
+    "en": "scholarly",
+    "pos": "صفت",
+    "fa": "علمی / پژوهشی"
+  },
+  "scholarship": {
+    "en": "scholarship",
+    "pos": "اسم",
+    "fa": "آثار علمی / پژوهش‌های حقوقی"
+  },
+  "select": {
+    "en": "select",
+    "pos": "فعل",
+    "fa": "برگزیدن / انتخاب کردن"
+  },
+  "selecting": {
+    "en": "selecting",
+    "pos": "اسم مصدر",
+    "fa": "انتخاب کردن"
+  },
+  "sense": {
+    "en": "sense",
+    "pos": "اسم",
+    "fa": "راستا / معنا (in this sense: در همین راستا)"
+  },
+  "separable": {
+    "en": "separable",
+    "pos": "صفت حقوقی",
+    "fa": "مستقل و تفکیک‌پذیر (اصل استقلال شرط داوری)"
+  },
+  "serve": {
+    "en": "serve",
+    "pos": "فعل",
+    "fa": "عمل کردن / ایفای نقش کردن"
+  },
+  "set": {
+    "en": "set",
+    "pos": "اسم",
+    "fa": "مجموعه"
+  },
+  "setting": {
+    "en": "setting",
+    "pos": "اسم",
+    "fa": "بستر / محیط"
+  },
+  "settlement": {
+    "en": "settlement",
+    "pos": "اسم حقوقی",
+    "fa": "حل‌وفصل (اختلافات)"
+  },
+  "soft": {
+    "en": "soft",
+    "pos": "صفت",
+    "fa": "نرم (soft law: حقوق نرم)"
+  },
+  "sometimes": {
+    "en": "sometimes",
+    "pos": "قید",
+    "fa": "گاه / گاهی اوقات"
+  },
+  "sought": {
+    "en": "sought",
+    "pos": "صفت مفعولی",
+    "fa": "درخواست‌شده / مورد تقاضا"
+  },
+  "sources": {
+    "en": "sources",
+    "pos": "اسم جمع حقوقی",
+    "fa": "منابع (حقوقی)"
+  },
+  "specifications": {
+    "en": "specifications",
+    "pos": "اسم جمع",
+    "fa": "مشخصات (فنی یا قراردادی)"
+  },
+  "specify": {
+    "en": "specify",
+    "pos": "فعل",
+    "fa": "تعیین کردن / مشخص نمودن"
+  },
+  "standard": {
+    "en": "standard",
+    "pos": "صفت",
+    "fa": "استاندارد / نمونه"
+  },
+  "standardized": {
+    "en": "standardized",
+    "pos": "صفت مفعولی",
+    "fa": "استانداردشده"
+  },
+  "statutes": {
+    "en": "statutes",
+    "pos": "اسم جمع حقوقی",
+    "fa": "قوانین موضوعه"
+  },
+  "students": {
+    "en": "students",
+    "pos": "اسم جمع",
+    "fa": "دانشجویان"
+  },
+  "subject": {
+    "en": "subject",
+    "pos": "صفت",
+    "fa": "تابع / مشمول (subject to)"
+  },
+  "subsequent": {
+    "en": "subsequent",
+    "pos": "صفت",
+    "fa": "بعدی / متعاقب"
+  },
+  "such": {
+    "en": "such",
+    "pos": "صفت",
+    "fa": "همچون / از جمله (such as)"
+  },
+  "sum": {
+    "en": "sum",
+    "pos": "اسم",
+    "fa": "خلاصه (in sum: به‌طور خلاصه)"
+  },
+  "supplemented": {
+    "en": "supplemented",
+    "pos": "صفت مفعولی",
+    "fa": "تکمیل‌شده"
+  },
+  "system": {
+    "en": "system",
+    "pos": "اسم",
+    "fa": "نظام / سیستم"
+  },
+  "systems": {
+    "en": "systems",
+    "pos": "اسم جمع",
+    "fa": "نظام‌ها / سیستم‌ها"
+  },
+  "terminology": {
+    "en": "terminology",
+    "pos": "اسم",
+    "fa": "اصطلاح‌شناسی / اصطلاحات تخصصی"
+  },
+  "terms": {
+    "en": "terms",
+    "pos": "اسم جمع",
+    "fa": "اصطلاحات / شروط"
+  },
+  "textual": {
+    "en": "textual",
+    "pos": "صفت",
+    "fa": "متنی / لفظی"
+  },
+  "than": {
+    "en": "than",
+    "pos": "حرف ربط",
+    "fa": "از / تا اینکه"
+  },
+  "that": {
+    "en": "that",
+    "pos": "حرف ربط/ضمیر",
+    "fa": "که / آن"
+  },
+  "the": {
+    "en": "the",
+    "pos": "حرف تعریف معین",
+    "fa": "حرف تعریف معین (در فارسی ترجمه نمی‌شود)"
+  },
+  "therefore": {
+    "en": "therefore",
+    "pos": "قید",
+    "fa": "ازاین‌رو / بنابراین"
+  },
+  "they": {
+    "en": "they",
+    "pos": "ضمیر",
+    "fa": "آنها"
+  },
+  "this": {
+    "en": "this",
+    "pos": "صفت/ضمیر اشاره",
+    "fa": "این"
+  },
+  "those": {
+    "en": "those",
+    "pos": "ضمیر اشاره جمع",
+    "fa": "آن‌ها / مواردی که"
+  },
+  "through": {
+    "en": "through",
+    "pos": "حرف اضافه",
+    "fa": "از طریق / از رهگذر"
+  },
+  "time": {
+    "en": "time",
+    "pos": "اسم",
+    "fa": "زمان / عین حال (at the same time)"
+  },
+  "timely": {
+    "en": "timely",
+    "pos": "صفت",
+    "fa": "به‌موقع"
+  },
+  "to": {
+    "en": "to",
+    "pos": "حرف اضافه",
+    "fa": "به / برای"
+  },
+  "trade": {
+    "en": "trade",
+    "pos": "اسم",
+    "fa": "تجارت / بازرگانی"
+  },
+  "transaction": {
+    "en": "transaction",
+    "pos": "اسم",
+    "fa": "مبادله / معامله"
+  },
+  "transactions": {
+    "en": "transactions",
+    "pos": "اسم جمع",
+    "fa": "معاملات"
+  },
+  "transnational": {
+    "en": "transnational",
+    "pos": "صفت حقوقی",
+    "fa": "فراملی"
+  },
+  "treated": {
+    "en": "treated",
+    "pos": "صفت مفعولی",
+    "fa": "تلقی‌شده / محسوب‌شده"
+  },
+  "treaties": {
+    "en": "treaties",
+    "pos": "اسم جمع حقوقی",
+    "fa": "معاهدات"
+  },
+  "tribunals": {
+    "en": "tribunals",
+    "pos": "اسم جمع حقوقی",
+    "fa": "دیوان‌های داوری"
+  },
+  "typically": {
+    "en": "typically",
+    "pos": "قید",
+    "fa": "معمولاً / به‌طور متعارف"
+  },
+  "uncertainty": {
+    "en": "uncertainty",
+    "pos": "اسم",
+    "fa": "عدم قطعیت / ابهام"
+  },
+  "uncitral": {
+    "en": "UNCITRAL",
+    "pos": "مخفف حقوقی",
+    "fa": "آنسیترال (کمیسیون حقوق تجارت بین‌الملل سازمان ملل)"
+  },
+  "underlying": {
+    "en": "underlying",
+    "pos": "صفت حقوقی",
+    "fa": "اصلی / پایه (underlying contract: قرارداد اصلی)"
+  },
+  "underpins": {
+    "en": "underpins",
+    "pos": "فعل",
+    "fa": "تقویت می‌کند / پشتوانه قرار می‌گیرد"
+  },
+  "understood": {
+    "en": "understood",
+    "pos": "صفت مفعولی",
+    "fa": "درک‌شده / دانسته‌شده"
+  },
+  "unfair": {
+    "en": "unfair",
+    "pos": "صفت",
+    "fa": "ناعادلانه / غیرمنصفانه"
+  },
+  "uniform": {
+    "en": "uniform",
+    "pos": "صفت",
+    "fa": "یکنواخت / یکنواخت‌ساز"
+  },
+  "uniformity": {
+    "en": "uniformity",
+    "pos": "اسم",
+    "fa": "یکنواختی / همسان‌سازی"
+  },
+  "united": {
+    "en": "United",
+    "pos": "صفت",
+    "fa": "متحد (سازمان ملل متحد)"
+  },
+  "usage": {
+    "en": "usage",
+    "pos": "اسم حقوقی",
+    "fa": "عرف (trade usage: عرف تجاری)"
+  },
+  "validity": {
+    "en": "validity",
+    "pos": "اسم حقوقی",
+    "fa": "اعتبار (قانونی)"
+  },
+  "vehicle": {
+    "en": "vehicle",
+    "pos": "اسم",
+    "fa": "ابزار / وسیله"
+  },
+  "when": {
+    "en": "when",
+    "pos": "قید/حرف ربط",
+    "fa": "هنگامی که"
+  },
+  "where": {
+    "en": "where",
+    "pos": "حرف ربط/قید",
+    "fa": "در مواردی که / در صورت"
+  },
+  "which": {
+    "en": "which",
+    "pos": "ضمیر موصولی",
+    "fa": "که"
+  },
+  "while": {
+    "en": "while",
+    "pos": "حرف ربط",
+    "fa": "در حالی که / هرچند"
+  },
+  "whole": {
+    "en": "whole",
+    "pos": "اسم",
+    "fa": "کلِ واحد (as a whole: به‌مثابه یک کل)"
+  },
+  "widely": {
+    "en": "widely",
+    "pos": "قید",
+    "fa": "به‌طور گسترده"
+  },
+  "with": {
+    "en": "with",
+    "pos": "حرف اضافه",
+    "fa": "با / به"
+  },
+  "york": {
+    "en": "York",
+    "pos": "نام خاص",
+    "fa": "نیویورک"
+  }
+}

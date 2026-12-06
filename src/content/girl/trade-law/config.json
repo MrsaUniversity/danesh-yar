@@ -1,0 +1,144 @@
+{
+  "chapterLabels": {
+    "sec1": "بخش ۱ (مبانی حقوق تجارت بین‌الملل)",
+    "sec2": "بخش ۲ (قراردادهای بازرگانی بین‌المللی)",
+    "all": "هر دو بخش ۱ و ۲ (جامع)"
+  },
+  "versionLabels": {
+    "A": "نسخه A (واژگان تخصصی)",
+    "B": "نسخه B (درک مفاهیم حقوقی)",
+    "C": "نسخه C (چالش ترکیبی)"
+  },
+  "diffConfig": {
+    "easy": {
+      "label": "آسان",
+      "cls": "qg-diff-easy",
+      "time": 20,
+      "points": 2
+    },
+    "medium": {
+      "label": "متوسط",
+      "cls": "qg-diff-medium",
+      "time": 15,
+      "points": 3
+    },
+    "hard": {
+      "label": "سخت",
+      "cls": "qg-diff-hard",
+      "time": 10,
+      "points": 4
+    }
+  },
+  "spDiffMeta": {
+    "easy": {
+      "label": "آسان (۲-۴ حرفی)",
+      "cls": "qg-diff-easy",
+      "time": 30,
+      "points": [
+        3,
+        2,
+        1
+      ]
+    },
+    "medium": {
+      "label": "متوسط (۵-۷ حرفی)",
+      "cls": "qg-diff-medium",
+      "time": 45,
+      "points": [
+        5,
+        3,
+        1
+      ]
+    },
+    "hard": {
+      "label": "سخت (۸+ حرفی)",
+      "cls": "qg-diff-hard",
+      "time": 60,
+      "points": [
+        7,
+        4,
+        2
+      ]
+    }
+  },
+  "srsStageLabels": [
+    "یادگیری اولیه",
+    "همان شب",
+    "روز بعد",
+    "۳ روز بعد",
+    "۷ روز بعد",
+    "۱۴ روز بعد"
+  ],
+  "defaultSrsIntervals": [
+    0,
+    6,
+    24,
+    72,
+    168,
+    336
+  ],
+  "stopWords": {
+    "the": 1,
+    "and": 1,
+    "for": 1,
+    "are": 1,
+    "its": 1,
+    "can": 1,
+    "may": 1,
+    "not": 1,
+    "this": 1,
+    "that": 1,
+    "they": 1,
+    "with": 1,
+    "from": 1,
+    "also": 1,
+    "both": 1,
+    "such": 1,
+    "than": 1,
+    "when": 1,
+    "where": 1,
+    "which": 1,
+    "while": 1,
+    "those": 1,
+    "either": 1,
+    "same": 1,
+    "many": 1,
+    "often": 1,
+    "must": 1,
+    "into": 1,
+    "upon": 1,
+    "over": 1,
+    "more": 1,
+    "most": 1,
+    "some": 1,
+    "only": 1,
+    "just": 1,
+    "very": 1,
+    "much": 1,
+    "even": 1,
+    "still": 1,
+    "well": 1,
+    "all": 1,
+    "any": 1,
+    "each": 1,
+    "one": 1,
+    "two": 1,
+    "too": 1,
+    "out": 1,
+    "off": 1,
+    "via": 1,
+    "have": 1,
+    "has": 1,
+    "had": 1,
+    "been": 1,
+    "being": 1,
+    "were": 1,
+    "was": 1,
+    "will": 1,
+    "would": 1,
+    "could": 1,
+    "should": 1,
+    "their": 1,
+    "there": 1
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "sec1": {
+    "id": "sec1",
+    "badge": "بخش ۱",
+    "faTitle": "مبانی حقوق تجارت بین‌الملل (بخش ۱)",
+    "enTitle": "SECTION 1 - Foundations of International Trade Law",
+    "ttsIntro": "Section 1. Foundations of International Trade Law. ",
+    "paragraphs": [
+      {
+        "id": 1,
+        "label": "پاراگراف ۱: تعریف، منابع متکثر و دو بُعد خصوصی و عمومی",
+        "en": "International trade law constitutes the body of legal rules governing cross-border commercial activity. Its foundations are pluralistic: they arise from domestic legislation, international treaties, general principles of contract and commercial law, and transnational instruments developed by trade practice. In the classic formulation associated with Schmitthoff, the discipline reflects both the \"private\" dimension of commerce particularly through contract, arbitration, and payment mechanisms and the \"public\" dimension through regulation of trade, the settlement of disputes, and safeguards against unfair practices.",
+        "fa": "حقوق تجارت بین‌الملل، مجموعه قواعد حقوقی حاکم بر فعالیت‌های بازرگانی فرامرزی را تشکیل می‌دهد. مبانی این شاخه حقوقی متکثر (چندمنبعی) است؛ بدین معنا که از قانون‌گذاری داخلی، معاهدات بین‌المللی، اصول کلی حقوق قراردادها و حقوق تجارت و نیز اسناد فراملیِ شکل‌گرفته در رویه تجاری سرچشمه می‌گیرند. در صورت‌بندی کلاسیک منتسب به «اشمیتوف»، این رشته هم بُعد «خصوصی» بازرگانی را (به‌ویژه از رهگذر قرارداد، داوری و سازوکارهای پرداخت) بازتاب می‌دهد و هم بُعد «عمومی» آن را از طریق تنظیم‌گری تجارت، حل‌وفصل اختلافات و تدابیر حمایتی در برابر رویه‌های ناعادلانه."
+      },
+      {
+        "id": 2,
+        "label": "پاراگراف ۲: یکنواخت‌سازی، پیش‌بینی‌پذیری و حاکمیت اراده",
+        "en": "A key feature of international trade law is its reliance on uniformity and predictability. Uniform instruments, such as the United Nations Convention on Contracts for the International Sale of Goods (CISG), the UNCITRAL Model Law on International Commercial Arbitration, and the UNCITRAL Arbitration Rules, aim to reduce transaction costs and uncertainty by harmonising legal concepts and operative rules. At the same time, the role of party autonomy remains central. As noted in the scholarship of Goode, international commercial contracts often allow parties to select governing law, specify arbitral procedure, and incorporate trade terms (e.g., Incoterms) to achieve functional equivalence across jurisdictions.",
+        "fa": "یکی از ویژگی‌های کلیدی حقوق تجارت بین‌الملل، اتکای آن بر یکنواختی (همسان‌سازی) و پیش‌بینی‌پذیری است. اسناد یکنواخت‌ساز، از جمله کنوانسیون سازمان ملل متحد راجع به قراردادهای بیع بین‌المللی کالا (CISG)، قانون نمونه آنسیترال در مورد داوری تجاری بین‌المللی و قواعد داوری آنسیترال، در پی آن‌اند که با هماهنگ‌سازی مفاهیم حقوقی و قواعد اجرایی، هزینه‌های مبادله و عدم قطعیت حقوقی را کاهش دهند. در عین حال، نقش اصل حاکمیت اراده طرفین همچنان محوری باقی می‌ماند. همان‌گونه که در آثار علمی «گود» اشاره شده است، قراردادهای بازرگانی بین‌المللی غالباً به طرفین اجازه می‌دهند تا قانون حاکم را برگزینند، آیین داوری را تعیین کنند و اصطلاحات تجاری (مانند اینکوترمز) را در قرارداد بگنجانند تا در میان نظام‌های حقوقی مختلف به «هم‌ارزی کارکردی» دست یابند."
+      },
+      {
+        "id": 3,
+        "label": "پاراگراف ۳: قواعد آمره، نظم عمومی و کنوانسیون نیویورک",
+        "en": "Another foundational element is the interplay between mandatory rules and contract. International transactions may be subject to overriding statutes relating to competition, sanctions, export controls, consumer protection, and anti-corruption. Moreover, public policy considerations can limit contractual freedom, for example when enforcement of a foreign award is sought. The New York Convention on the Recognition and Enforcement of Foreign Arbitral Awards (1958) further underpins confidence in arbitration by creating a widely accepted enforcement regime.",
+        "fa": "عنصر بنیادین دیگر، تعامل میان قواعد آمره و قرارداد است. معاملات بین‌المللی ممکن است تابع قوانین برتری‌جو (قواعد آمره فراگیر) در حوزه‌هایی نظیر حقوق رقابت، تحریم‌ها، کنترل‌های صادراتی، حمایت از مصرف‌کننده و مبارزه با فساد باشند. افزون بر این، ملاحظات نظم عمومی می‌تواند آزادی قراردادی را محدود سازد؛ برای نمونه، هنگامی که اجرای یک رأی داوری خارجی درخواست می‌شود. کنوانسیون نیویورک راجع به شناسایی و اجرای احکام داوری خارجی (۱۹۵۸) نیز با ایجاد یک نظام اجراییِ به‌طور گسترده پذیرفته‌شده، اعتماد به نهاد داوری را بیش از پیش تقویت می‌کند."
+      },
+      {
+        "id": 4,
+        "label": "پاراگراف ۴: رویکرد نظام‌مند در مطالعه حقوق تجارت بین‌الملل",
+        "en": "Consequently, students must approach international trade law as a system rather than a set of isolated doctrines. The discipline requires attention to sources (treaties, instruments, case law, and doctrine), methods of interpretation, and the practical architecture of international contracting and dispute settlement.",
+        "fa": "در نتیجه، دانشجویان باید به حقوق تجارت بین‌الملل نه به‌مثابه مجموعه‌ای از دکترین‌های مجزا، بلکه به‌عنوان یک نظام (سیستم) منسجم بنگرند. این رشته نیازمند توجه دقیق به منابع (معاهدات، اسناد بین‌المللی، رویه قضایی و دکترین)، روش‌های تفسیر و نیز ساختار عملیِ انعقاد قراردادهای بین‌المللی و حل‌وفصل اختلافات است."
+      }
+    ]
+  },
+  "sec2": {
+    "id": "sec2",
+    "badge": "بخش ۲",
+    "faTitle": "قراردادهای بازرگانی بین‌المللی (بخش ۲)",
+    "enTitle": "SECTION 2 – International Commercial Contracts",
+    "ttsIntro": "Section 2. International Commercial Contracts. ",
+    "paragraphs": [
+      {
+        "id": 1,
+        "label": "پاراگراف ۱: کارکرد قراردادهای بازرگانی بین‌المللی و استانداردسازی مفاهیم",
+        "en": "International commercial contracts serve as the primary vehicle for allocating risk, defining performance obligations, and selecting dispute settlement mechanisms in cross-border transactions. From the perspective of international trade practice, contracts are not merely instruments of private ordering; they are also platforms through which standardized meanings are produced and uncertainty is reduced. Terminology and documentation—such as trade terms, letters of credit, and Incoterms-like delivery concepts—are therefore central to contract formation and interpretation.",
+        "fa": "قراردادهای بازرگانی بین‌المللی به‌عنوان ابزار اصلی برای تخصیص ریسک، تعریف تعهدات اجرایی و انتخاب سازوکارهای حل‌وفصل اختلافات در معاملات فرامرزی عمل می‌کنند. از دیدگاه رویه تجارت بین‌الملل، قراردادها صرفاً ابزارهایی برای نظم‌بخشی خصوصی نیستند؛ بلکه بسترهایی نیز به‌شمار می‌روند که از طریق آن‌ها معانی استانداردشده تولید و عدم قطعیت کاهش می‌یابد. ازاین‌رو، اصطلاحات و اسناد تجاری—همچون اصطلاحات بازرگانی، اعتبارات اسنادی و مفاهیم تحویل کالا مشابه اینکوترمز—در انعقاد و تفسیر قرارداد نقشی محوری دارند."
+      },
+      {
+        "id": 2,
+        "label": "پاراگراف ۲: هماهنگ‌سازی انتظارات، حاکمیت اراده و قواعد آمره",
+        "en": "A distinctive feature of international contract law is the emphasis on harmonising contractual expectations across legal systems. Parties commonly choose either a national governing law or an arbitration-based dispute resolution path, sometimes supplemented by contractual \"soft law\" references (e.g., trade usage and standard contract terms). The concept of party autonomy, while widely respected, must be reconciled with mandatory rules such as those relating to legality, sanctions, competition, and anti-corruption. In this sense, contract interpretation may also engage considerations of good faith, reasonableness and commercial reasonableness—principles frequently discussed in international instruments and scholarly commentary.",
+        "fa": "یکی از ویژگی‌های متمایز حقوق قراردادهای بین‌المللی، تأکید بر هماهنگ‌سازی انتظارات قراردادی در میان نظام‌های حقوقی مختلف است. طرفین معمولاً یا یک قانون حاکم ملی و یا مسیر حل‌وفصل اختلافات مبتنی بر داوری را برمی‌گزینند که گاه با ارجاعات قراردادی به «حقوق نرم» (مانند عرف تجاری و شروط قراردادی استاندارد) تکمیل می‌شود. مفهوم اصل حاکمیت اراده طرفین، هرچند به‌طور گسترده مورد احترام است، اما باید با قواعد آمره—از جمله قواعد مربوط به مشروعیت، تحریم‌ها، حقوق رقابت و مبارزه با فساد—سازگار شود. در همین راستا، تفسیر قرارداد ممکن است ملاحظات حسن نیت، معقولیت و معقولیت تجاری را نیز در بر گیرد؛ اصولی که به‌طور مکرر در اسناد بین‌المللی و دکترین حقوقی (تفسیرهای علمی) مورد بحث قرار می‌گیرند."
+      },
+      {
+        "id": 3,
+        "label": "پاراگراف ۳: روش‌شناسی تفسیر قراردادها و تعامل شروط صریح و ضمنی",
+        "en": "Interpretation of international contracts raises methodological questions. Courts and tribunals may consider textual meaning, context, subsequent conduct, trade usage, and the negotiation history where relevant. The interplay between express terms and implied terms is particularly important. For instance, obligations concerning timely delivery, conformity with specifications, and allocation of costs often require a careful reading of the contract as a whole.",
+        "fa": "تفسیر قراردادهای بین‌المللی پرسش‌های روش‌شناختی را مطرح می‌سازد. دادگاه‌ها و دیوان‌های داوری ممکن است در صورت ارتباط، معنای متنی (لفظی)، بافتار (زمینه قرارداد)، رفتار بعدی طرفین، عرف تجاری و پیشینه مذاکرات را مد نظر قرار دهند. تعامل میان شروط صریح و شروط ضمنی از اهمیت ویژه‌ای برخوردار است. برای نمونه، تعهدات مربوط به تحویل به‌موقع، انطباق کالا با مشخصات قراردادی و تخصیص هزینه‌ها غالباً مستلزم خوانشی دقیق از قرارداد به‌مثابه یک کلِ واحد است."
+      },
+      {
+        "id": 4,
+        "label": "پاراگراف ۴: قانون حاکم بر انعقاد و اعتبار قرارداد و استقلال شرط داوری",
+        "en": "Another practical aspect is the law governing formation and validity. Issues such as capacity, formal requirements, and defects of consent are often governed by the applicable conflict-of-laws rules. Where contracts include arbitration clauses, the clause is typically treated as separable (a doctrine reinforced in many arbitral legal systems), meaning that its validity is assessed independently of the underlying contract.",
+        "fa": "جنبه عملی دیگر، قانون حاکم بر انعقاد و اعتبار قرارداد است. مسائلی همچون اهلیت، الزامات شکلی و عیوب رضا غالباً تابع قواعد حل تعارض قوانینِ قابل اعمال هستند. در مواردی که قراردادها شامل شروط داوری باشند، شرط داوری معمولاً مستقل و تفکیک‌پذیر تلقی می‌شود (دکترینی که در بسیاری از نظام‌های حقوقی داوری تقویت شده است)، بدین معنا که اعتبار آن به‌صورت مستقل از قرارداد اصلی ارزیابی می‌گردد."
+      },
+      {
+        "id": 5,
+        "label": "پاراگراف ۵: جمع‌بندی؛ پیوند میان حاکمیت اراده و کنترل حقوقی",
+        "en": "In sum, international contract law is best understood as a blend of autonomy and control: autonomy permits flexible commercial arrangements, while control ensures legitimacy, fairness, and enforceability in a transnational setting.",
+        "fa": "به‌طور خلاصه، حقوق قراردادهای بین‌المللی را بهتر است ترکیبی از حاکمیت اراده و کنترل دانست: حاکمیت اراده امکان ترتیب‌دادن توافقات تجاری انعطاف‌پذیر را فراهم می‌آورد، در حالی که کنترل، مشروعیت، انصاف و قابلیت اجرا را در بستری فراملی تضمین می‌کند."
+      }
+    ]
+  }
+}

@@ -1,5 +1,5 @@
 import React, { Suspense } from "react";
-import { SectionDispatcher } from "@/components/sections/SectionDispatcher";
+import { GirlSectionRunner } from "@/components/girl-apps/GirlModuleMount";
 import { Skeleton } from "@/components/ui/skeleton";
 
 export default async function GirlSectionPage({
@@ -10,7 +10,7 @@ export default async function GirlSectionPage({
   const { section } = await params;
   return (
     <Suspense fallback={<Skeleton className="h-64 w-full rounded-2xl" />}>
-      <SectionDispatcher panel="girl" section={section} />
+      <GirlSectionRunner section={section} />
     </Suspense>
   );
 }

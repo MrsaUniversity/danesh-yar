@@ -1,0 +1,1367 @@
+{
+  "articleData": {
+    "meta": {
+      "en_title": "Resolution of Disputes Arising from International Petroleum Transactions Involving IOCs",
+      "fa_title": "حل‌وفصل اختلافات ناشی از معاملات بین‌المللی نفتی با مشارکت شرکت‌های بین‌المللی نفتی (IOCs)",
+      "author_en": "Festus E. Ujobolo",
+      "author_fa": "فستوس ای. اوجوبولو (Festus E. Ujobolo)",
+      "author_note_en": "FE Ujobolo, BSc (RSUST), LLB (NDU), BL (Kano), LLM (NDU) and PhD student of Petroleum and Environmental Law, Post Graduate School, Niger Delta University, Amassoma, Bayelsa State. Email: ujobolo@yahoo. Mobile Number: 08037088967",
+      "author_note_fa": "فستوس ای. اوجوبولو (FE Ujobolo)، کارشناسی (RSUST)، کارشناسی حقوق (NDU)، گواهینامه وکالت (BL کانو)، کارشناسی ارشد حقوق (NDU) و دانشجوی دکتری حقوق نفت و محیط زیست، دانشکده تحصیلات تکمیلی، دانشگاه دلتای نیجر، آماسوما، ایالت بایلسا. ایمیل: ujobolo@yahoo. شماره همراه: 08037088967",
+      "affiliation_fa": "دانشجوی دکتری حقوق نفت و محیط زیست، دانشکده تحصیلات تکمیلی، دانشگاه دلتای نیجر (Niger Delta University)، آماسوما، ایالت بایلسا، نیجریه",
+      "affiliation_en": "PhD student of Petroleum and Environmental Law, Post Graduate School, Niger Delta University, Amassoma, Bayelsa State",
+      "author_profile_url": "",
+      "orcid": "",
+      "journal": "Nnamdi Azikiwe University Journal of Commercial and Property Law (NAU.JCPL)",
+      "volume_issue": "Vol. 12(2)",
+      "pages": "55–63 (9 صفحه PDF)",
+      "published_online": "May, 2025",
+      "issn": "2736-0342",
+      "doi": "",
+      "publisher_url": "https://journals.unizik.edu.ng/jcpl/index",
+      "icc_2025_url": "",
+      "citation_apa": "Ujobolo, F. E. (2025). Resolution of disputes arising from international petroleum transactions involving IOCs. Nnamdi Azikiwe University Journal of Commercial and Property Law (NAU.JCPL), 12(2), 55–63.",
+      "citation_fa": "اوجوبولو، فستوس ای. (۲۰۲۵). حل‌وفصل اختلافات ناشی از معاملات بین‌المللی نفتی با مشارکت شرکت‌های بین‌المللی نفتی (IOCs). مجله حقوق تجارت و مالکیت دانشگاه ننامدی آزیکیوه (NAU.JCPL)، دوره ۱۲، شماره ۲، صص ۵۵–۶۳.",
+      "access_status_title": "منبع کامل و شفافیت محتوایی",
+      "access_status_body": "تمامی بخش‌های این سامانه مستقیماً از فایل PDF کامل مقاله (۹ صفحه چاپی، صفحات ۵۵ تا ۶۳) استخراج و ترجمه شده است. بخش‌های عین متن انگلیسی با برچسب «متن اصلی»، بخش‌های ترجمه با برچسب «ترجمه» و بخش‌های تحلیل تکمیلی، اسلایدها و پرسش‌وپاسخ با برچسب «تحلیل تکمیلی، نه سخن نویسنده» مشخص شده‌اند. در PDF اصلی، شناسه DOI و ORCID درج نشده است و به همین دلیل این فیلدها پنهان نگه داشته شده‌اند."
+    },
+    "abstract": {
+      "en": "The resolution of disputes involving international petroleum transactions all fall within the purview of upstream petroleum sector in the oil and gas industry involving big multi-national oil companies like Royal Dutch Plc, NNPCL, Total Energies, ExxonMobil, Chevron Corporation, etc. However, disputes in the oil and gas industry take an almost infinite variety of forms and therefore when considering the best practices for resolution of oil and gas disputes in the upstream sector, no particular mechanism of alternative dispute resolution (ADR) fits all. Some disputes can be more amenable to resolution through a particular process or in a particular form than others. These mechanisms of alternative dispute resolution include negotiation, mediation, conciliation, arbitration. Alternative dispute resolution is simply a process of initiating alternative methods and procedures in the resolution of disputes in the oil and gas industry without resorting to litigation, which is more expensive and time consuming. Alternative dispute resolution provides a confidential and alternative way or method of tackling legal disputes in the oil and gas sector without going through the litigation or court system. Using doctrinal research methodology, this paper provides a comprehensive review of the dispute settlement mechanisms and also analyzes advantages, problems of settlement of international transaction and possible solution and ways to tackle the menace. The sources of authority and information are mainly from primary sources of data and they include statutes, case law and customs. The findings of the paper show that alternative dispute resolution mechanisms is relatively effective in the oil and gas industry in Nigeria and that the alternative dispute resolution mechanisms used in the upstream sector of the oil and gas industry are arbitration and mediation alone in line with the new Arbitration and Mediation Act 2023. It is recommended that all oil and gas disputes should be settled through alternative dispute resolution mechanisms to enable for the smooth running of the oil and gas industry and that the power to make binding decisions is of fundamental importance, and thus distinguishes arbitration and mediation as methods of resolving disputes from other alternative dispute resolution procedures in arriving at a negotiated settlement.",
+      "fa": "حل‌وفصل اختلافات مربوط به معاملات بین‌المللی نفتی، همگی در حیطه بخش بالادستی صنعت نفت و گاز قرار می‌گیرند و شرکت‌های بزرگ چندملیتی نفتی مانند رویال داچ (Royal Dutch Plc)، شرکت ملی نفت نیجریه (NNPCL)، توتال انرژی (Total Energies)، اکسون‌موبیل (ExxonMobil)، شورون (Chevron Corporation) و غیره را در بر می‌گیرند. با این حال، اختلافات در صنعت نفت و گاز شکل‌های تقریباً بی‌شماری به خود می‌گیرند و ازاین‌رو هنگام بررسی بهترین رویه‌ها برای حل‌وفصل اختلافات نفت و گاز در بخش بالادستی، هیچ سازوکار واحدی از حل‌وفصل جایگزین اختلافات (ADR) برای همه موارد مناسب نیست. برخی اختلافات ممکن است برای حل‌وفصل از طریق فرایندی خاص یا در قالبی معین، آمادگی بیشتری نسبت به سایر موارد داشته باشند. این سازوکارهای حل‌وفصل جایگزین اختلافات شامل مذاکره، میانجی‌گری، سازش و داوری هستند. حل‌وفصل جایگزین اختلافات به‌سادگی فرایند به‌کارگیری روش‌ها و رویه‌های جایگزین در حل‌وفصل اختلافات صنعت نفت و گاز، بدون توسل به دادرسی قضایی است که پرهزینه‌تر و زمان‌برتر است. حل‌وفصل جایگزین اختلافات شیوه یا روشی محرمانه و جایگزین برای رسیدگی به اختلافات حقوقی در بخش نفت و گاز بدون ورود به نظام دادرسی یا دادگاه‌ها فراهم می‌کند. این مقاله با استفاده از روش‌شناسی پژوهش دکترینال (تحلیل متون و منابع حقوقی)، مروری جامع بر سازوکارهای حل‌وفصل اختلافات ارائه می‌دهد و همچنین مزایا، مشکلات حل‌وفصل معاملات بین‌المللی و راه‌حل‌های ممکن و شیوه‌های مقابله با این معضل را تحلیل می‌کند. منابع استنادی و اطلاعاتی عمدتاً از منابع دست‌اول داده‌ها هستند و شامل قوانین موضوعه، رویه قضایی و عرف‌ها می‌شوند. یافته‌های مقاله نشان می‌دهد که سازوکارهای حل‌وفصل جایگزین اختلافات در صنعت نفت و گاز نیجریه نسبتاً مؤثر است و سازوکارهای حل‌وفصل جایگزین مورد استفاده در بخش بالادستی صنعت نفت و گاز، همسو با قانون جدید داوری و میانجی‌گری ۲۰۲۳ (Arbitration and Mediation Act 2023)، صرفاً داوری و میانجی‌گری هستند. پیشنهاد می‌شود تمام اختلافات نفت و گاز از طریق سازوکارهای حل‌وفصل جایگزین اختلافات حل‌وفصل شوند تا تداوم روان فعالیت‌های صنعت نفت و گاز ممکن شود و همچنین صلاحیت صدور تصمیمات الزام‌آور از اهمیت بنیادین برخوردار است و بدین ترتیب داوری و میانجی‌گری را به‌عنوان روش‌های حل‌وفصل اختلافات از سایر رویه‌های حل‌وفصل جایگزین در دستیابی به یک سازش مذاکره‌شده متمایز می‌سازد.",
+      "keywords_en": [
+        "Dispute resolution",
+        "settlement",
+        "arbitration",
+        "mediation",
+        "upstream sector"
+      ],
+      "keywords_fa": [
+        "حل‌وفصل اختلافات",
+        "تسویه / سازش",
+        "داوری",
+        "میانجی‌گری",
+        "بخش بالادستی"
+      ]
+    },
+    "englishSections": [
+      {
+        "id": "en-abstract",
+        "title": "Abstract & Keywords",
+        "page": "p. 1 (55)",
+        "badge": "original",
+        "badgeLabel": "متن اصلی",
+        "paragraphs": [
+          "The resolution of disputes involving international petroleum transactions all fall within the purview of upstream petroleum sector in the oil and gas industry involving big multi-national oil companies like Royal Dutch Plc, NNPCL, Total Energies, ExxonMobil, Chevron Corporation, etc. However, disputes in the oil and gas industry take an almost infinite variety of forms and therefore when considering the best practices for resolution of oil and gas disputes in the upstream sector, no particular mechanism of alternative dispute resolution (ADR) fits all. Some disputes can be more amenable to resolution through a particular process or in a particular form than others. These mechanisms of alternative dispute resolution include negotiation, mediation, conciliation, arbitration. Alternative dispute resolution is simply a process of initiating alternative methods and procedures in the resolution of disputes in the oil and gas industry without resorting to litigation, which is more expensive and time consuming. Alternative dispute resolution provides a confidential and alternative way or method of tackling legal disputes in the oil and gas sector without going through the litigation or court system. Using doctrinal research methodology, this paper provides a comprehensive review of the dispute settlement mechanisms and also analyzes advantages, problems of settlement of international transaction and possible solution and ways to tackle the menace. The sources of authority and information are mainly from primary sources of data and they include statutes, case law and customs. The findings of the paper show that alternative dispute resolution mechanisms is relatively effective in the oil and gas industry in Nigeria and that the alternative dispute resolution mechanisms used in the upstream sector of the oil and gas industry are arbitration and mediation alone in line with the new Arbitration and Mediation Act 2023. It is recommended that all oil and gas disputes should be settled through alternative dispute resolution mechanisms to enable for the smooth running of the oil and gas industry and that the power to make binding decisions is of fundamental importance, and thus distinguishes arbitration and mediation as methods of resolving disputes from other alternative dispute resolution procedures in arriving at a negotiated settlement.",
+          "Keywords: Dispute resolution, settlement, arbitration, mediation, upstream sector"
+        ]
+      },
+      {
+        "id": "en-sec1",
+        "title": "1. Introduction",
+        "page": "pp. 1–2 (55–56)",
+        "badge": "original",
+        "badgeLabel": "متن اصلی",
+        "paragraphs": [
+          "Disputes in the oil and gas industry take an almost infinite variety of forms. Some disputes will be more amenable to resolution through a particular process or in a particular form than others and these disputes can be either vertical or horizontal. The vertical disputes occur between parties in different industry segments or tiers and these tiers consists of the host governments (as owners of the resources), the second tier is the oil and gas companies (Shell), the third tier are service providers (Halliburton, Schlumberger) while the fourth tier are equipment providers. Disputes between the first and second tier protagonists normally concern host government contracts such as concessions, production sharing contracts, risk service contracts whereas disputes between oil companies and service providers often concern master service agreements. Horizontal disputes on the other hand occur between parties of the same tier or between states, for example, boarder disputes between oil companies in co-venture relationships, joint operating agreement, farm-out agreement, asset sale and finally among service and equipment providers like deep water horizon disaster. Construction disputes often involve owners, contractors, subcontractors and equipment suppliers. Disputes can also be categorized based on where they occur in the oil and gas value chain like the upstream, midstream or downstream. The disputes can be classified based on when they occur during the project life cycle, for example in the upstream sector disputes occur during exploration, appraisal, development, production and decommissioning The complexity of the legal framework and commercial matrix in which these disputes arise or occur almost guarantees the impossibility of any easy or effortless solution.",
+          "The oil and gas industry has long been a leader in promoting the resolution of industry disputes through the use of binding arbitration and the issue is whether resolutions arising from international petroleum pose a difficult task or whether there are problems of settlement of international petroleum transactions and the possibility of resolving such problems. In the international sphere, the often mentioned Abu Dhabi, Qatar, ARAMCO, Amin-oil, and Libya cases played a critical role in promoting the acceptance of investor-state arbitration and the applicability of international law to oil and gas industry disputes involving host nations. Today, the vast majority of international commercial oil and gas disputes are resolved through arbitration. Arbitration of domestic oil and gas disputes also gained an early foothold in the United States. As early as the 1950’s U.S. ‘natural gas companies’ began to incorporate arbitration clauses into Natural Gas Act era gas purchase agreements. By the 1970’s industry contracts,such as the Trans Alaska Pipeline System Agreement, included arbitration clauses, as did a series of very large Alaska Royalty Settlement Agreements in the early 1990’s. Nevertheless, even in the 1980s and thereafter, many forms of oil and gas contracts did not incorporate arbitration provisions. With the advent of the twenty-first century, most sectors of the oil and gas industry now include arbitration provisions in many, if not most, of their contracts. The domestic and international oil and gas industry has become one of the leading players in the promotion of arbitration and the development of arbitration materials. For example, the Association of International Petroleum Negotiators (AIPN) has developed model form arbitration provisions to be utilized in a broad variety of oil and gas contracts, and other oil and gas industry organizations, such as the American Association of Petroleum Land-men (AAPL) and the International Association of Drilling Contractors, all draft arbitration provisions for use in oil and gas contracts."
+        ]
+      },
+      {
+        "id": "en-sec1b",
+        "title": "1. Mechanisms in Alternative Dispute Resolution",
+        "page": "p. 2 (56)",
+        "badge": "original",
+        "badgeLabel": "متن اصلی",
+        "paragraphs": [
+          "Disputes can be resolved by the parties themselves or by the parties with help from a third party and the third party are the decision makers like Courts, arbitrators or mediators. The parties can design a multi-step dispute resolution process that progressively channels their disputes into more rigorous forms of dispute resolution when one form fails. In the oil and gas industry, disputes can be resolved when removed from the individuals who may for commercial or other reasons have vested interest in the outcome which in turn impedes settlement. The parties can provide for submission of disputes to formal mediation, and if not resolved by mediation within 90 days from the notice of dispute, either party may submit the dispute to the forum selected by the parties, either the court or arbitral tribunal."
+        ]
+      },
+      {
+        "id": "en-sec2-1",
+        "title": "2.1 Arbitration",
+        "page": "pp. 2–3 (56–57)",
+        "badge": "original",
+        "badgeLabel": "متن اصلی",
+        "paragraphs": [
+          "Arbitration is a method of dispute resolution involving one or more neutral arbitrators who are usually appointed by the disputing parties and whose award is binding on the parties. The new Arbitration and Mediation Act 1 defines arbitration as ‘commercial arbitration whether or not administered by a permanent arbitral institution.’ This means that the act applies to commercial disputes and commercial disputes can be subjected to the process of arbitration and mediation. According to Stewarts, arbitration is a contract based form of binding dispute resolution.2 In other words, a party’s right to refer a dispute to arbitration depends on the existence of an arbitration agreement between them and the other parties to the dispute, that the dispute be referred to arbitration. Arbitration is a method of dispute settlement using private entities known as arbitral tribunals.3",
+          "Arbitration is the reference of a dispute or difference between not less than two parties for determination, after hearing both sides in a judicial manner, by a person or persons other than a court of competent jurisdiction.4 The stroud’s judiciary dictionary, relying on the case of Collins v. Collins5 opined that ‘arbitration is a reference to the decision of one or more persons, either with or without an umpire, of a particular matter in difference between the parties.’6 Bernstein, however, sees arbitration from the point of agreement when he suggested that when two or more agree that a dispute or potential dispute between them shall be decided in a legally binding way by one or more impartial persons in a judicial manner, that is, upon evidence before them and the agreement is called an arbitration agreement. When there is a dispute between persons, it is put before such other selected person for decision and the procedure is called arbitration while the decision is called an award.7 The above definition encapsulates the true meaning of the term arbitration as a mechanism for the resolution of disputes between two or more persons under the agreement to be bound by the decision the arbitral tribunal or neutral third arbitrator. In other words, it is the private and judicial determination of a dispute by an independent third party or case of an arbitral tribunal were one or more arbitrators are appointed to resolve the dispute.",
+          "The American Bar Association defines arbitration as a private process where disputing parties agree that one or several individuals can make a decision about the dispute after receiving evidence and hearing arguments.8 They also went further to opine that when arbitration is binding, the decision is final, and can be enforced by a court, and can only be appealed on very narrow grounds. The World Intellectual Property Organization9 on the other hand, defined arbitration as a procedure in which a dispute is submitted by agreement of the parties, to one or more arbitrators who make a binding decision on the dispute. However, in choosing arbitration, the parties opt for a private dispute resolution procedure instead of going to court. Arbitration is a form of alternation dispute resolution or a way to resolve disputes outside the courts. The objective of arbitration is to obtain the fair resolution of disputes by an impartial tribunal without unnecessary delay or expense. The parties should be free to agree on how their disputes are resolved subject only to such safeguard as are necessary in the public interest, intervention by courts should be restricted.10"
+        ]
+      },
+      {
+        "id": "en-sec2-2",
+        "title": "2.2 Mediation",
+        "page": "pp. 3–4 (57–58)",
+        "badge": "original",
+        "badgeLabel": "متن اصلی",
+        "paragraphs": [
+          "Mediation is an alternative dispute resolution mechanism commonly used in commercial arbitration in the oil and gas industry and it involves an independent, optional dispute resolution mechanism whereby an impartial third party is invited by the disputing parties to help in identifying the contending issues, and bring out options for settling those issues as well as finding resolutions acceptable to all the parties.11 Mediation is an informal process where a neutral intermediary helps the parties in reaching a resolution of their dispute, based on the parties respective interests. This makes mediation a voluntary and confidential process in which a neutral person referred to as the mediator, helps the disputing parties to clarify issues, develop options and work towards a mutually beneficial resolution.12 Mediation is inexpensive, simple, flexible, confidential, quick, and can lead to a complete settlement of the dispute, without necessarily resorting to complicated legal rules, unless lawyers or legally trained individuals are retained as mediators.13",
+          "In comparison to litigation, the mediation is not adversarial in nature as there is no casting of blame and apportionment of faults. It is a voluntary and non-binding, involving decisions made only by the parties themselves, not by the mediator and is more confidential in nature. The mediation outcome is consensual and reflects a mutual ground between the parties, thereby reducing the chances of future disputes. This approach is welcomed where certainty and long-term partnership is a key.14 The prevalent usage of mediation and its continuing development as a tool for dispute resolution15 has endeared the process to stakeholders in the Nigerian oil and gas sector as it is a speedy and cost-effective dispute resolution mechanism. In the oil and gas industry where disagreement take a vertical structure, for example, between a powerful entity and a relatively less influential individual, it is best to adopt the mediation process in resolving disputes between the oil companies and the local communities,16 even in disputes concerning environmental impact assessment of some petroleum-related projects with immitigable substantial negative environment consequences.17 The reason why mediation procedure is desirable is because unlike a situation with legal action where there is always the victor-and vanquished attitude, the likelihood of sustaining ongoing relationships is paramount in a mediation process.18"
+        ]
+      },
+      {
+        "id": "en-sec3",
+        "title": "3. Advantages of Arbitration and Mediation",
+        "page": "p. 4 (58)",
+        "badge": "original",
+        "badgeLabel": "متن اصلی",
+        "paragraphs": [
+          "Arbitration and mediation are popular alternative dispute resolution mechanisms of dispute resolution in the oil and gas industry recognized by the Arbitration and Mediation Act 2023 and the Petroleum Industry Act 2021. The advantages of using these mechanisms for the resolution of disputes in the oil and gas industry involving IOCs instead of litigation are listed below."
+        ]
+      },
+      {
+        "id": "en-sec3-1",
+        "title": "3.1 Neutrality of Process",
+        "page": "pp. 4–5 (58–59)",
+        "badge": "original",
+        "badgeLabel": "متن اصلی",
+        "paragraphs": [
+          "Oil and gas contracts frequently involve parties from different national jurisdictions and no party to a contract is willing to be subjected to the national jurisdiction of another party which would be the case if the parties were to submit a dispute to the courts of a host country.19 In order to avoid a any advantage of the other party, it is common for parties to choose arbitration for the neutrality of the process.20 Under arbitration, parties agree in the contract after the dispute has arisen for neutral arbitrators,21 neutral arbitral institution,22 neutral rules and neutral seat of arbitration23 for the settlement of the dispute. In order to ensure the neutrality of arbitrators the ICC rules requires that in confirming or appointing arbitrators, the court shall consider the prospective arbitrator’s nationality, residence and other relationships with the countries of which the parties or the other arbitrators are nationals.’24 This requirement is premised on the common law principle of ‘nemo judex incausa sua’, that is, no one can be a judge in his own case. The main purpose is to ensure that arbitrators are impartial and independent in their decision making. The International bar association rules of ethics for international arbitrators also requires arbitrators to be free from bias.25 Impartiality or lack of independence on the part of an arbitrator is a ground for challenging the arbitrator26 on the ground of public policy27 and awards procured under impartiality will not be valid under the New York Convention on the ground of public policy.28"
+        ]
+      },
+      {
+        "id": "en-sec3-2",
+        "title": "3.2 Party Autonomy",
+        "page": "pp. 5–6 (59–60)",
+        "badge": "original",
+        "badgeLabel": "متن اصلی",
+        "paragraphs": [
+          "Arbitration and mediation gives parties a degree of autonomy which is unavailable under litigation and party autonomy is a fundamental principle in international commercial arbitration.29 This principle is embodied in both international and national laws of arbitration. Article 19 (1) of the UNCITRAL Model Law provides that subject to the provision of this law, the Parties are free to agree on the procedure to be followed by arbitral tribunal in conducting the proceedings.30",
+          "In the United Kingdom, the Arbitration Act of 1996 recognizes the freedom of parties to agree on how they want their dispute to be resolved.31 In both ad-hoc arbitration and institutional arbitration the parties are generally free to choose arbitrators, seat of arbitration and the governing law of arbitration. However, in institutional arbitration, where parties fail to agree on the choice of arbitrators and seat of arbitration, the arbitral institution will choose arbitrator and the rules of the institution will apply.32 Arbitrators chosen by parties are normally persons with expertise in the industry and the principle of party autonomy in arbitration have been recognized and upheld by the courts of law, including the English case of Jivraj v. Hashwan33 where the Supreme Court overruled the Court of Appeal’s decision which had the effect of challenging the party autonomy in arbitration in particular with regard to their freedom to choose arbitrators with specific qualifications."
+        ]
+      },
+      {
+        "id": "en-sec3-3",
+        "title": "3.3 Cost Effectiveness and Speed",
+        "page": "p. 6 (60)",
+        "badge": "original",
+        "badgeLabel": "متن اصلی",
+        "paragraphs": [
+          "Another factor which make arbitration more preferable than litigation is its inexpensiveness because unlike arbitration, litigation is a slow and very costly means of dispute resolution where these costs are mainly attributable to the fees payable to the advocates or lawyers and the lengthy court process which may involve several appeal proceedings. The high cost of arbitration is said to be caused by arbitrator fees, payment to the arbitral institution and related costs. Parties in oil and gas dispute are interested in the length of time within which their dispute will be resolved without interruption to the petroleum operations and arbitration is said to take relatively shorter time than litigation mainly due to the fact that it involves less discovery and that the award is not appealable except on the exceptional circumstances."
+        ]
+      },
+      {
+        "id": "en-sec3-4",
+        "title": "3.4 Enforceability of the Award",
+        "page": "p. 6 (60)",
+        "badge": "original",
+        "badgeLabel": "متن اصلی",
+        "paragraphs": [
+          "Among the greatest merits of international arbitration is the enforceability of the award and under the New York Convention,34 contracting states are obliged to recognize and enforce an award unless there are serious procedural irregularities, or problems that go to the integrity of the process. Contracting states are required not to impose more difficult conditions in recognition and enforcement than are necessary in accordance with the New York Convention,35 which is applicable to the recognition and enforcement of arbitral awards made in states other than the state where the recognition and enforcement of such awards are sought and arising from differences between persons.36 It also applies to awards not categorized as domestic awards in the state where their recognition and enforcement are pursued.37 The New York Convention is considered as the most important international treaty in respect of international commercial arbitration which is also regarded as a major factor in the development of arbitration as a means of resolving international trade disputes. There are 149 contracting states to the New York Convention38 and this makes the enforcement of arbitral award easy and more widespread in the sense that a party to a dispute is able to enforce an award rendered in one contracting state into any of the other contracting states. Furthermore, the principle of separability of arbitration agreement or clause allows the parties to arbitrate and eventually enforce an award even if the main contract within which the arbitration clause is incorporated is declared null and void. Various laws and rules of arbitration incorporate the doctrine of separability including Article 16 (1) of the UNCITRAL Model Law which states that an arbitration clause which forms part of a contract shall be treated as an agreement independent of the other terms of the contract. A decision by the arbitral tribunal that the contract is null and void shall not entail ipso jure the invalidity of the arbitration clause.39"
+        ]
+      },
+      {
+        "id": "en-sec3-5",
+        "title": "3.5 Confidentiality of Proceedings",
+        "page": "p. 7 (61)",
+        "badge": "original",
+        "badgeLabel": "متن اصلی",
+        "paragraphs": [
+          "One of virtues of arbitration is that their proceedings are confidential and in arbitration agreement the parties agree to keep arbitration proceedings confidential, including all documents, evidence, orders and awards.40 Arbitration is seen as advantageous compared to litigation which is usually open to the public except in few circumstances. The privacy of arbitration proceedings refers to the ability of uninvited third parties to access and observe proceedings and disclose the facts relating to the arbitration without the consent of parties or arbitrator. Confidentiality of proceedings refers to the ability of disputing parties, the arbitrator, and witnesses keeping the process confidential and private. Arbitration is private in the sense that its proceeding are not openly accessible to the public and confidential as all matters are kept private between the parties."
+        ]
+      },
+      {
+        "id": "en-sec3-6",
+        "title": "3.6 Non-Adversarial",
+        "page": "p. 7 (61)",
+        "badge": "original",
+        "badgeLabel": "متن اصلی",
+        "paragraphs": [
+          "Arbitration is a non-adversarial method of dispute settlement and according to the Black’s law dictionary an adversarial approach to justice is a process where each party to the dispute presents arguments and evidence for their preferred outcome and a judge or jury strives to serve as a neutral decision maker regarding which party has provided the most convincing case under the relevant law.41 The practical difference between the adversarial and non-adversarial methods of dispute resolution is that the adversarial approach is premised on the winner-take all principle whereas non-adversarial approach is based on the win-win principle. In the oil and gas industry where parties are keen to maintain relationships after the dispute, the win-win principle of arbitration is more appropriate than the winner take all principle as seen in litigation. In this regard arbitration has a special advantage over litigation in terms of maintaining the business relationships between parties after the end of a dispute resolution process."
+        ]
+      },
+      {
+        "id": "en-sec4",
+        "title": "4. Procedural Issues and Problems in Oil and Gas Arbitration",
+        "page": "pp. 7–8 (61–62)",
+        "badge": "original",
+        "badgeLabel": "متن اصلی",
+        "paragraphs": [
+          "Every arbitration is unique to some degree but it is nonetheless fair to say that many oil and gas arbitrations involve similar procedural and jurisdictional issues. For example, it has become relatively common for dispute resolution provisions in oil and gas contracts to be in the form of a ‘tiered’ provision that requires the parties to attempt to negotiate or mediate a settlement of their dispute before the arbitration is commenced. Such provisions often give rise to issues concerning whether one or more of the parties have satisfied conditions precedent to arbitration and to associated allegations that the arbitral tribunal lacks the authority or jurisdiction to adjudicate the party’s claims. This is because many oil and gas projects are time sensitive and require continuity in order to avoid loss or harm caused by delays, making oil and gas arbitrations often feature requests for emergency arbitral relief or the issuance of emergency or conservatory measures by the arbitral tribunal.",
+          "Oil and gas arbitrations can involve complicated issues at the pre-hearing stage because oil and gas operations involve complex technology that can generate unprecedented volumes of data. Therefore, disputes regarding the scope of discovery and information exchanges in oil and gas arbitrations often ensue and are of great importance to the parties. Often the desired information is in the possession of third parties, whether they be service industry contractors, manufacturers, or upstream, midstream, or downstream players with the result that requests for the issuance of third party subpoenas are not uncommon.",
+          "Many oil and gas companies are involved in both domestic and international operations and as a result have substantial experience in innovations first advanced in international operations and as a result, many domestic oil and gas operations now feature the use of written direct testimony. Other innovations from other sectors, such as the construction industry for example, the use of so-called hot-tubbing of expert witnesses are now common in oil and gas arbitrations. The problem with international commercial arbitration is that you cannot put it neatly into the pigeon hole of any one single country’s legal system and it is often conducted under rules of an arbitration institution and no two sets of rules are the same.",
+          "Moreover, the parties to arbitration may also add their own individual twist to their arbitration by agreeing on special procedure to apply and this has an effect for someone coming to international commercial arbitration for the first time, it becomes difficult to know where to start, what the important issues are going to be and how the arbitration proceedings should be approached and conducted.42",
+          "Another major problem of international arbitration is the lack of uniform procedures in settling disputes especially in Africa and Asia. The proliferation of the ways of settling disputes in different parts of the world which is tied to cultural differences. The Asian approach to settling dispute is consensual whereas the western approach is confrontational which is legalese and formalistic and may adversely affect the relationship of the parties involved.",
+          "Perhaps, there is still very little arbitration expertise in the developing countries in either the Bar or the Bench compared to that in other developed countries,43 such as the U.S, Australia, Hong Kong and Canada. There is also limited professional arbitration centers to make arrangements for regular training programmes to update professionals and judges with the knowledge of recent developments in the field of arbitration. Knowledge, skills and expertise are crucial to effective arbitration and many African and Asian countries are still lagging behind or inadequate in this respect.44"
+        ]
+      },
+      {
+        "id": "en-sec5",
+        "title": "5. Ways of Tackling Problems in International Transactions",
+        "page": "pp. 8–9 (62–63)",
+        "badge": "original",
+        "badgeLabel": "متن اصلی",
+        "paragraphs": [
+          "Oil and gas contracts often involve the expenditure of large sums of money and the attendant allocation of significant risks and benefits. Many oil and gas contracts also are long-term in nature. In other instances, an oil and gas contract of a relatively short term nature or of relatively modest value might be critical to the parties’ ongoing business or constitute a significant source of income for one of the parties. When disputes arise under oil and gas industry contracts, there are often urgent reasons why the dispute must be resolved promptly and with sufficient clarity to ensure the protection of the parties’ rights and the enforcement of the parties’ obligations. In other words, the parties need clarification regarding how the contract should be performed for the remainder of its term. One or both sides may have trade secret, trademarked, or patented information the value of which rests upon its confidentiality and may be unwilling to risk publicly exposing their property rights and interests in court filings. A party might also need a prompt resolution of the parties’ dispute for financial reasons. Regardless of the nature of the dispute, binding arbitration almost always provides a pragmatic and efficacious means of resolving commercial disputes that arise in the oil and gas industry. Many arbitration institutions readily acknowledge the need for qualified arbitrators with specialized experience in the oil and gas industry.",
+          "Moreover, there should be provision of proper expertise for the determination of oil and gas disputes in the oil and gas industry and a uniform procedure for all arbitration and mediation mechanisms in the oil and gas industry. The provision of arbitrators with specialist knowledge to handle all oil and gas disputes in the oil and gas industry due to overlapping commercial interests and long term contractual relationships between oil and gas companies which militates against litigation that is very expensive, time consuming, adversarial and destructive of good relations. The law and procedure of arbitration proceedings needs to be streamlined toward uniformity for the purpose of the energy sector. It is necessary that the legal structures and related mechanisms put in place are ascertainable and predictable for energy business to thrive and become profitable for all stakeholders. This is because parties choose the applicable law without which the relevant international arbitration rules or the conflict of laws rule of the seat of arbitration would resolve the point of law applicable to the enforcement of the award will be the country in which the enforcement is sought."
+        ]
+      },
+      {
+        "id": "en-sec6",
+        "title": "6. Conclusion",
+        "page": "p. 9 (63)",
+        "badge": "original",
+        "badgeLabel": "متن اصلی",
+        "paragraphs": [
+          "In a nutshell, in arbitration parties choose a neutral venue for the resolution of their dispute as well as choose arbitrators who are not nationals of a country which is not a home country of either party to the dispute and have no relationships with any party to the dispute. As a result, this makes arbitration a neutral process and party autonomy is a decisive factor in the parties’ preference for international arbitration to litigation. The parties to arbitration own the dispute resolution process in the sense that they determine the governing law, the rules of arbitration and the number and qualification of arbitrators. The fact that a winning party to arbitration is able to enforce the arbitral award pursuant to the New York Convention means that parties to the dispute can be assured of redress whenever damages have been occasioned by the other party to the contract. Arbitration is a non-adversarial method of dispute resolution which is premised on the need for a win-win outcome of the dispute resolution process. This implies that arbitration enables parties to maintain good relationships even after the arbitration process is over and this is vital in ensuring continuity in the oil and gas operations which is favourable to international oil companies in the upstream sector."
+        ]
+      }
+    ],
+    "persianSections": [
+      {
+        "id": "fa-abstract",
+        "title": "چکیده و کلیدواژه‌ها",
+        "page": "صفحه ۱ (۵۵)",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "paragraphs": [
+          "حل‌وفصل اختلافات مربوط به معاملات بین‌المللی نفتی، همگی در حیطه بخش بالادستی صنعت نفت و گاز قرار می‌گیرند و شرکت‌های بزرگ چندملیتی نفتی مانند رویال داچ (Royal Dutch Plc)، شرکت ملی نفت نیجریه (NNPCL)، توتال انرژی (Total Energies)، اکسون‌موبیل (ExxonMobil)، شورون (Chevron Corporation) و غیره را در بر می‌گیرند. با این حال، اختلافات در صنعت نفت و گاز شکل‌های تقریباً بی‌شماری به خود می‌گیرند و ازاین‌رو هنگام بررسی بهترین رویه‌ها برای حل‌وفصل اختلافات نفت و گاز در بخش بالادستی، هیچ سازوکار واحدی از حل‌وفصل جایگزین اختلافات (ADR) برای همه موارد مناسب نیست. برخی اختلافات ممکن است برای حل‌وفصل از طریق فرایندی خاص یا در قالبی معین، آمادگی بیشتری نسبت به سایر موارد داشته باشند. این سازوکارهای حل‌وفصل جایگزین اختلافات شامل مذاکره، میانجی‌گری، سازش و داوری هستند. حل‌وفصل جایگزین اختلافات به‌سادگی فرایند به‌کارگیری روش‌ها و رویه‌های جایگزین در حل‌وفصل اختلافات صنعت نفت و گاز، بدون توسل به دادرسی قضایی است که پرهزینه‌تر و زمان‌برتر است. حل‌وفصل جایگزین اختلافات شیوه یا روشی محرمانه و جایگزین برای رسیدگی به اختلافات حقوقی در بخش نفت و گاز بدون ورود به نظام دادرسی یا دادگاه‌ها فراهم می‌کند. این مقاله با استفاده از روش‌شناسی پژوهش دکترینال (تحلیل متون و منابع حقوقی)، مروری جامع بر سازوکارهای حل‌وفصل اختلافات ارائه می‌دهد و همچنین مزایا، مشکلات حل‌وفصل معاملات بین‌المللی و راه‌حل‌های ممکن و شیوه‌های مقابله با این معضل را تحلیل می‌کند. منابع استنادی و اطلاعاتی عمدتاً از منابع دست‌اول داده‌ها هستند و شامل قوانین موضوعه، رویه قضایی و عرف‌ها می‌شوند. یافته‌های مقاله نشان می‌دهد که سازوکارهای حل‌وفصل جایگزین اختلافات در صنعت نفت و گاز نیجریه نسبتاً مؤثر است و سازوکارهای حل‌وفصل جایگزین مورد استفاده در بخش بالادستی صنعت نفت و گاز، همسو با قانون جدید داوری و میانجی‌گری ۲۰۲۳ (Arbitration and Mediation Act 2023)، صرفاً داوری و میانجی‌گری هستند. پیشنهاد می‌شود تمام اختلافات نفت و گاز از طریق سازوکارهای حل‌وفصل جایگزین اختلافات حل‌وفصل شوند تا تداوم روان فعالیت‌های صنعت نفت و گاز ممکن شود و همچنین صلاحیت صدور تصمیمات الزام‌آور از اهمیت بنیادین برخوردار است و بدین ترتیب داوری و میانجی‌گری را به‌عنوان روش‌های حل‌وفصل اختلافات از سایر رویه‌های حل‌وفصل جایگزین در دستیابی به یک سازش مذاکره‌شده متمایز می‌سازد.",
+          "کلیدواژه‌ها: حل‌وفصل اختلافات، تسویه / سازش، داوری، میانجی‌گری، بخش بالادستی"
+        ]
+      },
+      {
+        "id": "fa-sec1",
+        "title": "۱. مقدمه",
+        "page": "صفحات ۱–۲ (۵۵–۵۶)",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "paragraphs": [
+          "اختلافات در صنعت نفت و گاز شکل‌های تقریباً بی‌شماری به خود می‌گیرند. برخی اختلافات برای حل‌وفصل از طریق فرایندی خاص یا در قالبی معین آمادگی بیشتری نسبت به سایر موارد دارند و این اختلافات می‌توانند عمودی یا افقی باشند. اختلافات عمودی میان طرف‌هایی در بخش‌ها یا لایه‌های مختلف صنعت رخ می‌دهند و این لایه‌ها شامل دولت‌های میزبان (به‌عنوان مالکان منابع)، لایه دوم شرکت‌های نفت و گاز (مانند شل)، لایه سوم ارائه‌دهندگان خدمات (مانند هالیبرتون و شلومبرژر) و لایه چهارم تأمین‌کنندگان تجهیزات است. اختلافات میان کنشگران لایه اول و دوم معمولاً به قراردادهای دولت میزبان از قبیل امتیازنامه‌ها، قراردادهای مشارکت در تولید و قراردادهای خدمات با ریسک مربوط می‌شود، در حالی که اختلافات میان شرکت‌های نفتی و ارائه‌دهندگان خدمات غالباً به موافقت‌نامه‌های جامع خدمات (Master Service Agreements) مربوط است. از سوی دیگر، اختلافات افقی میان طرف‌های هم‌لایه یا میان دولت‌ها رخ می‌دهند؛ برای نمونه، اختلافات مرزی میان شرکت‌های نفتی در روابط سرمایه‌گذاری مشترک، موافقت‌نامه عملیات مشترک (JOA)، موافقت‌نامه واگذاری منافع مشارکتی (Farm-out Agreement)، فروش دارایی و سرانجام در میان ارائه‌دهندگان خدمات و تجهیزات مانند فاجعه دیپ‌واتر هورایزن (Deepwater Horizon). اختلافات ساخت‌وساز اغلب مالکان، پیمانکاران، پیمانکاران فرعی و تأمین‌کنندگان تجهیزات را در بر می‌گیرد. اختلافات [[PAGE:2]] همچنین می‌توانند بر اساس محل وقوع در زنجیره ارزش نفت و گاز مانند بخش بالادستی، میان‌دستی یا پایین‌دستی دسته‌بندی شوند. این اختلافات را می‌توان بر اساس زمان وقوع آن‌ها در چرخه عمر پروژه نیز طبقه‌بندی کرد؛ برای مثال در بخش بالادستی، اختلافات در مراحل اکتشاف، ارزیابی، توسعه، تولید و برچیدن تأسیسات (Decommissioning) رخ می‌دهند. پیچیدگی چارچوب حقوقی و ماتریس تجاری که این اختلافات در آن پدید می‌آیند یا رخ می‌دهند، تقریباً ناممکن‌بودن هرگونه راه‌حل ساده یا بی‌دردسر را تضمین می‌کند.",
+          "صنعت نفت و گاز از دیرباز در ترویج حل‌وفصل اختلافات صنعتی از طریق استفاده از داوری الزام‌آور پیشگام بوده است و مسئله این است که آیا حل‌وفصل اختلافات ناشی از معاملات بین‌المللی نفتی کاری دشوار است یا مشکلاتی در حل‌وفصل معاملات بین‌المللی نفتی وجود دارد و امکان رفع چنین مشکلاتی هست یا خیر. در عرصه بین‌المللی، پرونده‌های پرآوازه ابوظبی، قطر، آرامکو (ARAMCO)، امینویل (Aminoil) و لیبی نقش تعیین‌کننده‌ای در ترویج پذیرش داوری سرمایه‌گذار-دولت و قابلیت اعمال حقوق بین‌الملل بر اختلافات صنعت نفت و گاز با مشارکت دولت‌های میزبان ایفا کردند. امروزه اکثریت قاطع اختلافات تجاری بین‌المللی نفت و گاز از طریق داوری حل‌وفصل می‌شوند. داوری اختلافات داخلی نفت و گاز نیز در ایالات متحده جایگاه اولیه‌ای پیدا کرد. از همان دهه ۱۹۵۰، «شرکت‌های گاز طبیعی» ایالات متحده گنجاندن شرط داوری را در قراردادهای خرید گاز دوران قانون گاز طبیعی آغاز کردند. تا دهه ۱۹۷۰، قراردادهای صنعتی مانند موافقت‌نامه سامانه خط لوله ترانس آلاسکا (Trans Alaska Pipeline System Agreement) شامل شروط داوری بودند و مجموعه‌ای از موافقت‌نامه‌های بسیار بزرگ تسویه بهره مالکانه آلاسکا در اوایل دهه ۱۹۹۰ نیز چنین بود. با این حال، حتی در دهه ۱۹۸۰ و پس از آن، بسیاری از قالب‌های قراردادهای نفت و گاز فاقد مقررات داوری بودند. با آغاز قرن بیست‌ویکم، اکنون بیشتر بخش‌های صنعت نفت و گاز در بسیاری از قراردادهای خود — اگر نگوییم در اغلب آن‌ها — مقررات داوری را می‌گنجانند. صنعت داخلی و بین‌المللی نفت و گاز به یکی از بازیگران اصلی در ترویج داوری و توسعه متون و الگوهای داوری تبدیل شده است. برای نمونه، انجمن مذاکره‌کنندگان بین‌المللی نفت (AIPN) شروط نمونه داوری را برای استفاده در طیف گسترده‌ای از قراردادهای نفت و گاز تدوین کرده است و سایر سازمان‌های صنعت نفت و گاز، مانند انجمن آمریکایی متصدیان اراضی نفتی (AAPL) و انجمن بین‌المللی پیمانکاران حفاری، همگی مقررات داوری را برای استفاده در قراردادهای نفت و گاز پیش‌نویس می‌کنند."
+        ]
+      },
+      {
+        "id": "fa-sec1b",
+        "title": "۱. سازوکارهای حل‌وفصل جایگزین اختلافات [یادداشت مترجم: در متن اصلی شماره ۱ تکرار شده است]",
+        "page": "صفحه ۲ (۵۶)",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "paragraphs": [
+          "اختلافات می‌توانند توسط خود طرف‌ها یا توسط طرف‌ها با کمک یک شخص ثالث حل‌وفصل شوند و آن شخص ثالث تصمیم‌گیرندگانی مانند دادگاه‌ها، داوران یا میانجی‌گران هستند. طرف‌ها می‌توانند یک فرایند چندمرحله‌ای حل‌وفصل اختلاف طراحی کنند که هنگامی که یک شکل از حل‌وفصل ناکام می‌ماند، اختلافات را به‌تدریج به سمت اشکال سخت‌گیرانه‌تر هدایت کند. در صنعت نفت و گاز، اختلافات زمانی قابل حل هستند که از افرادی که ممکن است به دلایل تجاری یا دلایل دیگر در نتیجه اختلاف ذی‌نفع باشند — امری که مانع سازش می‌شود — دور نگه داشته شوند. طرف‌ها می‌توانند ارجاع اختلافات به میانجی‌گری رسمی را پیش‌بینی کنند و چنانچه ظرف ۹۰ روز از تاریخ اخطار اختلاف از طریق میانجی‌گری حل‌وفصل نشود، هر یک از طرفین می‌تواند اختلاف را به مرجع انتخاب‌شده توسط طرفین، اعم از دادگاه یا دیوان داوری، ارجاع دهد."
+        ]
+      },
+      {
+        "id": "fa-sec2-1",
+        "title": "۲.۱ داوری",
+        "page": "صفحات ۲–۳ (۵۶–۵۷)",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "paragraphs": [
+          "داوری روشی برای حل‌وفصل اختلافات با مشارکت یک یا چند داور بی‌طرف است که معمولاً توسط طرف‌های متخاصم منصوب می‌شوند و رأی آن‌ها برای طرفین الزام‌آور است. قانون جدید داوری و میانجی‌گری ۱ داوری را چنین تعریف می‌کند: «داوری تجاری، خواه توسط یک نهاد دائمی داوری اداره شود یا نشود». این بدان معناست که این قانون بر اختلافات تجاری اعمال می‌شود و اختلافات تجاری می‌توانند تابع فرایند داوری و میانجی‌گری قرار گیرند. به گفته استوارتس (Stewarts)، داوری شکلی از حل‌وفصل الزام‌آور اختلافات مبتنی بر قرارداد است.۲ به عبارت دیگر، حق یک طرف برای ارجاع اختلاف به داوری منوط به وجود موافقت‌نامه داوری میان او و سایر طرف‌های اختلاف مبنی بر [[PAGE:3]] ارجاع اختلاف به داوری است. داوری روشی برای حل‌وفصل اختلافات با استفاده از نهادهای خصوصی موسوم به دیوان‌های داوری است.۳",
+          "داوری عبارت است از ارجاع یک اختلاف یا تفاوت میان حداقل دو طرف برای اتخاذ تصمیم، پس از استماع اظهارات هر دو طرف به شیوه‌ای قضایی، توسط شخص یا اشخاصی غیر از دادگاه دارای صلاحیت.۴ فرهنگ حقوقی استراود (Stroud's Judiciary Dictionary) با استناد به پرونده Collins v. Collins ۵ نظر داده است که «داوری عبارت است از ارجاع موضوعی خاص که محل اختلاف میان طرفین است، به تصمیم یک یا چند شخص، با حضور سرداور (Umpire) یا بدون آن.»۶ با این حال، برنستین (Bernstein) داوری را از منظر توافق می‌نگرد؛ آنجا که پیشنهاد می‌کند وقتی دو یا چند نفر توافق می‌کنند که اختلاف یا اختلاف احتمالی میان آن‌ها به شیوه‌ای قانوناً الزام‌آور توسط یک یا چند شخص بی‌طرف به صورت قضایی، یعنی بر اساس ادله ارائه‌شده نزد آن‌ها، حل‌وفصل شود، این توافق موافقت‌نامه داوری نامیده می‌شود. هنگامی که میان اشخاص اختلافی بروز می‌کند، موضوع برای تصمیم‌گیری نزد آن شخص انتخاب‌شده دیگر طرح می‌شود که این آیین را داوری و تصمیم را رأی (Award) می‌نامند.۷ تعریف فوق معنای واقعی اصطلاح داوری را به‌عنوان سازوکاری برای حل‌وفصل اختلافات میان دو یا چند شخص، به موجب توافق بر التزام به تصمیم دیوان داوری یا داور ثالث بی‌طرف، در بر می‌گیرد. به بیان دیگر، داوری عبارت است از تعیین تکلیف خصوصی و قضایی یک اختلاف توسط یک شخص ثالث مستقل یا در مورد دیوان داوری، جایی که یک یا چند داور برای حل اختلاف منصوب می‌شوند.",
+          "کانون وکلای آمریکا (American Bar Association) داوری را فرایندی خصوصی تعریف می‌کند که در آن طرف‌های متخاصم توافق می‌کنند یک یا چند فرد بتوانند پس از دریافت ادله و استماع استدلال‌ها، درباره اختلاف تصمیم‌گیری کنند.۸ آنان همچنین اظهار داشته‌اند که وقتی داوری الزام‌آور است، تصمیم نهایی است، می‌تواند توسط دادگاه اجرا شود و تنها بر اساس مبانی بسیار محدودی قابل اعتراض (پژوهش) است. از سوی دیگر، سازمان جهانی مالکیت فکری۹ داوری را رویه‌ای تعریف کرده است که در آن اختلاف با توافق طرفین به یک یا چند داور ارجاع می‌شود که تصمیمی الزام‌آور درباره اختلاف صادر می‌کنند. با این حال، طرفین در انتخاب داوری، یک رویه خصوصی حل اختلاف را به‌جای مراجعه به دادگاه برمی‌گزینند. داوری شکلی از حل‌وفصل جایگزین اختلافات یا راهی برای حل اختلافات خارج از دادگاه‌هاست. هدف داوری دستیابی به حل‌وفصل منصفانه اختلافات توسط یک دیوان بی‌طرف بدون تأخیر یا هزینه غیرضروری است. طرفین باید آزاد باشند درباره چگونگی حل‌وفصل اختلافات خود توافق کنند و تنها مشمول ضمانت‌های ضروری برای مصلحت عمومی باشند و مداخله دادگاه‌ها باید محدود شود.۱۰"
+        ]
+      },
+      {
+        "id": "fa-sec2-2",
+        "title": "۲.۲ میانجی‌گری",
+        "page": "صفحات ۳–۴ (۵۷–۵۸)",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "paragraphs": [
+          "میانجی‌گری یکی از سازوکارهای حل‌وفصل جایگزین اختلافات است که به‌طور رایج در داوری تجاری صنعت نفت و گاز به کار می‌رود و شامل یک سازوکار مستقل و اختیاری حل اختلاف است که در آن یک شخص ثالث بی‌طرف از سوی طرف‌های متخاصم دعوت می‌شود تا در شناسایی موضوعات مورد نزاع کمک کند و گزینه‌هایی برای تسویه آن مسائل و نیز یافتن راه‌حل‌های مورد پذیرش همه طرف‌ها ارائه دهد.۱۱ میانجی‌گری فرایندی غیررسمی است که در آن یک واسطه بی‌طرف به طرفین کمک می‌کند تا بر پایه منافع متقابل خود به حل‌وفصل اختلاف دست یابند. این ویژگی، میانجی‌گری را به فرایندی داوطلبانه و محرمانه تبدیل می‌کند که در آن فردی بی‌طرف موسوم به میانجی‌گر، به طرف‌های متخاصم کمک می‌کند مسائل را روشن سازند، گزینه‌ها را بپرورانند و به‌سوی یک [[PAGE:4]] راه‌حل سودمند دوجانبه حرکت کنند.۱۲ میانجی‌گری کم‌هزینه، ساده، انعطاف‌پذیر، محرمانه و سریع است و می‌تواند به تسویه کامل اختلاف بینجامد، بی‌آنکه لزوماً به قواعد پیچیده حقوقی متوسل شود، مگر آنکه وکلا یا افراد دارای تحصیلات حقوقی به‌عنوان میانجی انتخاب شوند.۱۳",
+          "در مقایسه با دادرسی قضایی، میانجی‌گری ماهیتی ترافعی ندارد، زیرا سرزنش‌کردن و انتساب تقصیر در آن وجود ندارد. میانجی‌گری داوطلبانه و غیرالزام‌آور است، تصمیمات در آن فقط توسط خود طرفین و نه میانجی‌گر اتخاذ می‌شود و ماهیتی محرمانه‌تر دارد. نتیجه میانجی‌گری توافقی است و بازتاب‌دهنده زمینه مشترک میان طرفین است که بدین ترتیب احتمال اختلافات آینده را کاهش می‌دهد. این رویکرد در مواردی که قطعیت و مشارکت بلندمدت کلیدی است، مورد استقبال قرار می‌گیرد.۱۴ کاربرد گسترده میانجی‌گری و توسعه مستمر آن به‌عنوان ابزاری برای حل اختلاف۱۵، این فرایند را نزد ذی‌نفعان بخش نفت و گاز نیجریه محبوب ساخته است، زیرا سازوکاری سریع و مقرون‌به‌صرفه برای حل‌وفصل اختلافات است. در صنعت نفت و گاز، در مواردی که اختلاف ساختاری عمودی دارد — برای مثال میان یک نهاد قدرتمند و یک فرد نسبتاً کم‌نفوذ — بهترین کار اتخاذ فرایند میانجی‌گری در حل اختلافات میان شرکت‌های نفتی و جوامع محلی است،۱۶ حتی در اختلافات مربوط به ارزیابی اثرات زیست‌محیطی برخی پروژه‌های نفتی با پیامدهای منفی اساسی و غیرقابل‌تخفیف زیست‌محیطی.۱۷ دلیل مطلوب‌بودن رویه میانجی‌گری آن است که برخلاف اقدام قضایی که همواره نگرش پیروز و شکست‌خورده در آن حاکم است، احتمال حفظ روابط مستمر در فرایند میانجی‌گری در اولویت قرار دارد.۱۸"
+        ]
+      },
+      {
+        "id": "fa-sec3",
+        "title": "۳. مزایای داوری و میانجی‌گری",
+        "page": "صفحه ۴ (۵۸)",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "paragraphs": [
+          "داوری و میانجی‌گری سازوکارهای محبوب حل‌وفصل جایگزین اختلافات در صنعت نفت و گاز هستند که در قانون داوری و میانجی‌گری ۲۰۲۳ (Arbitration and Mediation Act 2023) و قانون صنعت نفت ۲۰۲۱ (Petroleum Industry Act 2021) به رسمیت شناخته شده‌اند. مزایای استفاده از این سازوکارها برای حل‌وفصل اختلافات صنعت نفت و گاز با مشارکت شرکت‌های بین‌المللی نفتی (IOCs) به‌جای دادرسی قضایی، در ادامه فهرست شده است."
+        ]
+      },
+      {
+        "id": "fa-sec3-1",
+        "title": "۳.۱ بی‌طرفی فرایند",
+        "page": "صفحات ۴–۵ (۵۸–۵۹)",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "paragraphs": [
+          "قراردادهای نفت و گاز غالباً طرف‌هایی از حوزه‌های قضایی ملی مختلف را در بر می‌گیرند و هیچ‌یک از طرف‌های قرارداد مایل نیست تابع صلاحیت قضایی ملی طرف دیگر شود؛ امری که در صورت ارجاع اختلاف به دادگاه‌های کشور میزبان رخ می‌دهد.۱۹ برای پرهیز از هرگونه برتری طرف مقابل، رایج است که طرف‌ها داوری را به دلیل بی‌طرفی فرایند انتخاب کنند.۲۰ در داوری، طرف‌ها پس از بروز اختلاف، در قرارداد درباره [[PAGE:5]] داوران بی‌طرف،۲۱ نهاد داوری بی‌طرف،۲۲ قواعد بی‌طرف و مقر بی‌طرف داوری۲۳ برای حل‌وفصل اختلاف توافق می‌کنند. برای تضمین بی‌طرفی داوران، قواعد دیوان داوری اتاق بازرگانی بین‌المللی (ICC) مقرر می‌دارد که «در تأیید یا انتصاب داوران، دیوان باید تابعیت، اقامتگاه و سایر روابط داور پیشنهادی با کشورهایی را که طرفین یا سایر داوران تبعه آن هستند» مدنظر قرار دهد.۲۴ این الزام مبتنی بر اصل حقوقی کامن‌لا «nemo judex in causa sua» است، یعنی هیچ‌کس نمی‌تواند در دعوای خود قاضی باشد. هدف اصلی آن است که داوران در تصمیم‌گیری خود بی‌طرف و مستقل باشند. قواعد اخلاقی کانون بین‌المللی وکلا (IBA) برای داوران بین‌المللی نیز داوران را ملزم به دوری از سوگیری می‌کند.۲۵ فقدان بی‌طرفی یا استقلال از سوی داور [یادداشت مترجم: در متن اصلی اشتباهاً impartiality آمده که منظور نبود بی‌طرفی است]، مبنایی برای جرح داور۲۶ بر پایه نظم عمومی۲۷ است و آرایی که در شرایط نبود بی‌طرفی [در اصل: impartiality] تحصیل شوند، بر اساس نظم عمومی تحت کنوانسیون نیویورک معتبر نخواهند بود.۲۸"
+        ]
+      },
+      {
+        "id": "fa-sec3-2",
+        "title": "۳.۲ حاکمیت اراده طرفین",
+        "page": "صفحات ۵–۶ (۵۹–۶۰)",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "paragraphs": [
+          "داوری و میانجی‌گری درجه‌ای از خودمختاری به طرفین می‌دهند که در دادرسی قضایی در دسترس نیست و حاکمیت اراده طرفین (Party Autonomy) یک اصل بنیادین در داوری تجاری بین‌المللی است.۲۹ این اصل هم در قوانین بین‌المللی و هم در قوانین ملی داوری تجسم یافته است. بند ۱ ماده ۱۹ قانون نمونه آنسیترال (UNCITRAL Model Law) مقرر می‌دارد که با رعایت مفاد این قانون، طرفین آزادند درباره آیینی که دیوان داوری باید در جریان رسیدگی دنبال کند توافق نمایند.۳۰",
+          "در بریتانیا، قانون داوری ۱۹۹۶ آزادی طرفین برای توافق درباره چگونگی حل‌وفصل اختلافشان را به رسمیت می‌شناسد.۳۱ هم در داوری موردی (Ad-hoc) و هم در داوری سازمانی (Institutional)، طرفین به‌طور کلی در انتخاب داوران، مقر داوری و قانون حاکم بر داوری آزادند. با این حال، در داوری سازمانی، در جایی که طرفین بر سر انتخاب داوران و مقر داوری به توافق نرسند، نهاد داوری داور را انتخاب می‌کند و قواعد آن نهاد اعمال خواهد شد.۳۲ داوران انتخاب‌شده توسط طرفین معمولاً افرادی دارای تخصص در صنعت هستند و اصل حاکمیت اراده طرفین در داوری توسط دادگاه‌ها، از جمله در پرونده انگلیسی Jivraj v. Hashwan ۳۳، به رسمیت شناخته شده و تأیید گردیده است؛ جایی که دیوان عالی تصمیم دادگاه استیناف را نقض کرد که اثر آن به چالش کشیدن حاکمیت اراده طرفین در داوری، به‌ویژه در ارتباط با آزادی آنان در انتخاب داوران دارای صلاحیت‌های خاص بود. [[PAGE:6]]"
+        ]
+      },
+      {
+        "id": "fa-sec3-3",
+        "title": "۳.۳ مقرون‌به‌صرفه‌بودن و سرعت",
+        "page": "صفحه ۶ (۶۰)",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "paragraphs": [
+          "عامل دیگری که داوری را بر دادرسی قضایی ترجیح‌پذیرتر می‌سازد، کم‌هزینه‌بودن آن است؛ زیرا برخلاف داوری، دادرسی قضایی روشی کند و بسیار پرهزینه برای حل اختلاف است که این هزینه‌ها عمدتاً ناشی از حق‌الزحمه‌های قابل پرداخت به وکلا و فرایند طولانی دادگاه است که ممکن است شامل چندین مرحله تجدیدنظرخواهی باشد. گفته می‌شود هزینه بالای داوری ناشی از حق‌الزحمه داوران، پرداخت به نهاد داوری و هزینه‌های مرتبط است. طرف‌های اختلاف نفت و گاز به مدت زمانی علاقه‌مندند که اختلافشان بدون وقفه در عملیات نفتی حل‌وفصل شود و گفته می‌شود داوری زمان نسبتاً کوتاه‌تری نسبت به دادرسی قضایی می‌برد که عمدتاً به دلیل آن است که شامل کشف ادله (Discovery) کمتری است و رأی داوری جز در شرایط استثنایی قابل تجدیدنظر نیست."
+        ]
+      },
+      {
+        "id": "fa-sec3-4",
+        "title": "۳.۴ قابلیت اجرای رأی",
+        "page": "صفحه ۶ (۶۰)",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "paragraphs": [
+          "از بزرگ‌ترین مزایای داوری بین‌المللی، قابلیت اجرای رأی است و بر اساس کنوانسیون نیویورک،۳۴ دولت‌های متعاهد موظف‌اند رأی را شناسایی و اجرا کنند مگر آنکه بی‌نظمی‌های شکلی جدی یا مشکلاتی که به سلامت فرایند لطمه می‌زند وجود داشته باشد. دولت‌های متعاهد موظف‌اند در شناسایی و اجرا شرایط دشوارتری نسبت به آنچه مطابق کنوانسیون نیویورک لازم است تحمیل نکنند؛۳۵ کنوانسیونی که بر شناسایی و اجرای آرای داوری صادره در دولت‌هایی غیر از دولتی که شناسایی و اجرای چنین آرایی در آن درخواست می‌شود و ناشی از اختلافات میان اشخاص است، اعمال می‌گردد.۳۶ این کنوانسیون همچنین بر آرایی اعمال می‌شود که در دولت محل پیگیری شناسایی و اجرا، به‌عنوان آرای داخلی طبقه‌بندی نمی‌شوند.۳۷ کنوانسیون نیویورک مهم‌ترین معاهده بین‌المللی در حوزه داوری تجاری بین‌المللی به شمار می‌آید و عامل مهمی در توسعه داوری به‌عنوان ابزاری برای حل‌وفصل اختلافات تجارت بین‌الملل تلقی می‌شود. ۱۴۹ دولت متعاهد در کنوانسیون نیویورک عضویت دارند۳۸ و این امر اجرای رأی داوری را آسان و فراگیرتر می‌سازد، به این معنا که طرف اختلاف می‌تواند رأی صادره در یک دولت متعاهد را در هر یک از دیگر دولت‌های متعاهد اجرا کند. افزون بر این، اصل استقلال (تفکیک‌پذیری) موافقت‌نامه یا شرط داوری به طرفین اجازه می‌دهد حتی در صورت باطل و بی‌اثر اعلام‌شدن قرارداد اصلی که شرط داوری در آن گنجانده شده است، به داوری بپردازند و در نهایت رأی را اجرا کنند. قوانین و قواعد مختلف داوری دکترین استقلال شرط داوری را در بر می‌گیرند، از جمله بند ۱ ماده ۱۶ قانون نمونه آنسیترال که مقرر می‌دارد شرط داوری که جزئی از یک قرارداد است، به‌عنوان موافقت‌نامه‌ای مستقل از سایر شروط قرارداد تلقی می‌شود. تصمیم دیوان داوری مبنی بر اینکه قرارداد باطل و بی‌اثر است، به‌خودی‌خود موجب بی‌اعتباری شرط داوری نخواهد شد.۳۹"
+        ]
+      },
+      {
+        "id": "fa-sec3-5",
+        "starts_page": 7,
+        "title": "۳.۵ محرمانه‌بودن رسیدگی",
+        "page": "صفحه ۷ (۶۱)",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "paragraphs": [
+          "یکی از محاسن داوری آن است که رسیدگی‌های آن محرمانه است و در موافقت‌نامه داوری، طرفین توافق می‌کنند رسیدگی‌های داوری، از جمله تمام اسناد، ادله، دستورها و آرا را محرمانه نگه دارند.۴۰ داوری در مقایسه با دادرسی قضایی که جز در موارد اندکی معمولاً علنی است، دارای مزیت تلقی می‌شود. خصوصی‌بودن رسیدگی‌های داوری به [ناتوانی؛ در اصل: توانایی] اشخاص ثالث ناخوانده برای دسترسی و مشاهده جلسات و افشای حقایق مربوط به داوری بدون رضایت طرفین یا داور اشاره دارد. محرمانه‌بودن رسیدگی به توانایی طرف‌های متخاصم، داور و شهود در خصوصی و محرمانه‌نگه‌داشتن فرایند اشاره دارد. داوری از این نظر خصوصی است که رسیدگی آن به‌طور علنی در دسترس عموم نیست و از این جهت محرمانه است که تمام امور میان طرفین خصوصی نگه داشته می‌شود."
+        ]
+      },
+      {
+        "id": "fa-sec3-6",
+        "title": "۳.۶ غیرترافعی‌بودن",
+        "page": "صفحه ۷ (۶۱)",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "paragraphs": [
+          "داوری روشی غیرترافعی برای حل‌وفصل اختلافات است و بر اساس فرهنگ حقوقی بلک (Black's Law Dictionary)، رویکرد ترافعی به عدالت فرایندی است که در آن هر یک از طرفین اختلاف استدلال‌ها و ادله خود را برای نتیجه مطلوب خویش ارائه می‌دهد و قاضی یا هیئت منصفه می‌کوشد به‌عنوان تصمیم‌گیرنده بی‌طرف تعیین کند کدام طرف قانع‌کننده‌ترین دعوا را تحت قانون مربوطه ارائه کرده است.۴۱ تفاوت عملی میان روش‌های ترافعی و غیرترافعی حل اختلاف در آن است که رویکرد ترافعی بر اصل «برنده همه‌چیز را می‌برد» مبتنی است، در حالی که رویکرد غیرترافعی بر اصل «برد-برد» استوار است. در صنعت نفت و گاز که طرفین مشتاق حفظ روابط پس از اختلاف هستند، اصل برد-برد در داوری مناسب‌تر از اصل «برنده همه‌چیز را می‌برد» است که در دادرسی قضایی دیده می‌شود. از این حیث، داوری از نظر حفظ روابط تجاری میان طرفین پس از پایان فرایند حل اختلاف، مزیت ویژه‌ای بر دادرسی قضایی دارد."
+        ]
+      },
+      {
+        "id": "fa-sec4",
+        "title": "۴. مسائل شکلی و مشکلات در داوری نفت و گاز",
+        "page": "صفحات ۷–۸ (۶۱–۶۲)",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "paragraphs": [
+          "هر داوری تا حدی منحصربه‌فرد است، اما با این حال منصفانه است بگوییم بسیاری از داوری‌های نفت و گاز با مسائل شکلی و صلاحیتی مشابهی روبه‌رو هستند. برای نمونه، نسبتاً رایج شده است که مقررات حل اختلاف در قراردادهای نفت و گاز به شکل یک شرط «پلکانی/چندمرحله‌ای» (Tiered) باشد که طرفین را ملزم می‌کند پیش از آغاز داوری، برای مذاکره یا میانجی‌گری به‌منظور سازش اختلاف خود تلاش کنند. چنین مقرراتی اغلب مسائلی را درباره اینکه آیا یک یا چند طرف شروط مقدم بر داوری را رعایت کرده‌اند یا خیر، و نیز ادعاهای مرتبط مبنی بر اینکه دیوان داوری فاقد اختیار یا صلاحیت رسیدگی به ادعاهای آن طرف است، برمی‌انگیزد. دلیل این امر آن است که بسیاری از پروژه‌های نفت و گاز حساس به زمان هستند و برای جلوگیری از زیان یا خسارت ناشی از تأخیر به تداوم نیاز دارند؛ ازاین‌رو داوری‌های نفت و گاز غالباً شامل درخواست‌هایی برای دستور موقت (تدابیر فوری) داوری یا صدور اقدامات فوری یا تأمینی توسط دیوان داوری می‌شوند.",
+          "داوری‌های نفت و گاز می‌توانند در مرحله پیش از جلسه استماع با مسائل پیچیده‌ای همراه باشند، زیرا عملیات نفت و گاز متضمن فناوری پیچیده‌ای است که می‌تواند حجم بی‌سابقه‌ای از داده‌ها را تولید کند. بنابراین، اختلافات درباره دامنه کشف ادله و تبادل اطلاعات در داوری‌های نفت و گاز غالباً رخ می‌دهند و برای طرفین اهمیت فراوانی دارند. اغلب اطلاعات مورد نظر در اختیار اشخاص ثالث است — خواه پیمانکاران صنعت خدمات، سازندگان یا بازیگران بالادستی، میان‌دستی یا پایین‌دستی باشند — و در نتیجه، درخواست‌ها برای صدور احضاریه اشخاص ثالث غیرمعمول نیست.",
+          "بسیاری از شرکت‌های نفت و گاز هم در عملیات داخلی و هم در عملیات بین‌المللی فعال‌اند و در نتیجه تجربه چشمگیری در نوآوری‌هایی دارند که نخست در عملیات بین‌المللی پیش برده شده‌اند؛ و در نتیجه، بسیاری از عملیات داخلی نفت و گاز اکنون از شهادت مستقیم مکتوب بهره می‌برند. نوآوری‌های دیگر از بخش‌های دیگر، برای مثال از صنعت ساخت‌وساز، مانند استفاده از به‌اصطلاح استماع هم‌زمان شهود کارشناس (Hot-tubbing) اکنون در داوری‌های نفت و گاز رایج است. مشکل داوری تجاری بین‌المللی [[PAGE:8]] آن است که نمی‌توان آن را به‌سادگی در چارچوب نظام حقوقی هیچ کشور واحدی جا داد و اغلب تحت قواعد یک نهاد داوری انجام می‌شود و هیچ دو مجموعه قواعدی یکسان نیستند.",
+          "افزون بر این، طرف‌های داوری ممکن است با توافق بر سر اعمال یک آیین ویژه، پیچ‌وتاب خاص خود را نیز به داوری‌شان بیفزایند و این امر بر کسی که برای نخستین بار وارد داوری تجاری بین‌المللی می‌شود اثر می‌گذارد، به‌طوری که دشوار می‌شود بداند از کجا آغاز کند، مسائل مهم چه خواهند بود و چگونه باید به فرایند داوری نزدیک شد و آن را اداره کرد.۴۲",
+          "مشکل عمده دیگر داوری بین‌المللی، نبود رویه‌های یکنواخت در حل‌وفصل اختلافات به‌ویژه در آفریقا و آسیاست. تکثر شیوه‌های حل اختلاف در بخش‌های مختلف جهان با تفاوت‌های فرهنگی پیوند دارد. رویکرد آسیایی به حل اختلاف توافقی است، در حالی که رویکرد غربی تقابلی، حقوق‌مآبانه و صورت‌گراست و ممکن است بر رابطه طرفین درگیر اثر منفی بگذارد.",
+          "شاید هنوز در کشورهای در حال توسعه، چه در کانون وکلا و چه در دستگاه قضایی، تخصص داوری بسیار اندکی در مقایسه با سایر کشورهای توسعه‌یافته۴۳ مانند ایالات متحده، استرالیا، هنگ‌کنگ و کانادا وجود داشته باشد. همچنین مراکز حرفه‌ای داوری برای ترتیب‌دادن برنامه‌های آموزشی منظم به‌منظور به‌روزرسانی متخصصان و قضات با دانش تحولات اخیر در حوزه داوری محدودند. دانش، مهارت و تخصص برای داوری مؤثر حیاتی‌اند و بسیاری از کشورهای آفریقایی و آسیایی در این زمینه همچنان عقب‌مانده یا ناکافی هستند.۴۴"
+        ]
+      },
+      {
+        "id": "fa-sec5",
+        "title": "۵. راه‌های مقابله با مشکلات در معاملات بین‌المللی",
+        "page": "صفحات ۸–۹ (۶۲–۶۳)",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "paragraphs": [
+          "قراردادهای نفت و گاز اغلب مستلزم صرف مبالغ کلان پول و تخصیص متناظر ریسک‌ها و منافع قابل توجه هستند. بسیاری از قراردادهای نفت و گاز نیز ماهیتی بلندمدت دارند. در موارد دیگر، یک قرارداد نفت و گاز با ماهیت نسبتاً کوتاه‌مدت یا با ارزش نسبتاً متوسط ممکن است برای کسب‌وکار جاری طرفین حیاتی باشد یا منبع درآمد مهمی برای یکی از طرفین تشکیل دهد. هنگامی که تحت قراردادهای صنعت نفت و گاز اختلافاتی بروز می‌کند، اغلب دلایل فوری وجود دارد که چرا اختلاف باید به‌سرعت و با وضوح کافی حل‌وفصل شود تا حمایت از حقوق طرفین و اجرای تعهدات طرفین تضمین گردد. به عبارت دیگر، طرفین نیاز به شفاف‌سازی درباره چگونگی اجرای قرارداد برای باقیمانده مدت آن دارند. یک یا هر دو طرف ممکن است اطلاعات دارای اسرار تجاری، علامت تجاری یا حق اختراع داشته باشند که ارزش آن به محرمانه‌بودنش وابسته است و مایل نباشند حقوق و منافع مالکیت خود را در لوایح دادگاهی در معرض دید عموم قرار دهند. یک طرف ممکن است به دلایل مالی نیز به حل‌وفصل سریع اختلاف طرفین نیاز داشته باشد. صرف‌نظر از ماهیت اختلاف، داوری الزام‌آور تقریباً همواره وسیله‌ای عمل‌گرایانه و کارآمد برای حل اختلافات تجاری ناشی از صنعت نفت و گاز فراهم می‌کند. بسیاری از نهادهای داوری به‌راحتی نیاز به داوران واجد شرایط با تجربه تخصصی در صنعت نفت و گاز را می‌پذیرند.",
+          "افزون بر این، باید تخصص مناسب برای تعیین تکلیف اختلافات نفت و گاز در صنعت نفت و گاز و رویه‌ای یکنواخت برای تمام سازوکارهای داوری و میانجی‌گری در صنعت نفت و گاز فراهم شود. تأمین داوران دارای دانش تخصصی برای رسیدگی به تمام اختلافات نفت و گاز در صنعت نفت و گاز به دلیل هم‌پوشانی منافع تجاری و روابط قراردادی بلندمدت میان شرکت‌های نفت و گاز [ضروری است]؛ امری که علیه دادرسی قضایی که بسیار پرهزینه، زمان‌بر، ترافعی و مخرب روابط حسنه است عمل می‌کند. قانون و [[PAGE:9]] آیین رسیدگی‌های داوری باید به‌سوی یکنواختی برای هدف بخش انرژی سامان‌دهی شود. لازم است ساختارهای حقوقی و سازوکارهای مرتبطی که مستقر می‌شوند، برای رونق کسب‌وکار انرژی و سودآورشدن آن برای همه ذی‌نفعان، قابل تشخیص و پیش‌بینی‌پذیر باشند. این امر بدان دلیل است که طرفین قانون حاکم را انتخاب می‌کنند و بدون آن، قواعد داوری بین‌المللی مربوط یا قاعده تعارض قوانین مقر داوری مسئله حقوقیِ قانون حاکم بر اجرای رأی را حل می‌کند که کشور محل درخواست اجرا خواهد بود."
+        ]
+      },
+      {
+        "id": "fa-sec6",
+        "title": "۶. نتیجه‌گیری",
+        "page": "صفحه ۹ (۶۳)",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "paragraphs": [
+          "به‌طور خلاصه، در داوری طرفین محلی بی‌طرف برای حل‌وفصل اختلاف خود برمی‌گزینند و همچنین داورانی را انتخاب می‌کنند که تبعه کشوری غیر از کشور متبوع هر یک از طرفین اختلاف باشند [یادداشت مترجم: در متن اصلی نفی مضاعف به کار رفته است] و هیچ رابطه‌ای با هیچ‌یک از طرفین اختلاف نداشته باشند. در نتیجه، این امر داوری را به فرایندی بی‌طرف تبدیل می‌کند و حاکمیت اراده طرفین عامل تعیین‌کننده‌ای در ترجیح داوری بین‌المللی بر دادرسی قضایی از سوی طرفین است. طرف‌های داوری مالک فرایند حل‌وفصل اختلاف هستند، به این معنا که قانون حاکم، قواعد داوری و تعداد و صلاحیت داوران را تعیین می‌کنند. این واقعیت که طرف پیروز در داوری قادر است رأی داوری را به موجب کنوانسیون نیویورک اجرا کند، بدان معناست که طرف‌های اختلاف می‌توانند هرگاه خسارتی از سوی طرف دیگر قرارداد وارد شده باشد، از جبران خسارت اطمینان حاصل کنند. داوری روشی غیرترافعی برای حل‌وفصل اختلافات است که بر نیاز به نتیجه برد-برد در فرایند حل‌وفصل اختلاف استوار است. این امر دلالت بر آن دارد که داوری طرفین را قادر می‌سازد حتی پس از پایان فرایند داوری روابط حسنه خود را حفظ کنند و این موضوع در تضمین تداوم عملیات نفت و گاز که برای شرکت‌های بین‌المللی نفتی در بخش بالادستی مطلوب است، حیاتی می‌باشد."
+        ]
+      }
+    ],
+    "foundations": [
+      {
+        "title": "مفهوم و جایگاه حل‌وفصل جایگزین اختلافات (ADR) در بخش بالادستی",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "refs": "چکیده، صفحه ۱ (۵۵)؛ بخش ۱، صفحه ۲ (۵۶)",
+        "body": "اختلافات مربوط به معاملات بین‌المللی نفتی در حیطه بخش بالادستی (Upstream) صنعت نفت و گاز قرار می‌گیرند و شرکت‌های بزرگ چندملیتی نفتی (مانند رویال داچ، NNPCL، توتال انرژی، اکسون‌موبیل و شورون) را در بر می‌گیرند. ADR عبارت است از به‌کارگیری روش‌ها و رویه‌های جایگزین (مذاکره، میانجی‌گری، سازش و داوری) به‌صورت محرمانه و بدون توسل به دادرسی قضایی پرهزینه و زمان‌بر."
+      },
+      {
+        "title": "طبقه‌بندی اختلافات: عمودی (Vertical) در برابر افقی (Horizontal)",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "refs": "بخش ۱ (مقدمه)، صفحه ۱ (۵۵)",
+        "body": "اختلافات عمودی میان لایه‌های مختلف صنعت رخ می‌دهند: لایه اول دولت‌های میزبان (مالکان منابع)، لایه دوم شرکت‌های نفت و گاز (مانند شل)، لایه سوم ارائه‌دهندگان خدمات (مانند هالیبرتون و شلومبرژر) و لایه چهارم تأمین‌کنندگان تجهیزات. اختلافات افقی میان طرف‌های هم‌لایه یا میان دولت‌ها روی می‌دهند؛ مانند اختلافات مرزی، سرمایه‌گذاری مشترک، JOA، واگذاری منافع مشارکتی (Farm-out)، فروش دارایی و حوادثی چون دیپ‌واتر هورایزن."
+      },
+      {
+        "title": "طبقه‌بندی بر اساس زنجیره ارزش و چرخه عمر پروژه",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "refs": "بخش ۱ (مقدمه)، صفحه ۲ (۵۶)",
+        "body": "اختلافات بر اساس محل وقوع در زنجیره ارزش به سه دسته بالادستی (Upstream)، میان‌دستی (Midstream) و پایین‌دستی (Downstream) تقسیم می‌شوند. همچنین بر اساس زمان وقوع در چرخه عمر پروژه بخش بالادستی، اختلافات در مراحل اکتشاف، ارزیابی، توسعه، تولید و برچیدن تأسیسات (Decommissioning) پدید می‌آیند."
+      },
+      {
+        "title": "پیشینه تاریخی داوری نفتی در عرصه بین‌المللی و داخلی",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "refs": "بخش ۱ (مقدمه)، صفحه ۲ (۵۶)",
+        "body": "در عرصه بین‌المللی، پرونده‌های ابوظبی، قطر، آرامکو (ARAMCO)، امینویل (Aminoil) (Amin-oil) و لیبی نقش مهمی در پذیرش داوری سرمایه‌گذار-دولت و اعمال حقوق بین‌الملل ایفا کردند. در آمریکا نیز از دهه ۱۹۵۰ در قراردادهای خرید گاز، دهه ۱۹۷۰ در موافقت‌نامه خط لوله ترانس آلاسکا و دهه ۱۹۹۰ در تسویه حق امتیاز آلاسکا، شروط داوری رایج شد و نهادهایی چون AIPN، AAPL و انجمن بین‌المللی پیمانکاران حفاری شروط نمونه داوری تدوین کردند."
+      },
+      {
+        "title": "سازوکار چندمرحله‌ای و تمایز داوری و میانجی‌گری",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "refs": "بخش‌های ۲.۱ و ۲.۲، صفحات ۲–۴ (۵۶–۵۸)",
+        "body": "طرفین می‌توانند فرایندی چندمرحله‌ای طراحی کنند؛ برای مثال، ابتدا ارجاع به میانجی‌گری رسمی و در صورت عدم حل‌وفصل ظرف ۹۰ روز از اخطار اختلاف، ارجاع به دادگاه یا دیوان داوری. داوری مبتنی بر توافق و صدور رأی الزام‌آور توسط داور یا دیوان داوری است، در حالی که میانجی‌گری فرایندی غیررسمی، داوطلبانه، غیرالزام‌آور و غیرترافعی با هدف حفظ روابط تجاری و جوامع محلی است."
+      },
+      {
+        "title": "چارچوب تحلیلی مقاله برای مسائل شکلی و راهکارهای پیشنهادی",
+        "badge": "analysis",
+        "badgeLabel": "تحلیل تکمیلی، نه سخن نویسنده",
+        "refs": "بخش‌های ۴ و ۵، صفحات ۷–۹ (۶۱–۶۳)",
+        "body": "تحلیل تکمیلی، نه سخن نویسنده: ساختار مقاله از تعریف و دسته‌بندی اختلافات (بخش ۱) به معرفی دو سازوکار اصلی داوری و میانجی‌گری (بخش‌های ۱/۲.۱/۲.۲)، سپس استخراج شش مزیت کلیدی داوری (بخش ۳)، آسیب‌شناسی چالش‌های شکلی و نهادی به‌ویژه در آفریقا و آسیا (بخش ۴) و در نهایت ارائه راهکارهای یکنواخت‌سازی رویه‌ها و تربیت داوران متخصص انرژی (بخش ۵) حرکت می‌کند."
+      }
+    ],
+    "methodology": {
+      "cards": [
+        {
+          "label": "نوع روش‌شناسی پژوهش",
+          "val": "پژوهش دکترینال (Doctrinal Research Methodology)",
+          "desc": "تحلیل توصیفی و حقوقی متون، قواعد و سازوکارهای حل‌وفصل اختلافات بدون گردآوری داده‌های آماری یا میدانی (چکیده، صفحه ۱ / ۵۵)."
+        },
+        {
+          "label": "منابع اصلی و دست‌اول داده‌ها",
+          "val": "قوانین موضوعه، رویه قضایی و عرف‌ها",
+          "desc": "بررسی قوانین ملی و معاهدات بین‌المللی (AMA 2023، PIA 2021، کنوانسیون نیویورک ۱۹۵۸، قانون نمونه آنسیترال)، آرای قضایی و داوری (چکیده، صفحه ۱ / ۵۵)."
+        },
+        {
+          "label": "قلمرو موضوعی و جغرافیایی",
+          "val": "بخش بالادستی صنعت نفت و گاز با تمرکز بر IOCs و نیجریه",
+          "desc": "ارزیابی اثربخشی ADR در صنعت نفت و گاز نیجریه و چالش‌های داوری تجاری بین‌المللی به‌ویژه در آفریقا و آسیا (صفحات ۱، ۴، ۸)."
+        },
+        {
+          "label": "یافته محوری روش‌شناختی",
+          "val": "تمرکز بر داوری و میانجی‌گری تحت قانون ۲۰۲۳",
+          "desc": "همسو با قانون داوری و میانجی‌گری ۲۰۲۳ نیجریه، در بخش بالادستی صرفاً داوری و میانجی‌گری به کار می‌روند و قدرت صدور تصمیم الزام‌آور وجه تمایز بنیادین است (صفحه ۱)."
+        }
+      ],
+      "distinction_warning": "نکته شفافیت پژوهشی: تمامی اطلاعات روش‌شناختی بالا مستقیماً از چکیده (صفحه ۱) و ارجاعات متن مقاله استخراج شده‌اند. این مقاله فاقد جدول آماری، پیمایش میدانی یا داده‌های کمی تجربی است و تحلیل آن کاملاً کیفی و دکترینال است."
+    },
+    "legalInstruments": [
+      {
+        "id": "law-ama2023",
+        "name": "قانون داوری و میانجی‌گری نیجریه ۲۰۲۳ — Arbitration and Mediation Act (AMA) 2023",
+        "type": "قانون ملی (نیجریه)",
+        "noteRef": "چکیده (ص ۱)، بخش ۲.۱ (ص ۲–۳)، بخش ۳ (ص ۴) — پانویس ۱ و ۱۰",
+        "url": "",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "legal_desc": "قانون جدید نیجریه در زمینه داوری و میانجی‌گری که داوری را «داوری تجاری، خواه توسط یک نهاد دائمی داوری اداره شود یا نشود» تعریف می‌کند.",
+        "purpose": "شمول اختلافات تجاری بر فرایندهای داوری و میانجی‌گری و تضمین آزادی طرفین در تعیین شیوه حل اختلاف با حداقل مداخله دادگاه‌ها (بخش ۵ قانون AMA 2023).",
+        "scope": "بخش بالادستی صنعت نفت و گاز نیجریه؛ در چکیده تصریح شده که همسو با این قانون، سازوکارهای ADR مورد استفاده در بخش بالادستی صرفاً داوری و میانجی‌گری هستند.",
+        "petroleum_link": "پشتوانه قانونی اصلی برای استفاده از داوری و میانجی‌گری در اختلافات شرکت‌های بین‌المللی نفتی در نیجریه."
+      },
+      {
+        "id": "law-pia2021",
+        "name": "قانون صنعت نفت نیجریه ۲۰۲۱ — Petroleum Industry Act (PIA) 2021",
+        "type": "قانون بخشی (نفت و گاز)",
+        "noteRef": "بخش ۳ (مزایای داوری و میانجی‌گری)، صفحه ۴ (۵۸)",
+        "url": "",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "legal_desc": "قانون جامع صنعت نفت نیجریه که در کنار قانون AMA 2023 در آغاز بخش ۳ مقاله مورد استناد قرار گرفته است.",
+        "purpose": "به رسمیت شناختن داوری و میانجی‌گری به‌عنوان سازوکارهای محبوب حل‌وفصل جایگزین اختلافات در صنعت نفت و گاز.",
+        "scope": "اختلافات صنعت نفت و گاز شامل شرکت‌های بین‌المللی نفتی (IOCs) در نیجریه.",
+        "petroleum_link": "ارتباط مستقیم با حکمرانی و حل اختلافات بخش بالادستی در نیجریه."
+      },
+      {
+        "id": "law-eia2004",
+        "name": "قانون ارزیابی اثرات زیست‌محیطی نیجریه ۲۰۰۴ — Environmental Impact Assessment Act, Cap. E12, LFN 2004",
+        "type": "قانون ملی زیست‌محیطی",
+        "noteRef": "بخش ۲.۲ (میانجی‌گری)، صفحه ۴ (۵۸) — پانویس ۱۷",
+        "url": "",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "legal_desc": "بخش ۲۹ قانون ارزیابی اثرات زیست‌محیطی نیجریه (فصل E12، قوانین فدراسیون نیجریه ۲۰۰۴).",
+        "purpose": "بهره‌گیری از فرایند میانجی‌گری در اختلافات مربوط به ارزیابی اثرات زیست‌محیطی پروژه‌های نفتی دارای پیامدهای منفی اساسی و غیرقابل تخفیف.",
+        "scope": "اختلافات عمودی میان شرکت‌های نفتی قدرتمند و جوامع محلی یا افراد کم‌نفوذتر.",
+        "petroleum_link": "کاربرد میانجی‌گری در پروژه‌های نفتی با ریسک زیست‌محیطی بالا برای حفظ روابط مستمر."
+      },
+      {
+        "id": "law-nyc1958",
+        "name": "کنوانسیون نیویورک ۱۹۵۸ — New York Convention on the Recognition and Enforcement of Foreign Arbitral Awards",
+        "type": "معاهده بین‌المللی",
+        "noteRef": "بخش‌های ۳.۱ (ص ۵) و ۳.۴ (ص ۶) — پانویس‌های ۲۸، ۳۴، ۳۵، ۳۶، ۳۷، ۳۸",
+        "url": "https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXII-1&chapter=22&lang=en",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "legal_desc": "کنوانسیون سازمان ملل متحد درباره شناسایی و اجرای آرای داوری خارجی (مفتوح برای امضا در ۱۰ ژوئن ۱۹۵۸). مقاله تعداد دولت‌های متعاهد آن را ۱۴۹ دولت ذکر می‌کند.",
+        "purpose": "الزام دولت‌های متعاهد به شناسایی و اجرای آرای داوری خارجی بدون تحمیل شرایط دشوارتر، مگر در موارد بی‌نظمی شکلی جدی یا نقض نظم عمومی (ماده V(2)(b)).",
+        "scope": "اجرای آرای داوری صادره در یک دولت متعاهد در قلمرو هر یک از دیگر دولت‌های متعاهد، و نیز آرای غیربومی (مواد I، III و V).",
+        "petroleum_link": "مهم‌ترین تضمین برای شرکت‌های بین‌المللی نفتی جهت اطمینان از جبران خسارت و اجرای آرای داوری فرامرزی."
+      },
+      {
+        "id": "law-uncitral",
+        "name": "قانون نمونه داوری تجاری بین‌المللی آنسیترال (۱۹۸۵ با اصلاحات ۲۰۰۶) — UNCITRAL Model Law",
+        "type": "قانون نمونه بین‌المللی",
+        "noteRef": "بخش‌های ۳.۲ (ص ۵) و ۳.۴ (ص ۶) — پانویس‌های ۳۰، ۳۲، ۳۹",
+        "url": "http://www.uncitral.org/pdf/english/texts/arbitration/ml-arb/07-86998_Ebook.pdf",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "legal_desc": "چارچوب بین‌المللی آنسیترال شامل ماده ۱۹(۱) و ۱۹(۲) درباره حاکمیت اراده و ماده ۱۶(۱) درباره استقلال (تفکیک‌پذیری) شرط داوری.",
+        "purpose": "تضمین آزادی طرفین در تعیین آیین رسیدگی (ماده ۱۹(۱)) و استقلال شرط داوری از بطلان قرارداد اصلی (ماده ۱۶(۱)).",
+        "scope": "داوری تجاری بین‌المللی؛ همچنین در پانویس ۳۹ به ماده ۲۳(۱) قواعد آنسیترال اشاره شده است.",
+        "petroleum_link": "حفظ اعتبار شرط داوری در قراردادهای بلندمدت نفتی حتی هنگام ادعای بطلان قرارداد اصلی."
+      },
+      {
+        "id": "law-uk1996",
+        "name": "قانون داوری بریتانیا ۱۹۹۶ — The United Kingdom Arbitration Act 1996",
+        "type": "قانون ملی (بریتانیا)",
+        "noteRef": "بخش ۳.۲ (حاکمیت اراده طرفین)، صفحه ۵ (۵۹) — پانویس ۳۱",
+        "url": "",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "legal_desc": "بخش ۱(ب) قانون داوری بریتانیا مصوب ۱۹۹۶ که آزادی طرفین در توافق درباره نحوه حل‌وفصل اختلافات را به رسمیت می‌شناسد.",
+        "purpose": "تثبیت اصل حاکمیت اراده طرفین و کاهش مداخله دادگاه‌ها در توافقات داوری.",
+        "scope": "داوری‌های تابع قانون انگلستان، همراه با تأیید قضایی در پرونده Jivraj v. Hashwan [2011] UKSC 40 (پانویس ۳۳).",
+        "petroleum_link": "بسیاری از قراردادهای بین‌المللی نفت و گاز از حقوق انگلستان یا مقر لندن بهره می‌برند."
+      },
+      {
+        "id": "law-icc2012",
+        "name": "قواعد داوری اتاق بازرگانی بین‌المللی (ICC 2012) — ICC Rules of Arbitration",
+        "type": "قواعد نهاد داوری",
+        "noteRef": "بخش ۳.۱ (بی‌طرفی فرایند)، صفحه ۵ (۵۹) — پانویس‌های ۲۲، ۲۳، ۲۴، ۲۶",
+        "url": "http://www.iccwbo.org/Products-and-Services/Arbitration-and-ADR/Arbitration/Rules-of-arbitration/Download-ICC-Rules-of-Arbitration/ICC-Rules-of-Arbitration-in-several-languages/",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "legal_desc": "قواعد داوری ICC (نسخه انگلیسی ۲۰۱۲)، به‌ویژه ماده ۱۳(۱) درباره بررسی تابعیت و اقامتگاه داور پیشنهادی و ماده ۱۴(۱) درباره جرح داور.",
+        "purpose": "تضمین بی‌طرفی و استقلال داوران بر پایه اصل کامن‌لا «nemo judex in causa sua».",
+        "scope": "داوری‌های سازمانی بین‌المللی تحت اداره ICC مستقر در پاریس (در کنار نهادهایی چون LCIA در لندن و ICSID در واشنگتن).",
+        "petroleum_link": "کاربرد گسترده در اختلافات شرکت‌های بین‌المللی نفتی با دولت‌های میزبان یا شرکا."
+      },
+      {
+        "id": "law-iba",
+        "name": "قواعد اخلاقی کانون بین‌المللی وکلا برای داوران بین‌المللی — IBA Rules of Ethics",
+        "type": "قواعد اخلاقی بین‌المللی",
+        "noteRef": "بخش ۳.۱ (بی‌طرفی فرایند)، صفحه ۵ (۵۹) — پانویس ۲۵",
+        "url": "http://www.int-bar.org/images/downloads/pubs/Ethics_arbitrators.pdf",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "legal_desc": "قاعده ۱ قواعد اخلاقی کانون بین‌المللی وکلا (IBA) برای داوران بین‌المللی.",
+        "purpose": "الزام داوران بین‌المللی به دوری از هرگونه سوگیری و حفظ بی‌طرفی در تصمیم‌گیری.",
+        "scope": "داوری‌های تجاری و سرمایه‌گذاری بین‌المللی.",
+        "petroleum_link": "جلوگیری از تعارض منافع در داوری‌های حساس و پرارزش صنعت نفت و گاز."
+      }
+    ],
+    "iccOptions": [],
+    "fivePillars": [
+      {
+        "num": "1",
+        "id": "pillar-1",
+        "en_title": "3.1 Neutrality of Process",
+        "fa_title": "بی‌طرفی فرایند (Neutrality of Process)",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "article_basis": "بخش ۳.۱، صفحات ۴–۵ (۵۸–۵۹) — پانویس‌های ۱۹ تا ۲۸",
+        "details": [
+          "هیچ‌یک از طرف‌های قرارداد نفت و گاز مایل نیست تابع دادگاه‌های ملی کشور میزبان یا کشور طرف مقابل شود.",
+          "طرفین می‌توانند داوران بی‌طرف، نهاد داوری بی‌طرف (مانند ICC، LCIA یا ICSID)، قواعد بی‌طرف و مقر بی‌طرف داوری انتخاب کنند.",
+          "قواعد ICC (ماده ۱۳(۱)) و قواعد اخلاقی IBA (قاعده ۱) بر اساس اصل «nemo judex in causa sua» بی‌طرفی داور را تضمین می‌کنند و نبود آن موجب جرح داور یا بطلان اجرا تحت کنوانسیون نیویورک می‌شود."
+        ],
+        "analysis": "تحلیل تکمیلی، نه سخن نویسنده: در معاملات بین‌المللی نفتی که یک سوی آن دولت میزبان یا شرکت دولتی است، بی‌طرفی مقر و داوران پیش‌شرط اعتماد سرمایه‌گذار خارجی محسوب می‌شود."
+      },
+      {
+        "num": "2",
+        "id": "pillar-2",
+        "en_title": "3.2 Party Autonomy",
+        "fa_title": "حاکمیت اراده طرفین (Party Autonomy)",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "article_basis": "بخش ۳.۲، صفحات ۵–۶ (۵۹–۶۰) — پانویس‌های ۲۹ تا ۳۳",
+        "details": [
+          "اصل بنیادین در داوری تجاری بین‌المللی که در ماده ۱۹(۱) قانون نمونه آنسیترال و بخش ۱(ب) قانون داوری بریتانیا ۱۹۹۶ تجسم یافته است.",
+          "طرفین در داوری موردی و سازمانی در انتخاب داوران (معمولاً متخصصان صنعت)، مقر داوری و قانون حاکم آزادند؛ در نبود توافق در داوری سازمانی، نهاد داوری تصمیم می‌گیرد.",
+          "دادگاه‌ها از جمله دیوان عالی بریتانیا در پرونده Jivraj v. Hashwan [2011] UKSC 40 آزادی طرفین در تعیین صلاحیت‌های خاص داوران را تأیید کرده‌اند."
+        ],
+        "analysis": "تحلیل تکمیلی، نه سخن نویسنده: آزادی انتخاب داوران متخصص در فناوری و اقتصاد نفت و گاز، برتری تعیین‌کننده‌ای نسبت به قضات عمومی دادگاه‌ها ایجاد می‌کند."
+      },
+      {
+        "num": "3",
+        "id": "pillar-3",
+        "en_title": "3.3 Cost Effectiveness and Speed",
+        "fa_title": "مقرون‌به‌صرفه‌بودن و سرعت (Cost Effectiveness and Speed)",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "article_basis": "بخش ۳.۳، صفحه ۶ (۶۰)",
+        "details": [
+          "دادرسی قضایی به دلیل حق‌الزحمه وکلا و مراحل متعدد تجدیدنظرخواهی، کند و بسیار پرهزینه است.",
+          "هرچند داوری نیز هزینه‌های حق‌الزحمه داوران و نهاد داوری دارد، به دلیل محدودبودن مرحله کشف ادله (Discovery) و غیرقابل‌تجدیدنظر بودن رأی جز در موارد استثنایی، سریع‌تر است.",
+          "طرف‌های اختلاف نفتی نیازمند حل‌وفصل سریع اختلاف بدون وقفه در عملیات نفتی هستند."
+        ],
+        "analysis": "تحلیل تکمیلی، نه سخن نویسنده: توقف عملیات اکتشاف یا تولید در بخش بالادستی هزینه‌های روزانه هنگفتی دارد؛ بنابراین سرعت فرایند مستقیماً ارزش اقتصادی قرارداد را حفظ می‌کند."
+      },
+      {
+        "num": "4",
+        "id": "pillar-4",
+        "en_title": "3.4 Enforceability of the Award & Separability",
+        "fa_title": "قابلیت اجرای رأی و استقلال شرط داوری (Enforceability & Separability)",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "article_basis": "بخش ۳.۴، صفحه ۶ (۶۰) — پانویس‌های ۳۴ تا ۳۹",
+        "details": [
+          "تحت کنوانسیون نیویورک ۱۹۵۸ (با ۱۴۹ دولت متعاهد طبق متن مقاله)، دولت‌ها مکلف به شناسایی و اجرای آرای خارجی بدون تحمیل شرایط دشوارتر هستند.",
+          "رأی صادره در یک دولت متعاهد در هر یک از دیگر دولت‌های متعاهد قابل اجراست، مگر در موارد بی‌نظمی شکلی جدی.",
+          "بر پایه اصل استقلال شرط داوری (ماده ۱۶(۱) قانون نمونه آنسیترال، ماده ۱۳(۱) قواعد LCIA و ماده ۲۳(۱) قواعد آنسیترال)، بطلان قرارداد اصلی موجب بی‌اعتباری خودکار شرط داوری نمی‌شود."
+        ],
+        "analysis": "تحلیل تکمیلی، نه سخن نویسنده: ترکیب قابلیت اجرای فرامرزی کنوانسیون نیویورک و اصل تفکیک‌پذیری شرط داوری، ریسک فرار طرف مقابل از تعهدات داوری را به حداقل می‌رساند."
+      },
+      {
+        "num": "5",
+        "id": "pillar-5",
+        "en_title": "3.5 Confidentiality of Proceedings",
+        "fa_title": "محرمانه‌بودن و خصوصی‌بودن رسیدگی (Confidentiality)",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "article_basis": "بخش ۳.۵، صفحه ۷ (۶۱) — پانویس ۴۰",
+        "details": [
+          "برخلاف دادگاه‌ها که معمولاً علنی هستند، طرفین در موافقت‌نامه داوری توافق می‌کنند اسناد، ادله، دستورها و آرا محرمانه بماند.",
+          "مقاله میان «خصوصی‌بودن» (عدم دسترسی اشخاص ثالث ناخوانده) و «محرمانه‌بودن» (التزام طرفین، داور و شهود به حفظ اسرار) تمایز قائل می‌شود.",
+          "این ویژگی از افشای اسرار تجاری، فناوری‌های ثبت‌شده و اطلاعات حساس مالی شرکت‌های نفتی جلوگیری می‌کند (بخش ۵، صفحه ۸)."
+        ],
+        "analysis": "تحلیل تکمیلی، نه سخن نویسنده: حفاظت از داده‌های زمین‌شناسی، قراردادهای مالی و اسرار فنی در بخش بالادستی از انگیزه‌های اصلی شرکت‌های IOC برای دوری از دادگاه‌های علنی است."
+      },
+      {
+        "num": "6",
+        "id": "pillar-6",
+        "en_title": "3.6 Non-Adversarial & Win-Win Approach",
+        "fa_title": "ماهیت غیرترافعی و حفظ روابط (Non-Adversarial)",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "article_basis": "بخش ۳.۶، صفحه ۷ (۶۱) — پانویس ۴۱",
+        "details": [
+          "بر اساس فرهنگ حقوقی بلک، رویکرد ترافعی بر اصل «برنده همه‌چیز را می‌برد» استوار است، حال آنکه رویکرد غیرترافعی بر اصل «برد-برد» بنا شده است.",
+          "در صنعت نفت و گاز که قراردادها بلندمدت‌اند و منافع تجاری هم‌پوشانی دارند، حفظ روابط کاری پس از پایان اختلاف اهمیت حیاتی دارد.",
+          "در بخش ۲.۲ نیز تأکید شده که میانجی‌گری در اختلافات با جوامع محلی از نگرش پیروز-شکست‌خورده جلوگیری و تداوم روابط را تضمین می‌کند."
+        ],
+        "analysis": "تحلیل تکمیلی، نه سخن نویسنده: در پروژه‌های مشترک نفتی که شرکا باید دهه‌ها در یک میدان همکاری کنند، روش غیرترافعی مانع فروپاشی مشارکت تجاری می‌شود."
+      }
+    ],
+    "findings": [
+      {
+        "num": "1",
+        "title": "عدم تناسب یک سازوکار واحد برای همه اختلافات",
+        "ref": "چکیده و بخش ۱، صفحه ۱ (۵۵)",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "text": "اختلافات صنعت نفت و گاز تنوعی تقریباً بی‌شمار (عمودی، افقی، بالادستی/میان‌دستی/پایین‌دستی و چرخه عمر پروژه) دارند؛ بنابراین هیچ سازوکار واحدی از ADR برای تمام اختلافات مناسب نیست."
+      },
+      {
+        "num": "2",
+        "title": "اثربخشی نسبی ADR در صنعت نفت و گاز نیجریه",
+        "ref": "چکیده، صفحه ۱ (۵۵)",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "text": "یافته‌های مقاله نشان می‌دهد که سازوکارهای حل‌وفصل جایگزین اختلافات (ADR) در صنعت نفت و گاز نیجریه نسبتاً مؤثر است و جایگزینی محرمانه، سریع‌تر و کم‌هزینه‌تر نسبت به دادرسی قضایی فراهم می‌کند."
+      },
+      {
+        "num": "3",
+        "title": "انحصار عملی بر داوری و میانجی‌گری در بخش بالادستی",
+        "ref": "چکیده، صفحه ۱ (۵۵)؛ بخش ۳، صفحه ۴ (۵۸)",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "text": "همسو با قانون جدید داوری و میانجی‌گری ۲۰۲۳ (AMA 2023) و قانون صنعت نفت ۲۰۲۱ (PIA 2021)، سازوکارهای ADR مورد استفاده در بخش بالادستی صنعت نفت و گاز نیجریه صرفاً داوری و میانجی‌گری هستند."
+      },
+      {
+        "num": "4",
+        "title": "قدرت صدور تصمیم الزام‌آور به‌عنوان وجه تمایز بنیادین",
+        "ref": "چکیده، صفحه ۱ (۵۵)؛ بخش ۶، صفحه ۹ (۶۳)",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "text": "صلاحیت صدور تصمیمات الزام‌آور از اهمیت بنیادین برخوردار است و داوری و میانجی‌گری را در دستیابی به سازش یا رأی قطعی از سایر رویه‌های ADR متمایز می‌سازد."
+      },
+      {
+        "num": "5",
+        "title": "تناسب میانجی‌گری برای اختلافات عمودی با جوامع محلی",
+        "ref": "بخش ۲.۲، صفحه ۴ (۵۸)",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "text": "در اختلافات دارای ساختار عمودی میان شرکت‌های نفتی قدرتمند و افراد یا جوامع محلی (از جمله اختلافات ارزیابی اثرات زیست‌محیطی تحت بخش ۲۹ قانون EIA)، میانجی‌گری به دلیل حفظ روابط مستمر بهترین گزینه است."
+      },
+      {
+        "num": "6",
+        "title": "چالش‌های شکلی: شروط پلکانی، اقدامات فوری و کشف ادله",
+        "ref": "بخش ۴، صفحه ۷ (۶۱)",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "text": "شروط چندمرحله‌ای (Tiered) پیش از داوری اغلب به منازعه بر سر صلاحیت دیوان می‌انجامند؛ پروژه‌های حساس به زمان نیازمند دستور موقت (تدابیر فوری) داوری‌اند و داده‌های حجیم فنی به اختلاف بر سر کشف ادله و احضار اشخاص ثالث منجر می‌شود."
+      },
+      {
+        "num": "7",
+        "title": "تفاوت‌های فرهنگی و نبود یکنواختی رویه‌ای در آفریقا و آسیا",
+        "ref": "بخش ۴، صفحه ۸ (۶۲)",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "text": "تکثر قواعد نهادهای داوری، رویه‌های خاص توافقی طرفین، تفاوت رویکرد توافقی آسیایی با رویکرد تقابلی غربی، و کمبود تخصص داوری و مراکز آموزشی منظم در کشورهای در حال توسعه آفریقا و آسیا از موانع اصلی هستند."
+      },
+      {
+        "num": "8",
+        "title": "پیشنهاد یکنواخت‌سازی رویه‌ها و تربیت داوران متخصص انرژی",
+        "ref": "بخش ۵، صفحات ۸–۹ (۶۲–۶۳)؛ چکیده، صفحه ۱ (۵۵)",
+        "badge": "reconstructed",
+        "badgeLabel": "ترجمه",
+        "text": "مقاله پیشنهاد می‌کند تمام اختلافات نفت و گاز از طریق ADR حل‌وفصل شوند، داوران دارای دانش تخصصی صنعت نفت و گاز تأمین گردند و قانون و آیین داوری و میانجی‌گری در بخش انرژی به‌سوی یکنواختی و پیش‌بینی‌پذیری سامان‌دهی شود."
+      }
+    ],
+    "presentation": [
+      {
+        "num": "1",
+        "title": "عنوان مقاله، نویسنده و جایگاه پژوهشی",
+        "duration": "۱.۵ دقیقه",
+        "points": [
+          "عنوان: حل‌وفصل اختلافات ناشی از معاملات بین‌المللی نفتی با مشارکت IOCs (مجله NAU.JCPL، دوره ۱۲، شماره ۲، مه ۲۰۲۵، صص ۵۵–۶۳).",
+          "نویسنده: فستوس ای. اوجوبولو، دانشجوی دکتری حقوق نفت و محیط زیست، دانشگاه دلتای نیجر، نیجریه.",
+          "مسئله اصلی: چرا با وجود پیچیدگی معاملات نفتی، دادرسی قضایی ناکارآمد است و داوری و میانجی‌گری چه نقشی در بخش بالادستی دارند؟",
+          "روش‌شناسی: پژوهش دکترینال مبتنی بر منابع دست‌اول (قوانین موضوعه، رویه قضایی و عرف‌ها)."
+        ],
+        "speakerNotes": "در ابتدای ارائه، شناسنامه مقاله را معرفی کنید و توضیح دهید که تمرکز نویسنده بر بخش بالادستی صنعت نفت و گاز و شرکت‌های چندملیتی (IOCs) مانند شل، توتال، اکسون‌موبیل، شورون و NNPCL است."
+      },
+      {
+        "num": "2",
+        "title": "گونه‌شناسی اختلافات در صنعت نفت و گاز (بخش ۱)",
+        "duration": "۲ دقیقه",
+        "points": [
+          "اختلافات عمودی (Vertical): میان چهار لایه (دولت میزبان، شرکت‌های نفتی، ارائه‌دهندگان خدمات، تأمین‌کنندگان تجهیزات) در قراردادهای امتیاز، PSC، خدمات با ریسک و MSA.",
+          "اختلافات افقی (Horizontal): میان هم‌لایه‌ها یا دولت‌ها (اختلافات مرزی، JOA، Farm-out، فروش دارایی و حوادثی چون دیپ‌واتر هورایزن).",
+          "طبقه‌بندی بر اساس زنجیره ارزش (بالادستی، میان‌دستی، پایین‌دستی) و چرخه عمر پروژه (اکتشاف، ارزیابی، توسعه، تولید، برچیدن تأسیسات).",
+          "پیشینه تاریخی: پرونده‌های ابوظبی، قطر، آرامکو، امینویل (Aminoil) و لیبی؛ و نقش نهادهای AIPN و AAPL در تدوین شروط نمونه."
+        ],
+        "speakerNotes": "تأکید کنید که طبق گفته نویسنده (صفحات ۱–۲)، پیچیدگی ماتریس تجاری و حقوقی باعث می‌شود هیچ راه‌حل ساده‌ای وجود نداشته باشد و یک نوع ADR برای همه اختلافات پاسخگو نیست."
+      },
+      {
+        "num": "3",
+        "title": "سازوکارهای ADR: داوری در برابر میانجی‌گری (بخش‌های ۱ / ۲.۱ / ۲.۲)",
+        "duration": "۲.۵ دقیقه",
+        "points": [
+          "فرایند چندمرحله‌ای: پیش‌بینی میانجی‌گری رسمی و در صورت عدم حل‌وفصل ظرف ۹۰ روز، ارجاع به دادگاه یا دیوان داوری (ص ۲).",
+          "داوری (Arbitration): فرایند قراردادی، خصوصی و شبه‌قضایی با رأی الزام‌آور و نهایی تحت قانون AMA 2023 (ص ۲–۳).",
+          "میانجی‌گری (Mediation): فرایند داوطلبانه، غیررسمی، محرمانه و غیرالزام‌آور با محوریت توافق طرفین (ص ۳–۴).",
+          "کاربرد ویژه میانجی‌گری: حل اختلافات عمودی شرکت‌های نفتی با جوامع محلی و مسائل ارزیابی اثرات زیست‌محیطی (بخش ۲۹ قانون EIA نیجریه، ص ۴)."
+        ],
+        "speakerNotes": "اشاره کنید که در PDF اصلی، بخش «Mechanisms in Alternative Dispute Resolution» به‌اشتباه با عدد ۱ شماره‌گذاری شده و سپس به ۲.۱ و ۲.۲ رفته است. تفاوت کلیدی را در الزام‌آور بودن رأی داوری و حفظ روابط در میانجی‌گری برجسته کنید."
+      },
+      {
+        "num": "4",
+        "title": "مزایای شش‌گانه داوری و میانجی‌گری — بخش اول (بخش‌های ۳.۱ تا ۳.۳)",
+        "duration": "۲.۵ دقیقه",
+        "points": [
+          "۱. بی‌طرفی فرایند (۳.۱): پرهیز از صلاحیت دادگاه‌های کشور میزبان؛ انتخاب داوران، نهاد (ICC، LCIA، ICSID)، قواعد و مقر بی‌طرف بر پایه اصل nemo judex in causa sua.",
+          "۲. حاکمیت اراده طرفین (۳.۲): آزادی انتخاب آیین رسیدگی (ماده ۱۹(۱) آنسیترال و قانون داوری ۱۹۹۶ بریتانیا) و تعیین صلاحیت‌های تخصصی داوران (پرونده Jivraj v. Hashwan).",
+          "۳. مقرون‌به‌صرفه‌بودن و سرعت (۳.۳): پرهیز از اطاله دادرسی و تجدیدنظرهای متعدد در دادگاه‌ها، کاهش کشف ادله و جلوگیری از توقف عملیات نفتی."
+        ],
+        "speakerNotes": "در این اسلاید بر استنادهای حقوقی نویسنده (قواعد ICC مواد ۱۳ و ۱۴، قواعد اخلاقی IBA، قانون نمونه آنسیترال و رأی دیوان عالی بریتانیا در Jivraj v. Hashwan) تأکید کنید."
+      },
+      {
+        "num": "5",
+        "title": "مزایای شش‌گانه داوری — بخش دوم (بخش‌های ۳.۴ تا ۳.۶)",
+        "duration": "۲.۵ دقیقه",
+        "points": [
+          "۴. قابلیت اجرای رأی و استقلال شرط داوری (۳.۴): اجرای فرامرزی تحت کنوانسیون نیویورک ۱۹۵۸ (۱۴۹ دولت متعاهد طبق متن) و استقلال شرط داوری حتی در صورت بطلان قرارداد اصلی (ماده ۱۶(۱) آنسیترال).",
+          "۵. محرمانه‌بودن و خصوصی‌بودن رسیدگی (۳.۵): عدم دسترسی عموم و اشخاص ثالث و حفاظت از اسناد، ادله، دستورها و آرا.",
+          "۶. غیرترافعی‌بودن (۳.۶): جایگزینی رویکرد برد-برد به جای اصل «برنده همه‌چیز را می‌برد» در دادرسی قضایی برای حفظ مشارکت‌های بلندمدت نفتی."
+        ],
+        "speakerNotes": "توضیح دهید که نویسنده در بخش ۳.۵ میان «خصوصی‌بودن» (Privacy) و «محرمانه‌بودن» (Confidentiality) تفکیک دقیقی انجام داده است (صفحه ۷)."
+      },
+      {
+        "num": "6",
+        "title": "مسائل شکلی و مشکلات داوری نفت و گاز (بخش ۴)",
+        "duration": "۲.۵ دقیقه",
+        "points": [
+          "شروط پلکانی (Tiered Clauses): منازعه بر سر تحقق پیش‌شرط مذاکره/میانجی‌گری و ایراد صلاحیتی به دیوان؛ نیاز به امداد فوری و اقدامات تأمینی (ص ۷).",
+          "پیچیدگی پیش از استماع: حجم عظیم داده‌های فناوری نفتی، اختلافات کشف ادله و نیاز به احضاریه اشخاص ثالث (پیمانکاران و سازندگان).",
+          "نوآوری‌ها و تنوع قواعد: شهادت مستقیم مکتوب، استماع هم‌زمان شهود کارشناس (Hot-tubbing)، و ناهمگونی قواعد نهادهای داوری (ص ۷–۸).",
+          "چالش‌های منطقه‌ای در آفریقا و آسیا: تفاوت فرهنگی (رویکرد توافقی آسیایی در برابر رویکرد تقابلی غربی) و کمبود تخصص و مراکز آموزشی داوری در کشورهای در حال توسعه (ص ۸)."
+        ],
+        "speakerNotes": "این اسلاید قلب آسیب‌شناسی مقاله است؛ به‌ویژه به مفهوم Hot-tubbing کارشناسان و شکاف آموزشی و تخصصی در کشورهای در حال توسعه آفریقا و آسیا اشاره کنید."
+      },
+      {
+        "num": "7",
+        "title": "راهکارها، یافته‌ها و نتیجه‌گیری نهایی (بخش‌های ۵ و ۶)",
+        "duration": "۲.۵ دقیقه",
+        "points": [
+          "ضرورت سرعت و محرمانگی: حفظ حقوق مالکیت فکری، اسرار تجاری و تداوم قراردادهای کلان و بلندمدت انرژی (بخش ۵، ص ۸).",
+          "راهکارهای پیشنهادی: تأمین داوران متخصص در صنعت نفت و گاز و سامان‌دهی قانون و آیین داوری به سوی یکنواختی و پیش‌بینی‌پذیری در بخش انرژی (ص ۸–۹).",
+          "یافته کلیدی در نیجریه: استفاده انحصاری از داوری و میانجی‌گری در بخش بالادستی همسو با AMA 2023 و PIA 2021.",
+          "جمع‌بندی (بخش ۶): مالکیت طرفین بر فرایند، بی‌طرفی، اجرای بین‌المللی رأی و حفظ روابط برد-برد، داوری را به گزینه مطلوب IOCs تبدیل کرده است."
+        ],
+        "speakerNotes": "در جمع‌بندی، ارتباط میان یکنواخت‌سازی حقوقی، جذب سرمایه‌گذاری شرکت‌های بین‌المللی نفتی و نتیجه‌گیری نویسنده در صفحه ۹ را بیان کنید."
+      }
+    ],
+    "speech": [
+      {
+        "section": "۱. سلام، معرفی مقاله و طرح مسئله (۲ دقیقه)",
+        "duration": "۲ دقیقه",
+        "text": "با سلام خدمت استاد محترم و هم‌کلاسی‌های گرامی. امروز مقاله‌ای پژوهشی از فستوس ای. اوجوبولو، دانشجوی دکتری حقوق نفت و محیط زیست در دانشگاه دلتای نیجر را بررسی می‌کنیم که در مه ۲۰۲۵ در مجله حقوق تجارت و مالکیت دانشگاه ننامدی آزیکیوه (NAU.JCPL، صفحات ۵۵ تا ۶۳) منتشر شده است. موضوع مقاله «حل‌وفصل اختلافات ناشی از معاملات بین‌المللی نفتی با مشارکت شرکت‌های بین‌المللی نفتی (IOCs)» است. پرسش بنیادین نویسنده این است که با توجه به پیچیدگی قراردادهای بالادستی نفت و گاز، چرا دادرسی در دادگاه‌های ملی پاسخگو نیست، داوری و میانجی‌گری چه مزایایی دارند و چه موانع شکلی و نهادی پیش روی آن‌هاست؟ نویسنده با روش‌شناسی دکترینال و با تکیه بر منابع دست‌اول شامل قوانین موضوعه، رویه قضایی و عرف‌های بین‌المللی به این پرسش پاسخ داده است."
+      },
+      {
+        "section": "۲. دسته‌بندی اختلافات نفتی و جایگاه ADR (۳ دقیقه)",
+        "duration": "۳ دقیقه",
+        "text": "در بخش اول، نویسنده نشان می‌دهد که اختلافات صنعت نفت و گاز شکل‌های بسیار متنوعی دارند؛ به‌طوری‌که هیچ سازوکار واحدی از حل‌وفصل جایگزین اختلافات برای همه آن‌ها مناسب نیست. از نظر ساختاری، اختلافات به دو دسته عمودی و افقی تقسیم می‌شوند. اختلافات عمودی میان چهار لایه صنعت رخ می‌دهند: دولت‌های میزبان به‌عنوان مالکان منابع، شرکت‌های نفتی مانند شل، ارائه‌دهندگان خدمات مانند هالیبرتون و شلومبرژر، و تأمین‌کنندگان تجهیزات. این اختلافات عمدتاً حول قراردادهای دولت میزبان مانند امتیازنامه‌ها، مشارکت در تولید و خدمات با ریسک یا موافقت‌نامه‌های جامع خدمات شکل می‌گیرند. در مقابل، اختلافات افقی میان طرف‌های هم‌لایه یا دولت‌هاست؛ مانند اختلافات مرزی، موافقت‌نامه‌های عملیات مشترک (JOA)، واگذاری منافع مشارکتی (Farm-out) و حوادثی نظیر دیپ‌واتر هورایزن. همچنین این اختلافات بر پایه زنجیره ارزش به بالادستی، میان‌دستی و پایین‌دستی و بر پایه چرخه عمر پروژه به مراحل اکتشاف، ارزیابی، توسعه، تولید و برچیدن تأسیسات تقسیم می‌شوند. نویسنده سپس اشاره می‌کند که از پرونده‌های تاریخی ابوظبی، قطر، آرامکو، امینویل (Aminoil) و لیبی گرفته تا تدوین شروط نمونه توسط نهادهایی چون AIPN و AAPL، داوری جایگاه محوری در این صنعت یافته است."
+      },
+      {
+        "section": "۳. تبیین داوری و میانجی‌گری (۳ دقیقه)",
+        "duration": "۳ دقیقه",
+        "text": "در بخش‌های بعدی، مقاله دو سازوکار اصلی یعنی داوری و میانجی‌گری را تشریح می‌کند و یادآور می‌شود که طرفین می‌توانند فرایندی چندمرحله‌ای طراحی کنند؛ برای مثال ارجاع به میانجی‌گری رسمی و در صورت عدم حل‌وفصل ظرف ۹۰ روز، ارجاع به دادگاه یا دیوان داوری. در قانون جدید داوری و میانجی‌گری نیجریه ۲۰۲۳ (AMA 2023)، داوری به‌عنوان داوری تجاری—خواه سازمانی و خواه غیرسازمانی—تعریف شده است و بر پایه تعاریف فرهنگ استراود، برنستین، کانون وکلای آمریکا و وایپو، داوری فرایندی خصوصی، قراردادی و شبه‌قضایی است که به صدور رأی الزام‌آور و نهایی می‌انجامد. در مقابل، میانجی‌گری فرایندی غیررسمی، داوطلبانه، محرمانه و غیرالزام‌آور است که در آن تصمیم توسط خود طرفین گرفته می‌شود. نکته بسیار مهم از دید نویسنده آن است که در اختلافات عمودی میان شرکت‌های نفتی قدرتمند و افراد یا جوامع محلی—از جمله اختلافات مربوط به ارزیابی اثرات زیست‌محیطی تحت بخش ۲۹ قانون EIA نیجریه—میانجی‌گری به دلیل پرهیز از فضای پیروز و شکست‌خورده و حفظ روابط مستمر، بهترین گزینه است."
+      },
+      {
+        "section": "۴. مزایای شش‌گانه داوری و میانجی‌گری (۴ دقیقه)",
+        "duration": "۴ دقیقه",
+        "text": "بخش سوم مقاله به شش مزیت کلیدی داوری و میانجی‌گری در برابر دادرسی قضایی می‌پردازد که در قوانین AMA 2023 و قانون صنعت نفت ۲۰۲۱ نیجریه نیز به رسمیت شناخته شده‌اند. نخست، بی‌طرفی فرایند است؛ زیرا هیچ طرفی مایل به تبعیت از دادگاه‌های ملی طرف مقابل نیست و ازاین‌رو داوران، نهاد (مانند ICC، LCIA یا ICSID)، قواعد و مقر بی‌طرف انتخاب می‌شوند. قواعد ICC و قواعد اخلاقی IBA نیز بر مبنای اصل nemo judex in causa sua بی‌طرفی داور را تضمین می‌کنند. دوم، حاکمیت اراده طرفین است که در ماده ۱۹ قانون نمونه آنسیترال، بخش ۱(ب) قانون داوری بریتانیا ۱۹۹۶ و رأی دیوان عالی بریتانیا در پرونده Jivraj v. Hashwan تثبیت شده است. سوم، مقرون‌به‌صرفه‌بودن و سرعت است؛ زیرا داوری از اطاله دادرسی و تجدیدنظرهای متعدد دادگاه‌ها و کشف ادله گسترده پرهیز می‌کند و مانع توقف عملیات نفتی می‌شود. چهارم، قابلیت اجرای رأی تحت کنوانسیون نیویورک ۱۹۵۸ با ۱۴۹ دولت متعاهد و نیز اصل استقلال شرط داوری (ماده ۱۶(۱) قانون نمونه آنسیترال) است که حتی در صورت بطلان قرارداد اصلی، شرط داوری را معتبر نگه می‌دارد. پنجم، خصوصی‌بودن و محرمانه‌بودن رسیدگی است که از افشای اسرار تجاری و فنی جلوگیری می‌کند. و ششم، غیرترافعی‌بودن و اتکا به اصل برد-برد است که برخلاف دادگاه‌ها، روابط تجاری بلندمدت شرکت‌های نفتی را حفظ می‌کند."
+      },
+      {
+        "section": "۵. چالش‌های شکلی، مشکلات منطقه‌ای و راهکارها (۴ دقیقه)",
+        "duration": "۴ دقیقه",
+        "text": "در بخش چهارم و پنجم، نویسنده به آسیب‌شناسی و ارائه راهکار می‌پردازد. نخستین چالش شکلی، شروط پلکانی حل اختلاف است که گاه به منازعه بر سر تحقق پیش‌شرط‌های مذاکره یا میانجی‌گری و ایراد به صلاحیت دیوان منجر می‌شود؛ همچنین حساسیت زمانی پروژه‌های نفتی درخواست‌های مکرر برای اقدامات فوری و تأمینی را به همراه دارد. دوم، پیچیدگی پیش از جلسه استماع به دلیل حجم عظیم داده‌های فناوری نفتی است که اختلافات کشف ادله و درخواست احضاریه اشخاص ثالث را رقم می‌زند. افزون بر این، نوآوری‌هایی چون شهادت مستقیم مکتوب و استماع هم‌زمان شهود کارشناس (Hot-tubbing) رایج شده، اما نبود یکنواختی میان قواعد نهادهای مختلف و توافق‌های خاص طرفین، فرایند را برای تازه‌واردان پیچیده می‌کند. نویسنده به‌ویژه در آفریقا و آسیا دو مشکل جدی را برجسته می‌کند: نخست تفاوت فرهنگی میان رویکرد توافقی آسیایی و رویکرد تقابلی و صورت‌گرای غربی، و دوم کمبود تخصص داوری و مراکز آموزشی منظم در کشورهای در حال توسعه در مقایسه با کشورهایی چون آمریکا، استرالیا، هنگ‌کنگ و کانادا. برای حل این مسائل در بخش پنجم، نویسنده بر تأمین داوران متخصص در صنعت نفت و گاز، حفاظت از اسرار تجاری و ثبت‌شده، و سامان‌دهی قانون و آیین داوری و میانجی‌گری به‌سوی یکنواختی و پیش‌بینی‌پذیری در بخش انرژی تأکید می‌کند تا تداوم عملیات شرکت‌های بین‌المللی نفتی تضمین شود. سپاسگزارم و آماده شنیدن پرسش‌های شما هستم."
+      }
+    ],
+    "qa": [
+      {
+        "q": "۱. تفاوت اصلی میان اختلافات «عمودی» و «افقی» در صنعت نفت و گاز از دیدگاه نویسنده چیست؟",
+        "a": "اختلافات عمودی میان طرف‌هایی در لایه‌های مختلف صنعت رخ می‌دهند؛ یعنی میان دولت‌های میزبان (لایه اول)، شرکت‌های نفت و گاز مانند شل (لایه دوم)، ارائه‌دهندگان خدمات مانند هالیبرتون و شلومبرژر (لایه سوم) و تأمین‌کنندگان تجهیزات (لایه چهارم)؛ مانند اختلافات قراردادهای امتیاز، مشارکت در تولید، خدمات با ریسک و موافقت‌نامه‌های جامع خدمات (MSA). در مقابل، اختلافات افقی میان طرف‌های هم‌لایه یا میان دولت‌ها روی می‌دهند؛ مثل اختلافات مرزی، عملیات مشترک (JOA)، واگذاری منافع مشارکتی (Farm-out)، فروش دارایی و حوادثی چون دیپ‌واتر هورایزن.",
+        "ref": "بخش ۱ (مقدمه)، صفحه ۱ (صفحه ۵۵ مجله)"
+      },
+      {
+        "q": "۲. چرا نویسنده معتقد است هیچ سازوکار واحدی از ADR برای تمام اختلافات نفتی مناسب نیست؟",
+        "a": "زیرا اختلافات صنعت نفت و گاز شکل‌های تقریباً بی‌شماری دارند و بسته به لایه قراردادی، جایگاه در زنجیره ارزش (بالادستی، میان‌دستی، پایین‌دستی) و مرحله چرخه عمر پروژه (اکتشاف، ارزیابی، توسعه، تولید و برچیدن تأسیسات)، برخی اختلافات آمادگی بیشتری برای حل‌وفصل از طریق یک فرایند خاص نسبت به سایر فرایندها دارند.",
+        "ref": "چکیده و بخش ۱، صفحات ۱–۲ (۵۵–۵۶)"
+      },
+      {
+        "q": "۳. چه سازوکارهایی از ADR در بخش بالادستی صنعت نفت و گاز نیجریه به کار می‌روند و وجه تمایز کلیدی آن‌ها چیست؟",
+        "a": "طبق یافته‌های مقاله و همسو با قانون جدید داوری و میانجی‌گری ۲۰۲۳ (AMA 2023)، سازوکارهای ADR مورد استفاده در بخش بالادستی صنعت نفت و گاز نیجریه صرفاً «داوری» و «میانجی‌گری» هستند. نویسنده تصریح می‌کند که صلاحیت صدور تصمیمات الزام‌آور از اهمیت بنیادین برخوردار است و داوری و میانجی‌گری را از سایر رویه‌های ADR در دستیابی به سازش مذاکره‌شده متمایز می‌کند.",
+        "ref": "چکیده، صفحه ۱ (۵۵)"
+      },
+      {
+        "q": "۴. در چه نوع اختلافاتی میانجی‌گری بر داوری یا دادرسی قضایی ترجیح داده می‌شود؟",
+        "a": "در مواردی که اختلاف ساختاری عمودی دارد، مانند اختلاف میان یک نهاد قدرتمند (شرکت نفتی) و یک فرد یا جامعه محلی کم‌نفوذتر، و نیز در اختلافات مربوط به ارزیابی اثرات زیست‌محیطی پروژه‌های نفتی با پیامدهای منفی اساسی و غیرقابل‌تخفیف (تحت بخش ۲۹ قانون EIA نیجریه ۲۰۰۴)، میانجی‌گری بهترین گزینه است؛ زیرا غیرترافعی است، سرزنش و انتساب تقصیر ندارد و روابط مستمر را حفظ می‌کند.",
+        "ref": "بخش ۲.۲ (میانجی‌گری)، صفحه ۴ (۵۸) و پانویس‌های ۱۶ و ۱۷"
+      },
+      {
+        "q": "۵. منظور از شرط «پلکانی/چندمرحله‌ای» (Tiered Provision) در قراردادهای نفت و گاز چیست و چه مشکل شکلی ایجاد می‌کند؟",
+        "a": "شرط پلکانی مقرر می‌دارد طرفین پیش از آغاز داوری، برای مذاکره یا میانجی‌گری به‌منظور سازش اختلاف خود تلاش کنند (برای نمونه، مهلت ۹۰ روزه میانجی‌گری پیش از ارجاع به دادگاه یا داوری). مشکل شکلی آن این است که اغلب اختلافاتی درباره تحقق یا عدم تحقق پیش‌شرط‌های داوری و ادعای نبود صلاحیت دیوان داوری ایجاد می‌کند، در حالی که پروژه‌های نفتی حساس به زمان نیازمند تداوم و اقدامات فوری یا تأمینی هستند.",
+        "ref": "بخش ۱ (صفحه ۲ / ۵۶) و بخش ۴ (صفحه ۷ / ۶۱)"
+      },
+      {
+        "q": "۶. اصل «استقلال شرط داوری» (Separability) چگونه در مقاله تبیین شده و چه کاربردی دارد؟",
+        "a": "اصل استقلال یا تفکیک‌پذیری شرط داوری به طرفین اجازه می‌دهد حتی اگر قرارداد اصلی که شرط داوری در آن گنجانده شده باطل و بی‌اثر اعلام شود، به داوری بپردازند و رأی را اجرا کنند. نویسنده به بند ۱ ماده ۱۶ قانون نمونه آنسیترال (و در پانویس ۳۹ به ماده ۱۳(۱) قواعد LCIA و ماده ۲۳(۱) قواعد آنسیترال) استناد می‌کند که تصمیم دیوان مبنی بر بطلان قرارداد، به‌خودی‌خود موجب بی‌اعتباری شرط داوری نمی‌شود.",
+        "ref": "بخش ۳.۴ (قابلیت اجرای رأی)، صفحه ۶ (۶۰) و پانویس ۳۹"
+      },
+      {
+        "q": "۷. نویسنده چه تفاوتی میان «خصوصی‌بودن» (Privacy) و «محرمانه‌بودن» (Confidentiality) در داوری قائل شده است؟",
+        "a": "خصوصی‌بودن به عدم امکان دسترسی و حضور اشخاص ثالث ناخوانده برای مشاهده جلسات و افشای حقایق بدون رضایت طرفین یا داور اشاره دارد، در حالی که محرمانه‌بودن به تعهد خود طرف‌های متخاصم، داور و شهود برای خصوصی و محرمانه‌نگه‌داشتن تمام اسناد، ادله، دستورها و آرا اشاره می‌کند.",
+        "ref": "بخش ۳.۵ (محرمانه‌بودن رسیدگی)، صفحه ۷ (۶۱)"
+      },
+      {
+        "q": "۸. چالش‌های ویژه داوری بین‌المللی در کشورهای در حال توسعه آفریقا و آسیا از نظر نویسنده چیست؟",
+        "a": "نویسنده سه مشکل اصلی را برمی‌شمارد: ۱) نبود رویه‌های یکنواخت و تکثر قواعد نهادهای داوری؛ ۲) تفاوت‌های فرهنگی در حل اختلاف (رویکرد توافقی آسیایی در برابر رویکرد تقابلی، حقوق‌مآبانه و صورت‌گرای غربی که می‌تواند به روابط طرفین آسیب بزند)؛ ۳) کمبود شدید تخصص داوری در میان وکلا و قضات کشورهای در حال توسعه و محدودبودن مراکز حرفه‌ای داوری برای برگزاری دوره‌های آموزشی منظم در مقایسه با آمریکا، استرالیا، هنگ‌کنگ و کانادا.",
+        "ref": "بخش ۴، صفحه ۸ (۶۲) و پانویس‌های ۴۳ و ۴۴"
+      },
+      {
+        "q": "۹. راهکارهای پیشنهادی مقاله در بخش ۵ برای رفع مشکلات معاملات بین‌المللی نفتی کدام‌اند؟",
+        "a": "نویسنده بر استفاده از داوری الزام‌آور به‌عنوان ابزاری عمل‌گرایانه، تأمین داوران واجد شرایط با دانش تخصصی در صنعت نفت و گاز، حفاظت از اسرار تجاری و علائم تجاری و اختراعات از طریق محرمانگی، و سامان‌دهی قانون و آیین داوری و میانجی‌گری به‌سوی یکنواختی و پیش‌بینی‌پذیری ساختارهای حقوقی برای رونق و سودآوری بخش انرژی تأکید می‌کند.",
+        "ref": "بخش ۵، صفحات ۸–۹ (۶۲–۶۳)"
+      }
+    ],
+    "notes": [
+      {
+        "n": 1,
+        "page": 2,
+        "text": "The Arbitration and Mediation Act, (AMA) 2023",
+        "fa_text": "قانون داوری و میانجی‌گری (AMA) ۲۰۲۳",
+        "url": "",
+        "category": "legal",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 2,
+        "page": 2,
+        "text": "<https://www.stewartslaw.com/expertise/divorce-and-family/arbitration> accessed 2 February 2023",
+        "fa_text": "<https://www.stewartslaw.com/expertise/divorce-and-family/arbitration> دسترسی در ۲ فوریه ۲۰۲۳",
+        "url": "https://www.stewartslaw.com/expertise/divorce-and-family/arbitration",
+        "category": "legal",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 3,
+        "page": 3,
+        "text": "<http:// www.dispute-resolution-hamburg.com> accessed 5 November 2024",
+        "fa_text": "<http:// www.dispute-resolution-hamburg.com> دسترسی در ۵ نوامبر ۲۰۲۴",
+        "url": "http://www.dispute-resolution-hamburg.com",
+        "category": "legal",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": "در PDF پس از http:// یک فاصله وجود دارد."
+      },
+      {
+        "n": 4,
+        "page": 3,
+        "text": "Halsbury’s Laws of England, (3rd ed. Vol 2) 2.",
+        "fa_text": "Halsbury’s Laws of England, (3rd ed. Vol 2) 2.",
+        "url": "",
+        "category": "legal",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 5,
+        "page": 3,
+        "text": "28 L. J. Ch. 186.",
+        "fa_text": "28 L. J. Ch. 186.",
+        "url": "",
+        "category": "legal",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 6,
+        "page": 3,
+        "text": "Halsbury’s Laws of England, (3rd ed. Vol. 1) 180.",
+        "fa_text": "Halsbury’s Laws of England, (3rd ed. Vol. 1) 180.",
+        "url": "",
+        "category": "legal",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 7,
+        "page": 3,
+        "text": "R Bernstein (ed.) The Handbook of Arbitration (London: Sweet and Maxwell, 1998) quoted by MM Stanley-Idum and JA Agaba: Civil Litigation in Nigeria (Nelag & Company Limited, 2015) 63.",
+        "fa_text": "R Bernstein (ed.) The Handbook of Arbitration (London: Sweet and Maxwell, 1998) quoted by MM Stanley-Idum and JA Agaba: Civil Litigation in Nigeria (Nelag & Company Limited, 2015) 63.",
+        "url": "",
+        "category": "academic",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 8,
+        "page": 3,
+        "text": "www.americanbar.org accessed on 2nd November 2024.",
+        "fa_text": "www.americanbar.org دسترسی در ۲ نوامبر ۲۰۲۴.",
+        "url": "https://www.americanbar.org",
+        "category": "legal",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 9,
+        "page": 3,
+        "text": "World Intellectual Property Organization, Arbitration Centre, Geneva.",
+        "fa_text": "سازمان جهانی مالکیت فکری، مرکز داوری، ژنو.",
+        "url": "",
+        "category": "legal",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 10,
+        "page": 3,
+        "text": "Section 5, Arbitration and Mediation Act, (AMA) 2023",
+        "fa_text": "بخش ۵، قانون داوری و میانجی‌گری (AMA) ۲۰۲۳",
+        "url": "",
+        "category": "legal",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 11,
+        "page": 3,
+        "text": "WF Fox, ‘The Wisdom of International Commercial Mediation and Conciliation’ in Jacques Werner and AH Ali (eds.) A Liber Amicorum: T Walde- Law Beyond Conventional Thought (London: CMP Publishing Ltd., 2009) 45.",
+        "fa_text": "WF Fox, ‘The Wisdom of International Commercial Mediation and Conciliation’ in Jacques Werner and AH Ali (eds.) A Liber Amicorum: T Walde- Law Beyond Conventional Thought (London: CMP Publishing Ltd., 2009) 45.",
+        "url": "",
+        "category": "academic",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 12,
+        "page": 4,
+        "text": "United Nations Office on Drugs and Crime, Training Manual on Alternative Dispute Resolution and Restorative Justice, 2007 <https://www.unodc.org/documents/nigeria//publications/Otherpublications/Training_manual_on_alternative_dispute_resolution_and_restorative_justice.pdf> (accessed on 2 October 2023).",
+        "fa_text": "United Nations Office on Drugs and Crime, Training Manual on Alternative Dispute Resolution and Restorative Justice, 2007 <https://www.unodc.org/documents/nigeria//publications/Otherpublications/Training_manual_on_alternative_dispute_resolution_and_restorative_justice.pdf> (دسترسی در ۲ اکتبر ۲۰۲۳).",
+        "url": "https://www.unodc.org/documents/nigeria//publications/Otherpublications/Training_manual_on_alternative_dispute_resolution_and_restorative_justice.pdf",
+        "category": "legal",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 13,
+        "page": 4,
+        "text": "JA Tan, WIPO Guide on Alternative Dispute Resolution (ADR) Options for Intellectual Property Offices and Courts, 15",
+        "fa_text": "JA Tan, WIPO Guide on Alternative Dispute Resolution (ADR) Options for Intellectual Property Offices and Courts, 15",
+        "url": "",
+        "category": "academic",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 14,
+        "page": 4,
+        "text": "JI Mohammed, ‘Dispute Resolution in the Oil and Gas Industry: An Appraisal of Mediation and Litigation Procedures,’ (2017) 2 (1) Journal of Private and Business Law, 119",
+        "fa_text": "JI Mohammed, ‘Dispute Resolution in the Oil and Gas Industry: An Appraisal of Mediation and Litigation Procedures,’ (2017) 2 (1) Journal of Private and Business Law, 119",
+        "url": "",
+        "category": "academic",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 15,
+        "page": 4,
+        "text": "E Sussman, ‘Combination and Permutations of Arbitration and Mediation: Issues and Solutions’ in Arnold Ingen- Housz (ed.) ADR in Business: Practice and Issues across Countries and Cultures Volume II (The Netherlands: Kluwer Law International, 2011) 382.",
+        "fa_text": "E Sussman, ‘Combination and Permutations of Arbitration and Mediation: Issues and Solutions’ in Arnold Ingen- Housz (ed.) ADR in Business: Practice and Issues across Countries and Cultures Volume II (The Netherlands: Kluwer Law International, 2011) 382.",
+        "url": "",
+        "category": "academic",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 16,
+        "page": 4,
+        "text": "UC Ilegbune, ‘Mediating Community/Company Environmental Disputes in the Oil and Gas Industry: A Guide for Promoting Environmental Mediation in Emerging Economies Focus on Nigeria,’ Unpublished Dissertation, <https://static1.squarespace.com/staric/5bb24d3c9b8421e87bbb6t/5c2a846d70a6ae0b32f3d8/1546290287882/Ilegbune- mediating-Ugo99.pdf> accessed 2 November 2024",
+        "fa_text": "UC Ilegbune, ‘Mediating Community/Company Environmental Disputes in the Oil and Gas Industry: A Guide for Promoting Environmental Mediation in Emerging Economies Focus on Nigeria,’ رساله منتشرنشده، <https://static1.squarespace.com/staric/5bb24d3c9b8421e87bbb6t/5c2a846d70a6ae0b32f3d8/1546290287882/Ilegbune- mediating-Ugo99.pdf> دسترسی در ۲ نوامبر ۲۰۲۴",
+        "url": "https://static1.squarespace.com/staric/5bb24d3c9b8421e87bbb6t/5c2a846d70a6ae0b32f3d8/1546290287882/Ilegbune-mediating-Ugo99.pdf",
+        "category": "academic",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": "در PDF نشانی با املای staric و bbb6t درج شده است."
+      },
+      {
+        "n": 17,
+        "page": 4,
+        "text": "Sections 29, Environmental Impact Assessment Act, Cap. E12, Laws of the Federation of Nigeria 2004",
+        "fa_text": "بخش ۲۹، قانون ارزیابی اثرات زیست‌محیطی، فصل E12، قوانین فدراسیون نیجریه ۲۰۰۴",
+        "url": "",
+        "category": "legal",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": "در PDF عبارت جمع Sections 29 به کار رفته است."
+      },
+      {
+        "n": 18,
+        "page": 4,
+        "text": "JG Martin and MS Anshan, Alternative Dispute Resolution for Oil and Gas Practitioners (Chicago Illinois: American Bar Association, 2001) 5.",
+        "fa_text": "JG Martin and MS Anshan, Alternative Dispute Resolution for Oil and Gas Practitioners (Chicago Illinois: American Bar Association, 2001) 5.",
+        "url": "",
+        "category": "academic",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 19,
+        "page": 4,
+        "text": "RW Bentham, Arbitration and Litigation in the Oil and Gas Industry” (Vol. 5, No.2 International Energy Law and Taxation Review, 1986) 35.",
+        "fa_text": "RW Bentham, Arbitration and Litigation in the Oil and Gas Industry” (Vol. 5, No.2 International Energy Law and Taxation Review, 1986) 35.",
+        "url": "",
+        "category": "academic",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 20,
+        "page": 4,
+        "text": "ML Moses, The Principles and Practices of International Commercial Arbitration, 2nd Edition, Cambridge: Cambridge University Press, 2012, 3.",
+        "fa_text": "ML Moses, The Principles and Practices of International Commercial Arbitration, 2nd Edition, Cambridge: Cambridge University Press, 2012, 3.",
+        "url": "",
+        "category": "academic",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 21,
+        "page": 5,
+        "text": "Arbitrators may be chosen by parties themselves particular in ad hoc arbitration.",
+        "fa_text": "داوران ممکن است توسط خود طرفین به‌ویژه در داوری موردی (ad hoc) انتخاب شوند.",
+        "url": "",
+        "category": "industry",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 22,
+        "page": 5,
+        "text": "Parties may choose an institution to administer arbitration from a range of existing institution such as the International Chamber of Commerce (ICC) which is based in Paris, France; or the London Court of International Arbitration (LCIA) based in London, UK; or International Centre for the Settlement of Investment Disputes (ICSID) based in Washington, USA.",
+        "fa_text": "طرفین ممکن است نهادی را برای اداره داوری از میان مجموعه‌ای از نهادهای موجود انتخاب کنند؛ مانند اتاق بازرگانی بین‌المللی (ICC) مستقر در پاریس، فرانسه؛ یا دیوان داوری بین‌المللی لندن (LCIA) مستقر در لندن، بریتانیا؛ یا مرکز بین‌المللی حل‌وفصل اختلافات سرمایه‌گذاری (ICSID) مستقر در واشنگتن، ایالات متحده آمریکا.",
+        "url": "",
+        "category": "industry",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 23,
+        "page": 5,
+        "text": "Parties may choose rules of arbitration from a range of existing rules, including ICC rules, LCIA rules, ICSID rules, UNCITRAL rules, IBA rules or they may make their own rules.",
+        "fa_text": "طرفین ممکن است قواعد داوری را از میان مجموعه‌ای از قواعد موجود شامل قواعد ICC، قواعد LCIA، قواعد ICSID، قواعد UNCITRAL، قواعد IBA انتخاب کنند یا قواعد خودشان را وضع نمایند.",
+        "url": "",
+        "category": "legal",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 24,
+        "page": 5,
+        "text": "International Chamber of Commerce, 2012 ICC Rules of Arbitration English Version, Article 13 (1) <http://www.iccwbo.org/Products-and-Services/Arbitration-and-ADR/Arbitration/Rules-of-arbitration/Download-ICC-Rules-of-Arbitration/ICC-Rules-of-Arbitration-in-several-languages/> accessed 10th October 2024.",
+        "fa_text": "International Chamber of Commerce, 2012 ICC Rules of Arbitration English Version, Article 13 (1) <http://www.iccwbo.org/Products-and-Services/Arbitration-and-ADR/Arbitration/Rules-of-arbitration/Download-ICC-Rules-of-Arbitration/ICC-Rules-of-Arbitration-in-several-languages/> دسترسی در ۱۰ اکتبر ۲۰۲۴.",
+        "url": "http://www.iccwbo.org/Products-and-Services/Arbitration-and-ADR/Arbitration/Rules-of-arbitration/Download-ICC-Rules-of-Arbitration/ICC-Rules-of-Arbitration-in-several-languages/",
+        "category": "legal",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 25,
+        "page": 5,
+        "text": "International Bar Association, Rules of Ethics for International Arbitrators, Rule 1 <http://www.int-bar.org/images/downloads/pubs/Ethics_arbitrators.pdf> accessed 5th November 2024.",
+        "fa_text": "International Bar Association, Rules of Ethics for International Arbitrators, Rule 1 <http://www.int-bar.org/images/downloads/pubs/Ethics_arbitrators.pdf> دسترسی در ۵ نوامبر ۲۰۲۴.",
+        "url": "http://www.int-bar.org/images/downloads/pubs/Ethics_arbitrators.pdf",
+        "category": "legal",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 26,
+        "page": 5,
+        "text": "International Chamber of Commerce, 2012 ICC Rules of Arbitration English Version, Article 14 (1).",
+        "fa_text": "International Chamber of Commerce, 2012 ICC Rules of Arbitration English Version, Article 14 (1).",
+        "url": "",
+        "category": "legal",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 27,
+        "page": 5,
+        "text": "Alam, N., Independence and Impartiality in International Arbitration-An assessment Vol.1 No.4 OGEL, 2003.",
+        "fa_text": "Alam, N., Independence and Impartiality in International Arbitration-An assessment Vol.1 No.4 OGEL, 2003.",
+        "url": "",
+        "category": "academic",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 28,
+        "page": 5,
+        "text": "United Nations, Convention on the Recognition and Enforcement of Foreign Arbitral Awards, 1958, Article V (2) (b) <http://www.uncitral.org/pdf/english/texts/arbitration/NY-conv/XXII_1_e.pdf> accessed 5 November 2024.",
+        "fa_text": "United Nations, Convention on the Recognition and Enforcement of Foreign Arbitral Awards, 1958, Article V (2) (b) <http://www.uncitral.org/pdf/english/texts/arbitration/NY-conv/XXII_1_e.pdf> دسترسی در ۵ نوامبر ۲۰۲۴.",
+        "url": "http://www.uncitral.org/pdf/english/texts/arbitration/NY-conv/XXII_1_e.pdf",
+        "category": "legal",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 29,
+        "page": 5,
+        "text": "Pryles, M. Limits of Party Autonomy in Arbitral Procedure <http://www.arbitration-icca.org/media/0/12223895489410/limits_to_party_autonomy_in_international_commercial_arbitration.pdf> accessed on 5th November 2024.",
+        "fa_text": "Pryles, M. Limits of Party Autonomy in Arbitral Procedure <http://www.arbitration-icca.org/media/0/12223895489410/limits_to_party_autonomy_in_international_commercial_arbitration.pdf> دسترسی در ۵ نوامبر ۲۰۲۴.",
+        "url": "http://www.arbitration-icca.org/media/0/12223895489410/limits_to_party_autonomy_in_international_commercial_arbitration.pdf",
+        "category": "academic",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 30,
+        "page": 5,
+        "text": "United Nations Commission on International Trade Law, UNCITRAL Model Law on International Commercial Arbitration 1985 With amendments as adopted in 2006, Article 19 (1) <<http://www.uncitral.org/pdf/english/texts/arbitration/ml-arb/07-86998_Ebook.pdf> accessed 5th October 2024.",
+        "fa_text": "United Nations Commission on International Trade Law, UNCITRAL Model Law on International Commercial Arbitration 1985 With amendments as adopted in 2006, Article 19 (1) <<http://www.uncitral.org/pdf/english/texts/arbitration/ml-arb/07-86998_Ebook.pdf> دسترسی در ۵ اکتبر ۲۰۲۴.",
+        "url": "http://www.uncitral.org/pdf/english/texts/arbitration/ml-arb/07-86998_Ebook.pdf",
+        "category": "legal",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 31,
+        "page": 5,
+        "text": "The United Kingdom, Arbitration Act, 1996 Section 1 (b).",
+        "fa_text": "قانون داوری بریتانیا، ۱۹۹۶، بخش ۱ (ب).",
+        "url": "",
+        "category": "legal",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 32,
+        "page": 5,
+        "text": "United Nations Commission on International Trade Law, UNCITRAL Model Law on International Commercial Arbitration 1985 with amendments as adopted in 2006, Article 19 (2).",
+        "fa_text": "United Nations Commission on International Trade Law, UNCITRAL Model Law on International Commercial Arbitration 1985 with amendments as adopted in 2006, Article 19 (2).",
+        "url": "",
+        "category": "legal",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 33,
+        "page": 5,
+        "text": "[2011] UKSC 40.",
+        "fa_text": "[2011] UKSC 40.",
+        "url": "",
+        "category": "legal",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": "در متن اصلی نام پرونده به صورت Jivraj v. Hashwan (بدون i پایانی) آمده است."
+      },
+      {
+        "n": 34,
+        "page": 6,
+        "text": "The United Nations Convention on Recognition and Enforcement of Foreign Arbitral Awards (The New York Convention) (1958). The Convention was prepared and opened for signature on 10 June 1958 by the United Nations Conference on International Commercial Arbitration, convened in accordance with resolution 604 (XXI) of the Economic and Social Council of the United Nations adopted on 3 May 1956.",
+        "fa_text": "کنوانسیون سازمان ملل متحد درباره شناسایی و اجرای آرای داوری خارجی (کنوانسیون نیویورک) (۱۹۵۸). این کنوانسیون در ۱۰ ژوئن ۱۹۵۸ توسط کنفرانس سازمان ملل متحد درباره داوری تجاری بین‌المللی که مطابق قطعنامه ۶۰۴ (XXI) شورای اقتصادی و اجتماعی سازمان ملل متحد مصوب ۳ مه ۱۹۵۶ تشکیل شده بود، تهیه و برای امضا مفتوح شد.",
+        "url": "",
+        "category": "legal",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 35,
+        "page": 6,
+        "text": "The United Nations Convention on Recognition and Enforcement of Foreign Arbitral Awards (The New York Convention) (1958), Articles III and V.",
+        "fa_text": "The United Nations Convention on Recognition and Enforcement of Foreign Arbitral Awards (The New York Convention) (1958), Articles III and V.",
+        "url": "",
+        "category": "legal",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 36,
+        "page": 6,
+        "text": "The United Nations Convention on Recognition and Enforcement of Foreign Arbitral Awards (The New York Convention) (1958), Article 1.",
+        "fa_text": "The United Nations Convention on Recognition and Enforcement of Foreign Arbitral Awards (The New York Convention) (1958), Article 1.",
+        "url": "",
+        "category": "legal",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 37,
+        "page": 6,
+        "text": "Ibid.",
+        "fa_text": "همان.",
+        "url": "",
+        "category": "legal",
+        "isCrossRef": true,
+        "resolvedRef": "ارجاع به پانویس ۳۶: کنوانسیون نیویورک (۱۹۵۸)، ماده ۱",
+        "statusNote": ""
+      },
+      {
+        "n": 38,
+        "page": 6,
+        "text": "United Nations, Treaty Collections <https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXII-1&chapter=22&lang=en> accessed 5th October 2024.",
+        "fa_text": "United Nations, Treaty Collections <https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXII-1&chapter=22&lang=en> دسترسی در ۵ اکتبر ۲۰۲۴.",
+        "url": "https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXII-1&chapter=22&lang=en",
+        "category": "legal",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 39,
+        "page": 6,
+        "text": "United Nations Commission on International Trade Law, UNCITRAL Model Law on International Commercial Arbitration 1985 With amendments as adopted in 2006 <http://www.uncitral.org/pdf/english/texts/arbitration/ml-arb/07-86998_Ebook.pdf> accessed 23 November 2024; also LCIA Rules, Article 13(1); UNCITRAL Rules, Article 23 (1).",
+        "fa_text": "United Nations Commission on International Trade Law, UNCITRAL Model Law on International Commercial Arbitration 1985 With amendments as adopted in 2006 <http://www.uncitral.org/pdf/english/texts/arbitration/ml-arb/07-86998_Ebook.pdf> دسترسی در ۲۳ نوامبر ۲۰۲۴؛ همچنین LCIA Rules, Article 13(1); UNCITRAL Rules, Article 23 (1).",
+        "url": "http://www.uncitral.org/pdf/english/texts/arbitration/ml-arb/07-86998_Ebook.pdf",
+        "category": "legal",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 40,
+        "page": 7,
+        "text": "V Rajora, ‘Confidentiality in Arbitration” (Institute of Law, Nirma University), Social Science Research Network <http://papers.ssrn.com/sol3/papers.cfm?abstract_id=1572221> accessed 5th October 2019.",
+        "fa_text": "V Rajora, ‘Confidentiality in Arbitration” (Institute of Law, Nirma University), Social Science Research Network <http://papers.ssrn.com/sol3/papers.cfm?abstract_id=1572221> دسترسی در ۵ اکتبر ۲۰۱۹.",
+        "url": "http://papers.ssrn.com/sol3/papers.cfm?abstract_id=1572221",
+        "category": "academic",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 41,
+        "page": 7,
+        "text": "BA Garner, (ed.), Black’s Law Dictionary (9th Edition, London: West, 2009). 62.",
+        "fa_text": "BA Garner, (ed.), Black’s Law Dictionary (9th Edition, London: West, 2009). 62.",
+        "url": "",
+        "category": "legal",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 42,
+        "page": 8,
+        "text": "Y. Oke, Nigerian Energy Resources (2019).416.",
+        "fa_text": "Y. Oke, Nigerian Energy Resources (2019).416.",
+        "url": "",
+        "category": "academic",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 43,
+        "page": 8,
+        "text": "MC Koh, Enhancing Economic Co-operation: A Regional Arbitration Centre for ASEAN? (2000) 49 ICLQ, 390.",
+        "fa_text": "MC Koh, Enhancing Economic Co-operation: A Regional Arbitration Centre for ASEAN? (2000) 49 ICLQ, 390.",
+        "url": "",
+        "category": "academic",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      },
+      {
+        "n": 44,
+        "page": 8,
+        "text": "JK. Schaefer, Leaving the Colonial Arbitration Laws Behind: Southeast Asia’s Move into the International Arbitration Arena, (2000) 16:3 Arb.Int’l, 207.",
+        "fa_text": "JK. Schaefer, Leaving the Colonial Arbitration Laws Behind: Southeast Asia’s Move into the International Arbitration Arena, (2000) 16:3 Arb.Int’l, 207.",
+        "url": "",
+        "category": "academic",
+        "isCrossRef": false,
+        "resolvedRef": "",
+        "statusNote": ""
+      }
+    ]
+  },
+  "sectionTitles": {
+    "sec-intro": "معرفی و شناسنامه",
+    "sec-text": "متن دوزبانه",
+    "sec-fulltranslation": "ترجمه کامل فارسی",
+    "sec-speech": "متن سخنرانی",
+    "sec-qa": "پرسش و پاسخ",
+    "sec-abstract": "چکیده و کلیدواژه‌ها",
+    "sec-analysis": "مبانی و روش‌شناسی",
+    "sec-laws": "قوانین و اسناد حقوقی",
+    "sec-pillars": "محورهای شش‌گانه مزایا",
+    "sec-findings": "یافته‌ها و پیشنهادها",
+    "sec-pres": "اسلایدهای ارائه کلاسی",
+    "sec-refs": "پانویس‌ها و ارجاعات"
+  }
+}
