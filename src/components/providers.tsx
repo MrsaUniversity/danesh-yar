@@ -6,6 +6,7 @@ import { MotionConfig } from "framer-motion";
 import { DirectionProvider } from "@/components/ui/direction";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { Toaster } from "@/components/ui/sonner";
+import { NoticeProvider } from "@/core/notices/NoticeContext";
 
 export function AppProviders({ children }: { children: React.ReactNode }) {
   const [queryClient] = useState(
@@ -25,9 +26,11 @@ export function AppProviders({ children }: { children: React.ReactNode }) {
       <QueryClientProvider client={queryClient}>
         <MotionConfig reducedMotion="user">
           <TooltipProvider delayDuration={200}>
-            {children}
-            <Toaster dir="rtl" position="top-center" richColors closeButton />
-            <div className="dy-eye-shield" aria-hidden="true" />
+            <NoticeProvider>
+              {children}
+              <Toaster dir="rtl" position="top-center" richColors closeButton />
+              <div className="dy-eye-shield" aria-hidden="true" />
+            </NoticeProvider>
           </TooltipProvider>
         </MotionConfig>
       </QueryClientProvider>
