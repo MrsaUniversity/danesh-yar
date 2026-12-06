@@ -506,6 +506,53 @@
   );
 }
 
+/* Login Page Tokens (Stitch Split Pink/Coder Glassmorphism) */
+.dy-login-bg {
+  background: linear-gradient(
+    125deg,
+    #0b0f17 0%,
+    #152136 28%,
+    #8b5cf6 52%,
+    #e0138a 76%,
+    #f6bce6 100%
+  );
+}
+
+.dy-login-card {
+  background: rgba(15, 23, 42, 0.56);
+  backdrop-filter: blur(26px);
+  -webkit-backdrop-filter: blur(26px);
+  border: 1.5px solid rgba(255, 255, 255, 0.72);
+  border-radius: 28px;
+  box-shadow:
+    18px 0 44px rgba(224, 19, 138, 0.36),
+    -18px 0 44px rgba(34, 211, 238, 0.34),
+    0 20px 50px rgba(11, 15, 23, 0.55),
+    inset 0 0 24px rgba(255, 255, 255, 0.16);
+}
+
+.dy-login-btn {
+  background: linear-gradient(90deg, #e0138a 0%, #8b5cf6 50%, #2563eb 100%);
+  box-shadow: 0 8px 24px rgba(139, 92, 246, 0.45);
+  color: #ffffff;
+}
+
+.dy-login-orb-blush {
+  background: rgba(246, 188, 230, 0.45);
+}
+
+.dy-login-orb-pink {
+  background: rgba(224, 19, 138, 0.35);
+}
+
+.dy-login-orb-violet {
+  background: rgba(139, 92, 246, 0.35);
+}
+
+.dy-login-orb-cyan {
+  background: rgba(34, 211, 238, 0.28);
+}
+
 /* Eye-protection warm overlay */
 .dy-eye-shield {
   position: fixed;

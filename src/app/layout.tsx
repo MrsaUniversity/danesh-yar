@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { headers } from "next/headers";
 import localFont from "next/font/local";
 import "@fontsource/inter/400.css";
 import "@fontsource/inter/500.css";
@@ -27,13 +28,21 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const hdrs = await headers();
+  const nonce = hdrs.get("x-nonce") ?? undefined;
   return (
-    <html lang="fa" dir="rtl" className={vazirmatn.variable} suppressHydrationWarning>
+    <html
+      lang="fa"
+      dir="rtl"
+      className={vazirmatn.variable}
+      data-nonce={nonce}
+      suppressHydrationWarning
+    >
       <body className="antialiased selection:bg-primary selection:text-primary-foreground">
         <AppProviders>{children}</AppProviders>
       </body>
