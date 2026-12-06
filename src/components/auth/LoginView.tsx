@@ -71,6 +71,7 @@ export function LoginView() {
 
       if (typeof window !== "undefined") {
         sessionStorage.setItem("dy_just_logged_in", "1");
+        sessionStorage.setItem("dy_welcome_pending", "1");
         if (data.passwordIsDefault) {
           sessionStorage.setItem("dy_password_is_default", "1");
         } else {
@@ -167,7 +168,7 @@ export function LoginView() {
                     </FieldLabel>
                     <div className="relative flex items-center">
                       <User
-                        className="pointer-events-none absolute start-3.5 size-5 text-slate-200"
+                        className="pointer-events-none absolute right-3.5 size-5 text-slate-200"
                         aria-hidden="true"
                       />
                       <Input
@@ -178,7 +179,7 @@ export function LoginView() {
                         dir="ltr"
                         placeholder="نام کاربری خود را وارد کنید"
                         aria-invalid={fieldState.invalid}
-                        className="h-12 rounded-2xl border-white/35 bg-slate-900/55 ps-11 pe-4 text-right text-[14px] font-medium text-white placeholder:text-right placeholder:text-slate-300/75 focus-visible:border-white focus-visible:ring-white/30"
+                        className="h-12 rounded-2xl border-white/35 bg-slate-900/55 pr-11 pl-4 text-right text-[14px] font-medium text-white placeholder:text-right placeholder:text-slate-300/75 focus-visible:border-white focus-visible:ring-white/30"
                       />
                     </div>
                     {fieldState.error && (
@@ -204,7 +205,7 @@ export function LoginView() {
                     </FieldLabel>
                     <div className="relative flex items-center">
                       <Lock
-                        className="pointer-events-none absolute start-3.5 size-5 text-slate-200"
+                        className="pointer-events-none absolute right-3.5 size-5 text-slate-200"
                         aria-hidden="true"
                       />
                       <Input
@@ -215,7 +216,7 @@ export function LoginView() {
                         dir="ltr"
                         placeholder="رمز عبور خود را وارد کنید"
                         aria-invalid={fieldState.invalid}
-                        className="h-12 rounded-2xl border-white/35 bg-slate-900/55 ps-11 pe-12 text-right text-[14px] font-medium text-white placeholder:text-right placeholder:text-slate-300/75 focus-visible:border-white focus-visible:ring-white/30"
+                        className="h-12 rounded-2xl border-white/35 bg-slate-900/55 pr-11 pl-12 text-right text-[14px] font-medium text-white placeholder:text-right placeholder:text-slate-300/75 focus-visible:border-white focus-visible:ring-white/30"
                       />
                       <Button
                         type="button"
@@ -223,7 +224,7 @@ export function LoginView() {
                         size="icon-sm"
                         onClick={() => setShowPassword((prev) => !prev)}
                         aria-label={showPassword ? "مخفی کردن رمز عبور" : "نمایش رمز عبور"}
-                        className="absolute end-1.5 min-h-[44px] min-w-[44px] text-slate-200 hover:bg-white/10 hover:text-white"
+                        className="absolute left-1.5 min-h-[44px] min-w-[44px] text-slate-200 hover:bg-white/10 hover:text-white"
                       >
                         {showPassword ? <EyeOff className="size-5" /> : <Eye className="size-5" />}
                       </Button>

@@ -63,15 +63,15 @@ export function TodayTasksWidget({ panel }: { panel: PanelType }) {
   return (
     <Card
       variant="glass"
-      className="flex flex-col justify-between gap-2 p-4"
+      className="flex min-w-0 flex-col justify-between gap-2 overflow-hidden p-4"
       data-testid="widget-today-tasks"
     >
-      <div className="flex items-center justify-between rounded-xl border-b border-border/50 bg-background/25 px-2.5 py-1.5">
-        <div className="flex items-center gap-2">
-          <span className="h-4 w-1 rounded-full bg-primary" aria-hidden="true" />
-          <h3 className="text-base font-extrabold">کارهای امروز</h3>
+      <div className="flex flex-wrap items-center justify-between gap-1.5 rounded-xl border-b border-border/50 bg-background/25 px-2.5 py-1.5">
+        <div className="flex min-w-0 items-center gap-1.5">
+          <span className="h-4 w-1 shrink-0 rounded-full bg-primary" aria-hidden="true" />
+          <h3 className="truncate text-sm font-extrabold sm:text-base">کارهای امروز</h3>
           <span
-            className="flex size-5 items-center justify-center rounded-full text-xs font-extrabold"
+            className="flex size-5 shrink-0 items-center justify-center rounded-full text-xs font-extrabold"
             style={{ backgroundColor: "var(--dy-badge-bg)", color: "var(--dy-badge-fg)" }}
           >
             {toPersianDigits(remainingCount)}
@@ -79,7 +79,7 @@ export function TodayTasksWidget({ panel }: { panel: PanelType }) {
         </div>
         <Link
           href={`/${panel}/tasks`}
-          className="text-xs font-medium text-muted-foreground hover:text-foreground"
+          className="shrink-0 whitespace-nowrap text-xs font-medium text-muted-foreground hover:text-foreground"
         >
           مشاهده همه ←
         </Link>

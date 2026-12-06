@@ -12,68 +12,81 @@ function pendingKey(panel: PanelType): string {
 
 export async function readLocalState(panel: PanelType): Promise<PanelState | null> {
   if (typeof window === "undefined") return null;
+  let idbVal: PanelState | null = null;
+  let lsVal: PanelState | null = null;
   try {
     const val = await idbGet<PanelState>(stateKey(panel));
-    if (val) return val;
+    if (val) idbVal = val;
   } catch {
     // Fallback to localStorage below
   }
   try {
     const raw = window.localStorage.getItem(stateKey(panel));
-    return raw ? (JSON.parse(raw) as PanelState) : null;
+    if (raw) lsVal = JSON.parse(raw) as PanelState;
   } catch {
-    return null;
+    // ignore
   }
+  if (idbVal && lsVal) {
+    return (lsVal.updatedAt ?? "") > (idbVal.updatedAt ?? "") ? lsVal : idbVal;
+  }
+  return idbVal ?? lsVal;
 }
 
 export async function writeLocalState(panel: PanelType, state: PanelState): Promise<void> {
   if (typeof window === "undefined") return;
+  // Synchronous crash/reload-safe mirror for quick page reloads before IDB commits
+  try {
+    const serialized = JSON.stringify(state);
+    if (serialized.length < 1_500_000) {
+      window.localStorage.setItem(stateKey(panel), serialized);
+    }
+  } catch {
+    // localStorage quota exceeded; IndexedDB remains authoritative
+  }
   try {
     await idbSet(stateKey(panel), state);
     return;
   } catch {
-    // Fallback to localStorage if IndexedDB is blocked
-  }
-  try {
-    window.localStorage.setItem(stateKey(panel), JSON.stringify(state));
-  } catch {
-    throw new Error("فضای ذخیره‌سازی محلی مرورگر پر یا مسدود شده است.");
+    if (!window.localStorage.getItem(stateKey(panel))) {
+      throw new Error("فضای ذخیره‌سازی محلی مرورگر پر یا مسدود شده است.");
+    }
   }
 }
 
 export async function readPendingFlag(panel: PanelType): Promise<number> {
   if (typeof window === "undefined") return 0;
+  let lsPending = 0;
   try {
-    const val = await idbGet<number>(pendingKey(panel));
-    if (typeof val === "number") return val;
+    const raw = window.localStorage.getItem(pendingKey(panel));
+    if (raw) lsPending = Number(raw) || 0;
   } catch {
     // ignore
   }
   try {
-    const raw = window.localStorage.getItem(pendingKey(panel));
-    return raw ? Number(raw) || 0 : 0;
+    const val = await idbGet<number>(pendingKey(panel));
+    if (typeof val === "number") return Math.max(val, lsPending);
   } catch {
-    return 0;
+    // ignore
   }
+  return lsPending;
 }
 
 export async function writePendingFlag(panel: PanelType, count: number): Promise<void> {
   if (typeof window === "undefined") return;
   try {
     if (count <= 0) {
-      await idbDel(pendingKey(panel));
-    } else {
-      await idbSet(pendingKey(panel), count);
-    }
-    return;
-  } catch {
-    // fallback
-  }
-  try {
-    if (count <= 0) {
       window.localStorage.removeItem(pendingKey(panel));
     } else {
       window.localStorage.setItem(pendingKey(panel), String(count));
+    }
+  } catch {
+    // ignore
+  }
+  try {
+    if (count <= 0) {
+      await idbDel(pendingKey(panel));
+    } else {
+      await idbSet(pendingKey(panel), count);
     }
   } catch {
     // ignore

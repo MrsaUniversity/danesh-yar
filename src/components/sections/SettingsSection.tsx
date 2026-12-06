@@ -268,12 +268,14 @@ export function SettingsSection({ panel }: { panel: PanelType }) {
         <TabsContent value="appearance">
           <Card variant="glass" className="grid gap-5 p-5 md:grid-cols-2">
             <div>
-              <Label className="mb-2 block font-bold">حالت نمایش</Label>
+              <Label htmlFor="sel-mode" className="mb-2 block font-bold">
+                حالت نمایش
+              </Label>
               <Select
                 value={settings.mode}
                 onValueChange={(v) => patchSettings({ mode: v as "light" | "night" | "auto" })}
               >
-                <SelectTrigger>
+                <SelectTrigger id="sel-mode" aria-label="حالت نمایش">
                   <SelectValue />
                 </SelectTrigger>
                 <SelectContent>
@@ -285,12 +287,14 @@ export function SettingsSection({ panel }: { panel: PanelType }) {
             </div>
 
             <div>
-              <Label className="mb-2 block font-bold">تم رنگی تاکیدی</Label>
+              <Label htmlFor="sel-accent" className="mb-2 block font-bold">
+                تم رنگی تاکیدی
+              </Label>
               <Select
                 value={settings.accentPreset}
                 onValueChange={(v) => patchSettings({ accentPreset: v })}
               >
-                <SelectTrigger>
+                <SelectTrigger id="sel-accent" aria-label="تم رنگی تاکیدی">
                   <SelectValue />
                 </SelectTrigger>
                 <SelectContent>
@@ -308,6 +312,7 @@ export function SettingsSection({ panel }: { panel: PanelType }) {
                 فیلتر محافظ چشم (نور گرم): {toPersianDigits(settings.eyeProtectionIntensity)}٪
               </Label>
               <Slider
+                aria-label="فیلتر محافظ چشم"
                 value={[settings.eyeProtectionIntensity]}
                 min={0}
                 max={100}
@@ -321,6 +326,7 @@ export function SettingsSection({ panel }: { panel: PanelType }) {
                 اندازه فونت: {toPersianDigits(Math.round(settings.fontScale * 100))}٪
               </Label>
               <Slider
+                aria-label="اندازه فونت"
                 value={[Math.round(settings.fontScale * 100)]}
                 min={85}
                 max={120}
@@ -330,12 +336,14 @@ export function SettingsSection({ panel }: { panel: PanelType }) {
             </div>
 
             <div>
-              <Label className="mb-2 block font-bold">گردی گوشه کارت‌ها</Label>
+              <Label htmlFor="sel-radius" className="mb-2 block font-bold">
+                گردی گوشه کارت‌ها
+              </Label>
               <Select
                 value={settings.cardRadius}
                 onValueChange={(v) => patchSettings({ cardRadius: v as "sm" | "md" | "lg" })}
               >
-                <SelectTrigger>
+                <SelectTrigger id="sel-radius" aria-label="گردی گوشه کارت‌ها">
                   <SelectValue />
                 </SelectTrigger>
                 <SelectContent>
@@ -347,12 +355,14 @@ export function SettingsSection({ panel }: { panel: PanelType }) {
             </div>
 
             <div>
-              <Label className="mb-2 block font-bold">تراکم چیدمان</Label>
+              <Label htmlFor="sel-density" className="mb-2 block font-bold">
+                تراکم چیدمان
+              </Label>
               <Select
                 value={settings.density}
                 onValueChange={(v) => patchSettings({ density: v as "comfortable" | "compact" })}
               >
-                <SelectTrigger>
+                <SelectTrigger id="sel-density" aria-label="تراکم چیدمان">
                   <SelectValue />
                 </SelectTrigger>
                 <SelectContent>

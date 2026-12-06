@@ -27,11 +27,22 @@ export function WelcomeBackModal({ panel }: { panel: PanelType }) {
     const todayYmd = toIsoDateKey(new Date());
     if (state.settings.welcomeModalDismissedDate === todayYmd) return;
 
-    // Show right after login or when user has prior activity
+    const welcomePending =
+      typeof window !== "undefined" && sessionStorage.getItem("dy_welcome_pending") === "1";
+    if (!welcomePending) return;
+
+    // Show right after login when user has prior activity
     if (state.previousLoginAt || state.activityLog.length > 0) {
       setOpen(true);
     }
   }, [hydrated, state?.lastLoginAt]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  function closeForSession() {
+    if (typeof window !== "undefined") {
+      sessionStorage.removeItem("dy_welcome_pending");
+    }
+    setOpen(false);
+  }
 
   function dismissToday() {
     const todayYmd = toIsoDateKey(new Date());
@@ -42,11 +53,11 @@ export function WelcomeBackModal({ panel }: { panel: PanelType }) {
         welcomeModalDismissedDate: todayYmd,
       },
     }));
-    setOpen(false);
+    closeForSession();
   }
 
   return (
-    <Dialog open={open} onOpenChange={setOpen}>
+    <Dialog open={open} onOpenChange={(next) => (next ? setOpen(true) : closeForSession())}>
       <DialogContent dir="rtl" className="max-h-[90vh] overflow-y-auto sm:max-w-2xl">
         <DialogHeader className="text-right">
           <DialogTitle className="text-lg font-extrabold">
@@ -54,10 +65,10 @@ export function WelcomeBackModal({ panel }: { panel: PanelType }) {
           </DialogTitle>
         </DialogHeader>
 
-        <PreviewDigestContent panel={panel} compact onNavigate={() => setOpen(false)} />
+        <PreviewDigestContent panel={panel} compact onNavigate={closeForSession} />
 
         <DialogFooter className="gap-2 sm:justify-start">
-          <Button variant="gradient" onClick={() => setOpen(false)}>
+          <Button variant="gradient" onClick={closeForSession}>
             شروع مطالعه
           </Button>
           <Button variant="outline" onClick={dismissToday}>

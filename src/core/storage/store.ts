@@ -187,8 +187,12 @@ export const usePanelStore = create<PanelStoreState>((set, get) => ({
             return;
           }
 
-          // Adopt server state if newer or initial
-          if (!localRaw || serverState.rev >= localState.rev) {
+          // Adopt server state if strictly newer than local
+          const serverNewer =
+            serverState.rev > localState.rev ||
+            (serverState.rev === localState.rev &&
+              (serverState.updatedAt ?? "") > (localState.updatedAt ?? ""));
+          if (!localRaw || serverNewer) {
             await writeLocalState(panel, serverState);
             await writePendingFlag(panel, 0);
             set({
