@@ -44,6 +44,7 @@ import { formatJalaliDateFull, getCalendarDayDiff } from "@/core/utils/jalali";
 import { getThemeConfig, type PanelType, type ThemeMode } from "@/themes";
 import { GlobalSearchDialog } from "./GlobalSearchDialog";
 import { NoticeBanners } from "./NoticeBanners";
+import { WelcomeBackModal } from "@/components/sections/WelcomeBackModal";
 
 function resolveEffectiveMode(
   mode: "light" | "night" | "auto",
@@ -543,6 +544,7 @@ export function PanelShell({ panel, children }: { panel: PanelType; children: Re
       </SidebarProvider>
 
       <GlobalSearchDialog panel={panel} open={searchOpen} onOpenChange={setSearchOpen} />
+      <WelcomeBackModal panel={panel} />
     </div>
   );
 }
