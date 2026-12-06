@@ -1,0 +1,5 @@
+{
+  "src/**/*.{ts,tsx}": ["eslint --fix", "prettier --check"],
+  "src/**/*.css": ["prettier --check"],
+  "scripts/**/*.mjs": ["prettier --check"]
+}

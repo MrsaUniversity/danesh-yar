@@ -1,0 +1,3 @@
+npm test
+npm run verify:content
+npm audit --omit=dev --audit-level=high

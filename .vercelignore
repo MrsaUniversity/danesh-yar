@@ -1,0 +1,6 @@
+legacy/
+playwright-report/
+test-results/
+coverage/
+antigravity-prompt.md
+antigravity-security-addendum.md
